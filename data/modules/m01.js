@@ -834,6 +834,124 @@ OMM.registerModule({
           "text": "Trust is part of the job. One careless remark about a customer's documents can end a contract."
         }
       ]
+    },
+    {
+      "id": "m01-l7",
+      "title": "Environment, electronic waste and workshop housekeeping",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers how to keep a workshop safe and tidy and how to deal with the waste that office machine servicing produces."
+        },
+        {
+          "t": "h",
+          "text": "Housekeeping"
+        },
+        {
+          "t": "p",
+          "text": "A clean bench prevents many accidents and lost parts. Keep walkways clear, coil leads, return tools, label units waiting for repair and wipe spills at once. Keep food and drink away from the bench."
+        },
+        {
+          "t": "h",
+          "text": "The waste ladder"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Reduce",
+              "Order only what is needed"
+            ],
+            [
+              "Reuse",
+              "Refit a good part from a retired training unit"
+            ],
+            [
+              "Refurbish",
+              "Rebuild an assembly by an approved method"
+            ],
+            [
+              "Recycle",
+              "Send metals, plastics and boards to licensed firms"
+            ],
+            [
+              "Dispose",
+              "Only what cannot be recovered"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Hazardous materials"
+        },
+        {
+          "t": "p",
+          "text": "Old equipment may contain batteries, capacitors, lamps with mercury, and circuit boards with metals that harm soil and water. Do not burn or bury electronic waste. Keep damaged lithium batteries apart in a safe container, as they can catch fire."
+        },
+        {
+          "t": "h",
+          "text": "Records"
+        },
+        {
+          "t": "p",
+          "text": "Keep a note of what waste left the workshop, how much, when and who took it. Local law may require it."
+        },
+        {
+          "t": "h",
+          "text": "A daily routine"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Check the earth bonding of the bench mat.",
+            "Inspect mains leads in use.",
+            "Empty waste into labelled containers.",
+            "Report damaged tools.",
+            "Leave units isolated at the end of the day."
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Sorting a retired printer",
+          "steps": [
+            "Remove the toner cartridge and send it to the return scheme.",
+            "Remove any battery and store it separately.",
+            "Erase or remove stored data as the customer requires.",
+            "Send the rest to a licensed electronic waste handler."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "A swollen or damaged battery can ignite. Do not press, pierce or charge it."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Waste handling is part of the job, and the law applies to it."
+        },
+        {
+          "t": "h",
+          "text": "Spills on the bench"
+        },
+        {
+          "t": "p",
+          "text": "Know what you have spilled before you clean it. Check the safety data sheet. Toner needs a toner vacuum or a damp wipe as the sheet advises. Solvent needs ventilation and absorbent material, kept in a closed container. Ink is wiped with disposable cloths while wearing gloves."
+        },
+        {
+          "t": "h",
+          "text": "Why it matters to the business"
+        },
+        {
+          "t": "p",
+          "text": "A tidy workshop saves time searching for parts and tools. Customers who visit judge the quality of repairs by what they see. Correct disposal also avoids fines and protects your neighbours' water and air. Agree who is responsible for waste, and review the arrangement each year."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1342,6 +1460,48 @@ OMM.registerModule({
       "level": 1,
       "lesson": "m01-l4",
       "explain": "Cartridges are managed waste, and collection schemes exist for them. Toner dust can burn, pollute water and should not go in the general bin."
+    },
+    {
+      "id": "m01-q34",
+      "q": "Which comes first on the waste ladder?",
+      "options": [
+        "Reduce",
+        "Recycle",
+        "Dispose",
+        "Burn"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m01-l7",
+      "explain": "Avoiding waste is better than treating it."
+    },
+    {
+      "id": "m01-q35",
+      "q": "What should you do with a swollen lithium battery?",
+      "options": [
+        "Press it flat and refit it",
+        "Isolate it safely for disposal",
+        "Charge it fully",
+        "Put it in general waste"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m01-l7",
+      "explain": "Damage raises the risk of fire, so keep the battery apart for proper disposal. Pressing or charging it can start one."
+    },
+    {
+      "id": "m01-q36",
+      "q": "A customer's retired printer has internal storage. What must be considered before recycling?",
+      "options": [
+        "Repainting the cover",
+        "Adding new toner",
+        "Erasing the stored data",
+        "Keeping the mains lead fitted"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m01-l7",
+      "explain": "Stored documents may be confidential, so the data must be erased or the storage removed before recycling."
     }
   ],
   "cards": [
@@ -1512,6 +1672,18 @@ OMM.registerModule({
       "front": "How should you handle a customer complaint?",
       "back": "Stay calm, listen, show you understand, repeat the problem back, say what you will do and when, then do it.",
       "lesson": "m01-l6"
+    },
+    {
+      "id": "m01-c29",
+      "front": "Order of the waste ladder",
+      "back": "Reduce, reuse, refurbish, recycle, dispose.",
+      "lesson": "m01-l7"
+    },
+    {
+      "id": "m01-c30",
+      "front": "Why keep a waste record?",
+      "back": "To show what left the workshop and meet legal duties.",
+      "lesson": "m01-l7"
     }
   ]
 });

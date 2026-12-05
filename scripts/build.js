@@ -123,7 +123,7 @@ function walk(dir, base, out) {
 
 function buildServiceWorker() {
   var files = [];
-  ['css', 'js', 'data', 'fonts', 'icons'].forEach(function (d) {
+  ['css', 'js', 'data', 'fonts', 'icons', 'images'].forEach(function (d) {
     walk(path.join(ROOT, d), d, files);
   });
   files = files.filter(function (f) { return !/package\.json$/.test(f); });

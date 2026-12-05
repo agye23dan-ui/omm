@@ -842,6 +842,138 @@ OMM.registerModule({
           "text": "Never probe the mains side of a board with ordinary tools and methods."
         }
       ]
+    },
+    {
+      "id": "m06-l7",
+      "title": "Voltage regulators, optocouplers and common analogue circuits",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers small circuits found on almost every board and how to check them."
+        },
+        {
+          "t": "h",
+          "text": "Linear regulators"
+        },
+        {
+          "t": "p",
+          "text": "A three-terminal **regulator** has input, ground and output. It holds a steady output while the input is high enough. The extra voltage becomes heat."
+        },
+        {
+          "t": "formula",
+          "text": "power lost = (Vin − Vout) × I"
+        },
+        {
+          "t": "example",
+          "title": "Heat in a regulator",
+          "steps": [
+            "Input 12 V, output 5 V, current 0.4 A.",
+            "Power lost = 7 × 0.4 = 2.8 W.",
+            "A heatsink is likely to be needed."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Optocouplers"
+        },
+        {
+          "t": "p",
+          "text": "An **optocoupler** has an LED and a light-sensitive transistor in one package. It passes a signal using light, so the two sides have no electrical connection."
+        },
+        {
+          "t": "h",
+          "text": "Voltage dividers and sensors"
+        },
+        {
+          "t": "p",
+          "text": "A thermistor with a fixed resistor forms a divider. Its voltage changes with temperature and is read by the controller."
+        },
+        {
+          "t": "h",
+          "text": "Protection parts"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Zener diode",
+              "Clamps voltage"
+            ],
+            [
+              "Varistor",
+              "Absorbs mains surges"
+            ],
+            [
+              "Series fuse resistor",
+              "Opens on overload"
+            ],
+            [
+              "Diode across a coil",
+              "Absorbs switch-off spike"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Checking a regulator"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Measure the input.",
+            "Measure the output.",
+            "With power off, check for a short on the output.",
+            "Feel for heat only after isolation."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Good input with low output may mean a bad regulator or an overloaded output."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Heatsinks may be hot or live. Check before touching."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Always measure the input of a stage before blaming the stage."
+        },
+        {
+          "t": "h",
+          "text": "Why regulators fail"
+        },
+        {
+          "t": "p",
+          "text": "Heat is the main enemy. Poor contact with a heatsink, blocked ventilation or an overloaded output all raise temperature. Some regulators shut down when hot and recover when cool, giving a fault that comes and goes."
+        },
+        {
+          "t": "h",
+          "text": "Filter capacitors near regulators"
+        },
+        {
+          "t": "p",
+          "text": "Small capacitors at the input and output keep the regulator stable. A failed one can cause oscillation, which an oscilloscope shows as rapid ripple even though a meter reading looks nearly normal."
+        },
+        {
+          "t": "h",
+          "text": "Replacing parts"
+        },
+        {
+          "t": "p",
+          "text": "Match output voltage, current rating and pin order, because similar packages can have different pin layouts. Refit the insulating pad and heatsink exactly as found."
+        },
+        {
+          "t": "p",
+          "text": "Record the measured voltages beside the expected ones in your notes."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1336,6 +1468,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m06-l6",
       "explain": "A non-contact thermometer reads temperature from a distance, so you do not touch live parts. Fingers and metal tools risk shock and shorts."
+    },
+    {
+      "id": "m06-q33",
+      "q": "What carries the signal across an optocoupler?",
+      "options": [
+        "Light",
+        "A copper wire",
+        "Sound",
+        "Heat"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m06-l7",
+      "explain": "The two sides are electrically separate."
+    },
+    {
+      "id": "m06-q34",
+      "q": "A regulator drops 24 V to 12 V at 0.5 A. How much power becomes heat?",
+      "options": [
+        "12 W",
+        "6 W",
+        "18 W",
+        "0.5 W"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m06-l7",
+      "explain": "Heat is (24 − 12) V × 0.5 A = 6 W. The load itself receives the other 6 W."
+    },
+    {
+      "id": "m06-q35",
+      "q": "A regulator has correct input but nearly zero output. What should you check with power off?",
+      "options": [
+        "The mains plug colour",
+        "The paper path",
+        "A short on the output",
+        "The toner level"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m06-l7",
+      "explain": "A shorted load pulls the output down and may be the real fault."
     }
   ],
   "cards": [
@@ -1506,6 +1680,18 @@ OMM.registerModule({
       "front": "Safe way to find a hot part",
       "back": "Use a non-contact infrared thermometer or thermal camera. Do not touch powered boards.",
       "lesson": "m06-l6"
+    },
+    {
+      "id": "m06-c29",
+      "front": "What is a varistor for?",
+      "back": "Absorbing mains voltage surges.",
+      "lesson": "m06-l7"
+    },
+    {
+      "id": "m06-c30",
+      "front": "What does a three-terminal regulator do?",
+      "back": "Holds a steady output voltage from a higher input.",
+      "lesson": "m06-l7"
     }
   ]
 });

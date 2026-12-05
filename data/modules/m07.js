@@ -315,6 +315,10 @@ OMM.registerModule({
           "text": "This lesson explains how a switch-mode power supply works: its stages, the isolation barrier, PWM control and optocoupler feedback. Most modern office machines use one."
         },
         {
+          "t": "photo",
+          "name": "smps-board"
+        },
+        {
           "t": "diagram",
           "name": "smps-block"
         },
@@ -777,6 +781,134 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "If you are not trained for primary-side work, replace the whole supply module."
+        }
+      ]
+    },
+    {
+      "id": "m07-l7",
+      "title": "Surge protection, UPS and power quality",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the mains supply at the customer's site, which can cause faults that look like machine faults."
+        },
+        {
+          "t": "photo",
+          "name": "ups-rear"
+        },
+        {
+          "t": "h",
+          "text": "Power problems"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Problem",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Surge or spike",
+              "Brief high voltage"
+            ],
+            [
+              "Sag",
+              "Brief low voltage"
+            ],
+            [
+              "Brownout",
+              "Low voltage for a longer time"
+            ],
+            [
+              "Outage",
+              "No supply"
+            ],
+            [
+              "Noise",
+              "Disturbance from motors and other loads"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Protective equipment"
+        },
+        {
+          "t": "p",
+          "text": "A **surge protector** limits spikes. A **voltage stabiliser** corrects high or low voltage. A **UPS** supplies power from a battery during a cut."
+        },
+        {
+          "t": "h",
+          "text": "Laser printers and UPS"
+        },
+        {
+          "t": "p",
+          "text": "Laser printers and copiers draw a large current when the fuser heats. Many makers say not to run them from a small UPS. Read the manual."
+        },
+        {
+          "t": "h",
+          "text": "Sizing a UPS"
+        },
+        {
+          "t": "example",
+          "title": "Load estimate",
+          "steps": [
+            "A computer uses 150 W and a monitor 30 W, total 180 W.",
+            "Add 25% margin: 180 × 1.25 = 225 W.",
+            "Choose a UPS whose watt rating is at least 225 W.",
+            "The VA figure is higher than the watt figure, so check both."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Investigating site faults"
+        },
+        {
+          "t": "p",
+          "text": "Ask when faults happen. Resets at the same time each day may follow a lift, compressor or other large load. Check whether many devices share one socket strip."
+        },
+        {
+          "t": "h",
+          "text": "What to recommend"
+        },
+        {
+          "t": "p",
+          "text": "A separate, properly earthed circuit and suitable protection. Wiring work belongs to a qualified electrician."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not alter building wiring. A UPS output stays live with the plug out of the wall."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Check the supply before replacing parts for random resets."
+        },
+        {
+          "t": "h",
+          "text": "Gathering evidence"
+        },
+        {
+          "t": "p",
+          "text": "Ask the customer to log the date and time of each fault. Compare this with the machine's error log. Note what else was running. Where the budget allows, an electrician can fit a recorder that captures supply events over several days."
+        },
+        {
+          "t": "h",
+          "text": "UPS care"
+        },
+        {
+          "t": "p",
+          "text": "Batteries age even when unused. Run the self-test as the maker advises and replace batteries with the correct type. A UPS with a worn battery may drop the load at the first power cut."
+        },
+        {
+          "t": "h",
+          "text": "Extension leads"
+        },
+        {
+          "t": "p",
+          "text": "Chains of multi-way adaptors and long thin leads cause voltage drop, heat and loose contacts. Plug heavy loads straight into a wall socket."
         }
       ]
     }
@@ -1327,6 +1459,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m07-l6",
       "explain": "Earth continuity and insulation tests show the repair has not left a shock hazard. A working fan does not prove safety, and removing the limiter does not test safety."
+    },
+    {
+      "id": "m07-q37",
+      "q": "Which device gives power during a cut?",
+      "options": [
+        "UPS",
+        "Surge strip",
+        "Fuse",
+        "Varistor"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m07-l7",
+      "explain": "A UPS has a battery and inverter, so it keeps supplying power. A surge strip only limits spikes."
+    },
+    {
+      "id": "m07-q38",
+      "q": "What is a brownout?",
+      "options": [
+        "A very short spike",
+        "A long period of low voltage",
+        "Burnt insulation",
+        "A blown fuse"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m07-l7",
+      "explain": "In a brownout the supply stays on but below normal for a longer time. A spike is very short."
+    },
+    {
+      "id": "m07-q39",
+      "q": "A machine resets when a nearby compressor starts. What is the best step?",
+      "options": [
+        "Fit a larger fuse",
+        "Remove the earth",
+        "Have the supply checked and separated",
+        "Replace the toner"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m07-l7",
+      "explain": "The timing points to supply disturbance."
     }
   ],
   "cards": [
@@ -1509,6 +1683,18 @@ OMM.registerModule({
       "front": "Where are X and Y capacitors fitted?",
       "back": "X: across the mains lines. Y: from the mains to earth or to the secondary. Replace only with the same safety type.",
       "lesson": "m07-l6"
+    },
+    {
+      "id": "m07-c31",
+      "front": "Surge versus sag",
+      "back": "A surge is brief high voltage. A sag is brief low voltage.",
+      "lesson": "m07-l7"
+    },
+    {
+      "id": "m07-c32",
+      "front": "Why not run a laser printer from a small UPS?",
+      "back": "The fuser draws a large current that may overload it.",
+      "lesson": "m07-l7"
     }
   ]
 });

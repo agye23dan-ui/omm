@@ -69,7 +69,17 @@ var DIAGRAM_HOMES = {
   'service-job-flow': ['m17'],
   'atm-layout': ['m18'],
   'note-dispenser-path': ['m18'],
-  'atm-host-flow': ['m18']
+  'atm-host-flow': ['m18'],
+  'laser-unit': ['m13'],
+  'drum-layers': ['m13'],
+  'image-voltages': ['m13'],
+  'toner-particle': ['m13'],
+  'tandem-colour': ['m13'],
+  'inkjet-carriage': ['m12'],
+  'lcd-layers': ['m12'],
+  'adf-duplex': ['m14'],
+  'stepper-motor': ['m03'],
+  'shredder-circuit': ['m19']
 };
 
 var ALLOWED_KEYS = ['id', 'summary', 'outcomes', 'cheatsheet', 'lessons', 'practical', 'quiz', 'cards'];
@@ -258,6 +268,11 @@ function validateModule(m, course, id) {
             textProblems(b.title, bw + ' title', err, warn); lw += words(b.title);
             if (!Array.isArray(b.steps) || b.steps.length < 2) err(bw + ': needs at least 2 steps');
             else b.steps.forEach(function (s, si) { textProblems(s, bw + ' step ' + (si + 1), err, warn); lw += words(s); });
+            break;
+          case 'photo':
+            if (!(course.photos || {})[b.name]) err(bw + ': unknown photo "' + b.name + '"');
+            else if (!fs.existsSync(path.join(ROOT, 'images/photos', b.name + '.jpg'))) err(bw + ': photo file is missing for "' + b.name + '"');
+            else ['alt', 'caption', 'author', 'licence', 'source'].forEach(function (k) { if (!course.photos[b.name][k]) err(bw + ': photo "' + b.name + '" has no ' + k); });
             break;
           case 'diagram':
             if (course.diagrams.indexOf(b.name) === -1) err(bw + ': unknown diagram "' + b.name + '"');

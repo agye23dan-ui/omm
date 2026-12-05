@@ -21,19 +21,19 @@ var DEFS = '<linearGradient id="omMetal" x1="0" y1="0" x2="1" y2="1"><stop offse
   '<linearGradient id="omGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6a22"/><stop offset=".4" stop-color="#e6c263"/><stop offset="1" stop-color="#8a6a22"/></linearGradient>' +
   '<pattern id="omBeads" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#5a4a66"/><circle cx="4.5" cy="4.5" r="3.6" fill="#b9a9c8" stroke="#2a2030" stroke-width=".6"/></pattern>';
 
-function R(x, y, w, h, rx, fill, stroke, sw) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + rx + '" style="fill:' + fill + ';stroke:' + (stroke || '#3b4148') + ';stroke-width:' + (sw || 1.3) + '"/>'; }
-function C(x, y, r, fill, stroke, sw) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" style="fill:' + fill + ';stroke:' + (stroke || '#3b4148') + ';stroke-width:' + (sw || 1.3) + '"/>'; }
+export function R(x, y, w, h, rx, fill, stroke, sw) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + rx + '" style="fill:' + fill + ';stroke:' + (stroke || '#3b4148') + ';stroke-width:' + (sw || 1.3) + '"/>'; }
+export function C(x, y, r, fill, stroke, sw) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" style="fill:' + fill + ';stroke:' + (stroke || '#3b4148') + ';stroke-width:' + (sw || 1.3) + '"/>'; }
 function lab(x, y, s, anchor, sz) { return '<text x="' + x + '" y="' + y + '" class="tsm"' + (anchor ? ' text-anchor="' + anchor + '"' : '') + (sz ? ' style="font-size:' + sz + 'px"' : '') + '>' + s + '</text>'; }
-function lead(d) { return '<path d="' + d + '" class="k2"/>'; }
-function S(w, h, title, desc, body) { return wrap(w, h, title, desc, body, DEFS); }
+export function lead(d) { return '<path d="' + d + '" class="k2"/>'; }
+export function S(w, h, title, desc, body) { return wrap(w, h, title, desc, body, DEFS); }
 
 /* A rubber or steel roller seen end-on. */
-function roller(x, y, r, kind) {
+export function roller(x, y, r, kind) {
   var fill = kind === 'rubber' ? 'url(#omRubber)' : kind === 'hot' ? 'url(#omHot)' : 'url(#omRoll)';
   return C(x, y, r, fill) + C(x, y, Math.max(2.4, r * .22), 'url(#omMetal)', '#3b4148', 1) + '<circle cx="' + (x - r * .3) + '" cy="' + (y - r * .35) + '" r="' + (r * .18) + '" fill="#fff" opacity=".45"/>';
 }
 /* A toner dot. */
-function toner(x, y, r) { return '<circle cx="' + x + '" cy="' + y + '" r="' + (r || 1.8) + '" fill="url(#omToner)"/>'; }
+export function toner(x, y, r) { return '<circle cx="' + x + '" cy="' + y + '" r="' + (r || 1.8) + '" fill="url(#omToner)"/>'; }
 /* A sheet of paper seen edge-on, with optional toner dots on top. */
 function sheet(d, withToner) {
   var s = '<path d="' + d + '" fill="none" stroke="#1d2024" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="' + d + '" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>';

@@ -60,12 +60,17 @@ window.OMM.index = {
      "id": "m01-l6",
      "title": "Professional conduct and customers",
      "minutes": 9
+    },
+    {
+     "id": "m01-l7",
+     "title": "Environment, electronic waste and workshop housekeeping",
+     "minutes": 6
     }
    ],
-   "minutes": 63,
-   "words": 3431,
-   "quiz": 33,
-   "cards": 28,
+   "minutes": 69,
+   "words": 3755,
+   "quiz": 36,
+   "cards": 30,
    "cases": [
     {
      "id": "m01-d1",
@@ -121,12 +126,17 @@ window.OMM.index = {
      "id": "m02-l6",
      "title": "Finding and checking information",
      "minutes": 9
+    },
+    {
+     "id": "m02-l7",
+     "title": "Test pages, service modes and diagnostic tools",
+     "minutes": 6
     }
    ],
-   "minutes": 64,
-   "words": 3387,
-   "quiz": 32,
-   "cards": 30,
+   "minutes": 70,
+   "words": 3700,
+   "quiz": 35,
+   "cards": 32,
    "cases": [
     {
      "id": "m02-d1",
@@ -182,12 +192,17 @@ window.OMM.index = {
      "id": "m03-l6",
      "title": "Systematic electrical fault diagnosis",
      "minutes": 9
+    },
+    {
+     "id": "m03-l7",
+     "title": "Electric motors in office machines",
+     "minutes": 6
     }
    ],
-   "minutes": 58,
-   "words": 3172,
-   "quiz": 32,
-   "cards": 28,
+   "minutes": 64,
+   "words": 3434,
+   "quiz": 35,
+   "cards": 30,
    "cases": [
     {
      "id": "m03-d1",
@@ -243,12 +258,17 @@ window.OMM.index = {
      "id": "m04-l6",
      "title": "Diagnosing mechanical faults",
      "minutes": 10
+    },
+    {
+     "id": "m04-l7",
+     "title": "Bearings, belts, clutches and drive calculations",
+     "minutes": 6
     }
    ],
-   "minutes": 63,
-   "words": 3349,
-   "quiz": 36,
-   "cards": 30,
+   "minutes": 69,
+   "words": 3627,
+   "quiz": 39,
+   "cards": 32,
    "cases": [
     {
      "id": "m04-d1",
@@ -304,12 +324,17 @@ window.OMM.index = {
      "id": "m05-l6",
      "title": "Testing and adjusting after repair",
      "minutes": 9
+    },
+    {
+     "id": "m05-l7",
+     "title": "Connectors, wiring harnesses and flat cables",
+     "minutes": 6
     }
    ],
-   "minutes": 58,
-   "words": 3311,
-   "quiz": 32,
-   "cards": 28,
+   "minutes": 64,
+   "words": 3606,
+   "quiz": 35,
+   "cards": 30,
    "cases": [
     {
      "id": "m05-d1",
@@ -365,12 +390,17 @@ window.OMM.index = {
      "id": "m06-l6",
      "title": "Reading schematics and finding analogue faults",
      "minutes": 8
+    },
+    {
+     "id": "m06-l7",
+     "title": "Voltage regulators, optocouplers and common analogue circuits",
+     "minutes": 5
     }
    ],
-   "minutes": 56,
-   "words": 2973,
-   "quiz": 32,
-   "cards": 28,
+   "minutes": 61,
+   "words": 3272,
+   "quiz": 35,
+   "cards": 30,
    "cases": [
     {
      "id": "m06-d1",
@@ -426,12 +456,17 @@ window.OMM.index = {
      "id": "m07-l6",
      "title": "Safe testing and repair",
      "minutes": 8
+    },
+    {
+     "id": "m07-l7",
+     "title": "Surge protection, UPS and power quality",
+     "minutes": 6
     }
    ],
-   "minutes": 54,
-   "words": 2915,
-   "quiz": 36,
-   "cards": 30,
+   "minutes": 60,
+   "words": 3218,
+   "quiz": 39,
+   "cards": 32,
    "cases": [
     {
      "id": "m07-d1",
@@ -487,12 +522,17 @@ window.OMM.index = {
      "id": "m08-l6",
      "title": "Diagnosing digital faults",
      "minutes": 9
+    },
+    {
+     "id": "m08-l7",
+     "title": "How a controller runs a machine",
+     "minutes": 5
     }
    ],
-   "minutes": 61,
-   "words": 3338,
-   "quiz": 42,
-   "cards": 30,
+   "minutes": 66,
+   "words": 3641,
+   "quiz": 45,
+   "cards": 32,
    "cases": [
     {
      "id": "m08-d1",
@@ -548,12 +588,17 @@ window.OMM.index = {
      "id": "m09-l6",
      "title": "Troubleshooting software faults",
      "minutes": 9
+    },
+    {
+     "id": "m09-l7",
+     "title": "Printer sharing, print servers and drivers across a network",
+     "minutes": 6
     }
    ],
-   "minutes": 54,
-   "words": 2864,
-   "quiz": 36,
-   "cards": 29,
+   "minutes": 60,
+   "words": 3149,
+   "quiz": 39,
+   "cards": 31,
    "cases": [
     {
      "id": "m09-d1",
@@ -609,12 +654,17 @@ window.OMM.index = {
      "id": "m10-l6",
      "title": "Testing and troubleshooting links",
      "minutes": 11
+    },
+    {
+     "id": "m10-l7",
+     "title": "Wireless networking for office machines",
+     "minutes": 5
     }
    ],
-   "minutes": 64,
-   "words": 3438,
-   "quiz": 32,
-   "cards": 32,
+   "minutes": 69,
+   "words": 3698,
+   "quiz": 35,
+   "cards": 34,
    "cases": [
     {
      "id": "m10-d1",
@@ -670,12 +720,17 @@ window.OMM.index = {
      "id": "m11-l6",
      "title": "Preventive maintenance and handover",
      "minutes": 8
+    },
+    {
+     "id": "m11-l7",
+     "title": "Laptops and portable computers",
+     "minutes": 5
     }
    ],
-   "minutes": 54,
-   "words": 2749,
-   "quiz": 42,
-   "cards": 30,
+   "minutes": 59,
+   "words": 2995,
+   "quiz": 45,
+   "cards": 32,
    "cases": [
     {
      "id": "m11-d1",
@@ -731,12 +786,27 @@ window.OMM.index = {
      "id": "m12-l6",
      "title": "Servicing procedure and maintenance kits",
      "minutes": 9
+    },
+    {
+     "id": "m12-l7",
+     "title": "Inkjet printers in depth",
+     "minutes": 6
+    },
+    {
+     "id": "m12-l8",
+     "title": "Dot-matrix and thermal printers in depth",
+     "minutes": 6
+    },
+    {
+     "id": "m12-l9",
+     "title": "Monitors in depth",
+     "minutes": 6
     }
    ],
-   "minutes": 65,
-   "words": 3286,
-   "quiz": 40,
-   "cards": 31,
+   "minutes": 83,
+   "words": 4036,
+   "quiz": 49,
+   "cards": 37,
    "cases": [
     {
      "id": "m12-d1",
@@ -873,12 +943,22 @@ window.OMM.index = {
      "id": "m14-l6",
      "title": "Peripherals, options and service",
      "minutes": 11
+    },
+    {
+     "id": "m14-l7",
+     "title": "Fax machines in depth",
+     "minutes": 6
+    },
+    {
+     "id": "m14-l8",
+     "title": "Document feeders and duplex units in depth",
+     "minutes": 6
     }
    ],
-   "minutes": 71,
-   "words": 3679,
-   "quiz": 36,
-   "cards": 28,
+   "minutes": 83,
+   "words": 4157,
+   "quiz": 42,
+   "cards": 32,
    "cases": [
     {
      "id": "m14-d1",
@@ -934,12 +1014,17 @@ window.OMM.index = {
      "id": "m15-l6",
      "title": "Diagnosing and servicing sales equipment",
      "minutes": 9
+    },
+    {
+     "id": "m15-l7",
+     "title": "Label printers and point-of-sale peripherals",
+     "minutes": 5
     }
    ],
-   "minutes": 57,
-   "words": 3121,
-   "quiz": 45,
-   "cards": 34,
+   "minutes": 62,
+   "words": 3360,
+   "quiz": 48,
+   "cards": 36,
    "cases": [
     {
      "id": "m15-d1",
@@ -995,12 +1080,17 @@ window.OMM.index = {
      "id": "m16-l6",
      "title": "Records and follow-up",
      "minutes": 9
+    },
+    {
+     "id": "m16-l7",
+     "title": "Using device web pages and remote monitoring",
+     "minutes": 5
     }
    ],
-   "minutes": 60,
-   "words": 3075,
-   "quiz": 34,
-   "cards": 32,
+   "minutes": 65,
+   "words": 3362,
+   "quiz": 37,
+   "cards": 34,
    "cases": [
     {
      "id": "m16-d1",
@@ -1056,12 +1146,17 @@ window.OMM.index = {
      "id": "m17-l6",
      "title": "Maintenance programmes and running a service business",
      "minutes": 9
+    },
+    {
+     "id": "m17-l7",
+     "title": "Meter readings, contracts and cost control",
+     "minutes": 5
     }
    ],
-   "minutes": 51,
-   "words": 2729,
-   "quiz": 34,
-   "cards": 30,
+   "minutes": 56,
+   "words": 2988,
+   "quiz": 37,
+   "cards": 32,
    "cases": [
     {
      "id": "m17-d1",
@@ -1117,12 +1212,17 @@ window.OMM.index = {
      "id": "m18-l6",
      "title": "Diagnosing and servicing ATMs",
      "minutes": 7
+    },
+    {
+     "id": "m18-l7",
+     "title": "ATM installation and preventive care",
+     "minutes": 5
     }
    ],
-   "minutes": 47,
-   "words": 2484,
-   "quiz": 32,
-   "cards": 32,
+   "minutes": 52,
+   "words": 2709,
+   "quiz": 35,
+   "cards": 34,
    "cases": [
     {
      "id": "m18-d1",
@@ -1654,13 +1754,13 @@ window.OMM.index = {
   "lookupLesson": "m02-l4"
  },
  "totals": {
-  "lessons": 120,
-  "minutes": 1177,
-  "quiz": 689,
-  "cards": 573,
-  "words": 61926,
+  "lessons": 140,
+  "minutes": 1289,
+  "quiz": 749,
+  "cards": 613,
+  "words": 67332,
   "cases": 57,
   "faults": 242
  },
- "examPool": 689
+ "examPool": 749
 };

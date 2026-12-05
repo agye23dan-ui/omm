@@ -78,6 +78,8 @@ Block types (the `t` field):
 | worked example | `{ t: 'example', title: '...', steps: ['...', '...'] }` | A calculation or procedure worked step by step with real numbers. Check the arithmetic twice. |
 | diagram | `{ t: 'diagram', name: 'ohm-triangle' }` | One of the prepared diagrams listed below. Only use a diagram in the lesson indicated for it. |
 
+| photo | `{ t: 'photo', name: 'opc-drum' }` | A real photograph listed in `photos` in `data/course.js`. Use only public domain or Creative Commons (BY, BY-SA) images, and record author, licence and source. |
+
 Every module must contain at least one `safety` note. Every lesson must contain at least one `key` or `tip` note. Every lesson must start with a `p` block that says what the lesson covers in the first sentence.
 
 Prepared diagrams (already drawn, do not describe them as images; refer to them as "the diagram"):
@@ -90,7 +92,7 @@ Prepared diagrams (already drawn, do not describe them as images; refer to them 
 - `network-topologies`: star, bus, ring and mesh. Use in m10.
 - `paper-path`: side view of a paper path from tray to output with rollers, sensors and typical jam zones. Use in m04 and m13.
 
-Forty-six more diagrams are drawn in `js/dg-foundations.js`, `js/dg-electronics.js`, `js/dg-machines.js` and `js/dg-practice.js`. The full list, and the modules each may be used in, is `DIAGRAM_HOMES` in `tests/validate.js`. Examples: `multimeter-panel` (m02), `ac-waveform` and `live-neutral-earth` (m03), `gear-ratio` (m04), `solder-joints` (m05), `diode-symbols` and `opamp-gain` (m06), `logic-gates` (m08), `rj45-t568` (m10), `fuser-cross-section` (m13), `ean13` (m15), `atm-layout` (m18).
+Forty-six more diagrams are drawn in `js/dg-foundations.js`, `js/dg-electronics.js`, `js/dg-machines.js`, `js/dg-practice.js` and `js/dg-topics.js`. The full list, and the modules each may be used in, is `DIAGRAM_HOMES` in `tests/validate.js`. Examples: `multimeter-panel` (m02), `ac-waveform` and `live-neutral-earth` (m03), `gear-ratio` (m04), `solder-joints` (m05), `diode-symbols` and `opamp-gain` (m06), `logic-gates` (m08), `rj45-t568` (m10), `fuser-cross-section` (m13), `ean13` (m15), `atm-layout` (m18).
 
 To add a diagram: write it with the helpers in `js/dg-kit.js` and register it with `reg(name, caption, build)`, add its name to `diagrams` in `data/course.js` and to `DIAGRAM_HOMES`, then place `{ t: 'diagram', name: '...' }` in the lesson. Draw with the `.dg` classes only, so it follows light and dark themes. Check it renders at phone width with no clipped text.
 

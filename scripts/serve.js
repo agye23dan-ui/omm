@@ -4,7 +4,7 @@
 var http = require('http'), fs = require('fs'), path = require('path');
 var ROOT = path.resolve(__dirname, '..');
 var port = parseInt(process.argv[2], 10) || 8080;
-var TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
+var TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2' };
 http.createServer(function (req, res) {
   var p = decodeURIComponent(req.url.split('?')[0]);
   if (p === '/') p = '/index.html';

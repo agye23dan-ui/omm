@@ -897,6 +897,290 @@ OMM.registerModule({
           "text": "Record the original settings before you change them."
         }
       ]
+    },
+    {
+      "id": "m14-l7",
+      "title": "Fax machines in depth",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the stand-alone fax machine and the fax section of multifunction products: their parts, how a page travels, and how to isolate faults."
+        },
+        {
+          "t": "photo",
+          "name": "fax-machine"
+        },
+        {
+          "t": "h",
+          "text": "Parts of a fax"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Document feeder",
+              "Moves the original past the sensor"
+            ],
+            [
+              "Image sensor",
+              "Reads each line"
+            ],
+            [
+              "Modem",
+              "Turns data into tones for the line and back"
+            ],
+            [
+              "Line interface",
+              "Connects safely to the telephone line"
+            ],
+            [
+              "Memory",
+              "Stores pages for sending or when paper is out"
+            ],
+            [
+              "Printer",
+              "Thermal, inkjet or laser, for received pages"
+            ],
+            [
+              "Control panel",
+              "Numbers, settings and reports"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Sending a page"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "The original is scanned into lines of dots.",
+            "The data is **compressed** so that white space takes little time.",
+            "The machine dials and the two ends exchange tones, called the **handshake**.",
+            "They agree speed and resolution.",
+            "Page data is sent and checked.",
+            "The far end confirms and the call ends."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Resolution"
+        },
+        {
+          "t": "p",
+          "text": "Standard mode is the fastest. Fine mode doubles the vertical detail, so a page takes longer. Photo or superfine modes take longer still."
+        },
+        {
+          "t": "h",
+          "text": "Useful settings"
+        },
+        {
+          "t": "p",
+          "text": "Station name and number, date and time, receive mode, ring count, speed limit and error correction. A wrong clock gives wrong headers and reports."
+        },
+        {
+          "t": "h",
+          "text": "Isolating faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Test",
+            "If it fails"
+          ],
+          "rows": [
+            [
+              "Copy a page on the fax",
+              "Scanner or printer fault"
+            ],
+            [
+              "Plug a telephone into the same socket",
+              "Line fault"
+            ],
+            [
+              "Send to a known-good fax",
+              "Machine settings or modem"
+            ],
+            [
+              "Receive from a known-good fax",
+              "Receive mode or ring setting"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Blank pages at the far end",
+          "steps": [
+            "The other office receives blank sheets.",
+            "A local copy on your machine is also blank.",
+            "The scanner side is at fault, or the original was loaded wrong side up.",
+            "Check loading first, then the sensor and its glass."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Disconnect the telephone line and mains before opening the machine. Avoid working on lines during storms."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A local copy tells you whether the fault is in your own scanner and printer or in the link."
+        },
+        {
+          "t": "h",
+          "text": "Keeping records"
+        },
+        {
+          "t": "p",
+          "text": "Print the activity report before a repair. It shows when failures began and which numbers are affected."
+        }
+      ]
+    },
+    {
+      "id": "m14-l8",
+      "title": "Document feeders and duplex units in depth",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the document feeder and duplex unit, two assemblies that cause many jams because they turn paper through tight paths."
+        },
+        {
+          "t": "photo",
+          "name": "document-feeder"
+        },
+        {
+          "t": "h",
+          "text": "Types of feeder"
+        },
+        {
+          "t": "p",
+          "text": "A **reversing feeder** scans one side, turns the original over, and scans the other. A **single-pass duplex feeder** has two sensors and reads both sides at once, so it is faster and handles the paper less."
+        },
+        {
+          "t": "diagram",
+          "name": "adf-duplex"
+        },
+        {
+          "t": "h",
+          "text": "Feeder parts"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Pick roller",
+              "Takes originals from the stack"
+            ],
+            [
+              "Separation roller or pad",
+              "Stops double feeding"
+            ],
+            [
+              "Registration roller",
+              "Squares the sheet"
+            ],
+            [
+              "Document sensors",
+              "Detect presence and size"
+            ],
+            [
+              "Slit glass",
+              "Window where the sheet is read"
+            ],
+            [
+              "Open and closed sensor",
+              "Detects a raised feeder"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Common feeder faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely cause"
+          ],
+          "rows": [
+            [
+              "Multi-feed",
+              "Worn separation pad"
+            ],
+            [
+              "Skew",
+              "Guides, uneven roller wear"
+            ],
+            [
+              "Black line on feeder copies only",
+              "Dirt on slit glass"
+            ],
+            [
+              "No feed",
+              "Pick roller, sensor flag, clutch"
+            ],
+            [
+              "Marks on originals",
+              "Dirty or damaged rollers"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Duplex unit"
+        },
+        {
+          "t": "p",
+          "text": "After the first side is fused, exit rollers reverse the sheet into the duplex path. A sensor times its return to registration. Curled, damp or very heavy paper jams here. The maker states which weights may be printed on both sides."
+        },
+        {
+          "t": "h",
+          "text": "Cleaning and replacing"
+        },
+        {
+          "t": "p",
+          "text": "Clean rollers with the approved cleaner. Replace pick and separation parts as a set where the manual says so, then reset the counter and run a mixed test of single and double sided sheets."
+        },
+        {
+          "t": "example",
+          "title": "Reading the pattern",
+          "steps": [
+            "Single sided printing works. Double sided jobs jam after side one.",
+            "The feed from the tray and the fuser are working.",
+            "Suspect the reversing rollers, the duplex path, its sensor or unsuitable paper."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "The duplex path often runs beside the fuser. Let it cool before reaching in."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Remove staples and clips from originals and flatten folds before using the feeder."
+        },
+        {
+          "t": "h",
+          "text": "Testing a feeder"
+        },
+        {
+          "t": "p",
+          "text": "Make a test set with numbered pages. Run it single sided and then two sided. Check page order, skew, margins and marks on the originals. Use a ruler pattern to check that the feeder's speed does not stretch or shrink the image."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1446,6 +1730,90 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m14-l6",
       "explain": "Fitting an option with power on is unsafe and can damage boards, so power is off first. Enabling and testing come after fitting, so any order that enables first cannot be right."
+    },
+    {
+      "id": "m14-q37",
+      "q": "What is the fax handshake?",
+      "options": [
+        "The exchange of tones to agree settings",
+        "The feeding of the original",
+        "The printing of a report",
+        "The clearing of memory"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m14-l7",
+      "explain": "The two machines agree speed and resolution before page data is sent."
+    },
+    {
+      "id": "m14-q38",
+      "q": "Why does fine mode take longer than standard mode?",
+      "options": [
+        "The dialling is slower",
+        "There are more lines to send",
+        "The printer cools down",
+        "The line voltage falls"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m14-l7",
+      "explain": "Fine mode scans more lines on each page, so there is more data to send down the line."
+    },
+    {
+      "id": "m14-q39",
+      "q": "Copies are good but no fax can be sent, and a telephone on the socket has no tone. What is faulty?",
+      "options": [
+        "The scanner",
+        "The printer",
+        "The line or socket",
+        "The memory"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m14-l7",
+      "explain": "The telephone test removes the fax from the picture."
+    },
+    {
+      "id": "m14-q40",
+      "q": "What does a single-pass duplex feeder do?",
+      "options": [
+        "Turns each sheet over twice",
+        "Prints two pages per side",
+        "Staples the originals",
+        "Reads both sides in one pass"
+      ],
+      "answer": 3,
+      "level": 1,
+      "lesson": "m14-l8",
+      "explain": "It has two reading points, so both sides are scanned while the sheet passes through once."
+    },
+    {
+      "id": "m14-q41",
+      "q": "Feeder copies show a line but platen copies do not. Where is the dirt most likely?",
+      "options": [
+        "On the slit glass",
+        "On the drum",
+        "On the fuser roller",
+        "On the platen centre"
+      ],
+      "answer": 0,
+      "level": 2,
+      "lesson": "m14-l8",
+      "explain": "Only the feeder reads through the narrow slit."
+    },
+    {
+      "id": "m14-q42",
+      "q": "Jobs jam only on two-sided printing. Which area should you examine?",
+      "options": [
+        "The toner supply",
+        "The reversing and duplex path",
+        "The laser unit",
+        "The fax modem"
+      ],
+      "answer": 1,
+      "level": 3,
+      "lesson": "m14-l8",
+      "explain": "Single-sided success shows the main path works."
     }
   ],
   "cards": [
@@ -1616,6 +1984,30 @@ OMM.registerModule({
       "front": "What should a service report contain?",
       "back": "Machine and counter, fault, cause, action, parts, tests and results, and anything the customer must do.",
       "lesson": "m14-l6"
+    },
+    {
+      "id": "m14-c29",
+      "front": "What does a fax modem do?",
+      "back": "Converts page data to tones for the telephone line and back again.",
+      "lesson": "m14-l7"
+    },
+    {
+      "id": "m14-c30",
+      "front": "Fax local copy test",
+      "back": "A good copy shows scanner and printer work, so look at the line or settings.",
+      "lesson": "m14-l7"
+    },
+    {
+      "id": "m14-c31",
+      "front": "Reversing feeder",
+      "back": "Scans one side, turns the original over, then scans the other.",
+      "lesson": "m14-l8"
+    },
+    {
+      "id": "m14-c32",
+      "front": "Main cause of multi-feeds in a feeder",
+      "back": "A worn separation pad or roller.",
+      "lesson": "m14-l8"
     }
   ]
 });

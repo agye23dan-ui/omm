@@ -209,6 +209,10 @@ OMM.registerModule({
           "text": "This lesson explains the laser printer engine: the six steps that put toner on the page, and the main parts that do the work. It also covers the hazards you must respect when you open one."
         },
         {
+          "t": "photo",
+          "name": "toner-cartridge"
+        },
+        {
           "t": "h",
           "text": "The six steps"
         },
@@ -383,6 +387,10 @@ OMM.registerModule({
           "text": "This lesson covers servicing inkjet and dot-matrix printers: print heads, blocked nozzles, ink systems, waste ink pads, alignment, ribbons and head care."
         },
         {
+          "t": "photo",
+          "name": "inkjet-print-head"
+        },
+        {
           "t": "h",
           "text": "Inkjet heads and nozzles"
         },
@@ -530,6 +538,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "This lesson covers how flatbed scanners and monitors are built, how resolution and calibration affect results, and the faults you will meet most often."
+        },
+        {
+          "t": "photo",
+          "name": "flatbed-scanner"
         },
         {
           "t": "h",
@@ -995,6 +1007,431 @@ OMM.registerModule({
           "t": "note",
           "kind": "safety",
           "text": "Let the fuser cool before you remove it. Switch off, unplug and use a wrist strap when handling boards."
+        }
+      ]
+    },
+    {
+      "id": "m12-l7",
+      "title": "Inkjet printers in depth",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson takes a closer look at inkjet printers: their mechanisms, the print sequence, ink behaviour and how to find faults. Inkjets are common in homes and small offices."
+        },
+        {
+          "t": "photo",
+          "name": "inkjet-cartridge"
+        },
+        {
+          "t": "h",
+          "text": "Main assemblies"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Assembly",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Print head",
+              "Fires drops of ink through tiny nozzles"
+            ],
+            [
+              "Carriage and belt",
+              "Move the head across the paper"
+            ],
+            [
+              "Encoder strip and sensor",
+              "Report carriage position"
+            ],
+            [
+              "Paper feed motor and rollers",
+              "Advance the paper in small steps"
+            ],
+            [
+              "Service station",
+              "Caps, wipes and primes the head"
+            ],
+            [
+              "Waste ink pad",
+              "Absorbs ink used in cleaning"
+            ],
+            [
+              "Main board",
+              "Turns the job into drop patterns"
+            ]
+          ]
+        },
+        {
+          "t": "diagram",
+          "name": "inkjet-carriage"
+        },
+        {
+          "t": "h",
+          "text": "The print sequence"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "The printer starts and finds the carriage home position.",
+            "It uncaps the head and may fire a few drops to clear nozzles.",
+            "A sheet is picked and positioned.",
+            "The carriage sweeps across while nozzles fire.",
+            "The paper advances by one band.",
+            "Steps 4 and 5 repeat, then the sheet is ejected and the head is capped."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Ink"
+        },
+        {
+          "t": "p",
+          "text": "**Dye ink** gives bright colour but may fade or run when wet. **Pigment ink** holds solid particles, resists water better and is often used for black text. Ink that stands unused dries in the nozzles, so occasional printing helps."
+        },
+        {
+          "t": "h",
+          "text": "Cartridge and tank systems"
+        },
+        {
+          "t": "p",
+          "text": "Cartridge printers have a low price to buy but may cost more per page. **Ink tank** printers are refilled from bottles. Air in the tubes of a tank system causes gaps until it is primed as the maker describes."
+        },
+        {
+          "t": "h",
+          "text": "Fault guide"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Check"
+          ],
+          "rows": [
+            [
+              "Carriage error",
+              "Obstruction, belt, encoder strip, motor"
+            ],
+            [
+              "One colour missing",
+              "Nozzle check, ink level, contacts"
+            ],
+            [
+              "Vertical lines look stepped",
+              "Alignment"
+            ],
+            [
+              "Horizontal stripes",
+              "Nozzles, paper setting, feed"
+            ],
+            [
+              "Waste ink full message",
+              "Replace pad or box by the maker's procedure"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Finding a carriage fault",
+          "steps": [
+            "The carriage moves a short way and stops with an error.",
+            "With power off, move it gently by hand where the maker allows.",
+            "It catches on a scrap of label backing.",
+            "Remove the scrap, clean the encoder strip as allowed and run a self-test."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Unplug before reaching inside. Wear gloves when handling waste ink pads."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Always print a nozzle check before and after any head service so you can compare."
+        }
+      ]
+    },
+    {
+      "id": "m12-l8",
+      "title": "Dot-matrix and thermal printers in depth",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers two technologies that remain important in banks, shops, warehouses and schools: dot-matrix impact printing and thermal printing."
+        },
+        {
+          "t": "photo",
+          "name": "dot-matrix-printer"
+        },
+        {
+          "t": "h",
+          "text": "Dot-matrix parts"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Print head",
+              "Pins strike through the ribbon"
+            ],
+            [
+              "Ribbon cartridge",
+              "Holds the inked fabric loop"
+            ],
+            [
+              "Platen",
+              "Firm surface behind the paper"
+            ],
+            [
+              "Carriage, belt and motor",
+              "Move the head"
+            ],
+            [
+              "Tractor feed",
+              "Pulls continuous paper by edge holes"
+            ],
+            [
+              "Paper sensor",
+              "Detects paper end"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Why they are still used"
+        },
+        {
+          "t": "p",
+          "text": "Because the pins strike the paper, they print through **multipart forms**, giving copies at once. Ribbons are cheap. They tolerate dusty places. They are noisy and slow for graphics."
+        },
+        {
+          "t": "h",
+          "text": "Adjustments"
+        },
+        {
+          "t": "p",
+          "text": "Set the **platen gap** lever for the number of layers. Set the paper path lever for tractor or single sheets. Align the printing if bidirectional lines do not meet."
+        },
+        {
+          "t": "h",
+          "text": "Dot-matrix faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely cause"
+          ],
+          "rows": [
+            [
+              "White horizontal line through characters",
+              "Stuck or broken pin"
+            ],
+            [
+              "Ink smears",
+              "Gap too small, ribbon loose"
+            ],
+            [
+              "Paper climbs or tears",
+              "Tractor settings or perforation holes"
+            ],
+            [
+              "Head stops mid-line",
+              "Overheating, obstruction, motor"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Thermal printing"
+        },
+        {
+          "t": "p",
+          "text": "**Direct thermal** printers heat coated paper that darkens. There is no ink, but prints fade with heat and light. **Thermal transfer** printers melt ink from a ribbon onto the label, giving longer-lasting output."
+        },
+        {
+          "t": "h",
+          "text": "Thermal care"
+        },
+        {
+          "t": "p",
+          "text": "Clean the head with the method the maker gives, often a cleaning pen or isopropyl alcohol on a lint-free swab with power off. Never scrape it. A permanent thin blank line along the feed direction suggests dead heating dots."
+        },
+        {
+          "t": "example",
+          "title": "Which thermal method",
+          "steps": [
+            "A warehouse needs labels that last a year on shelves in sunlight.",
+            "Direct thermal labels would fade.",
+            "Choose thermal transfer with a suitable ribbon and label material."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Print heads get hot. Let them cool and unplug before touching."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Match the technology to how long the print must last and how many copies are needed."
+        },
+        {
+          "t": "h",
+          "text": "Label and paper handling"
+        },
+        {
+          "t": "p",
+          "text": "Use media that suits the printer. Wrong width wears the head where it touches bare platen. For continuous forms, align the paper stack straight behind the printer so that it does not pull to one side."
+        }
+      ]
+    },
+    {
+      "id": "m12-l9",
+      "title": "Monitors in depth",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson explains how flat monitors work and how to diagnose them without taking unnecessary risks."
+        },
+        {
+          "t": "h",
+          "text": "How an LCD makes a picture"
+        },
+        {
+          "t": "p",
+          "text": "A **backlight** shines through layers. Liquid crystals at each point twist to let more or less light through. Colour filters give red, green and blue **subpixels**. An **OLED** screen is different: each pixel makes its own light, so it needs no backlight."
+        },
+        {
+          "t": "diagram",
+          "name": "lcd-layers"
+        },
+        {
+          "t": "h",
+          "text": "Specifications"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Resolution",
+              "Pixels across and down, such as 1920 × 1080"
+            ],
+            [
+              "Refresh rate",
+              "Pictures shown per second, in Hz"
+            ],
+            [
+              "Brightness",
+              "Light output"
+            ],
+            [
+              "Native resolution",
+              "The panel's own pixel grid, which gives the sharpest image"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Panel types"
+        },
+        {
+          "t": "p",
+          "text": "**TN** panels respond quickly but colours shift at an angle. **IPS** panels keep colour better from the side. **VA** panels give high contrast."
+        },
+        {
+          "t": "h",
+          "text": "Boards inside"
+        },
+        {
+          "t": "p",
+          "text": "The power board makes the supply voltages and may drive the backlight. The main board handles inputs and on-screen menus. A timing board drives the panel rows and columns."
+        },
+        {
+          "t": "h",
+          "text": "Fault guide"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely area"
+          ],
+          "rows": [
+            [
+              "No power lamp",
+              "Lead, adaptor, power board"
+            ],
+            [
+              "Lamp on, no picture",
+              "Input, cable, computer, backlight"
+            ],
+            [
+              "Flicker",
+              "Cable, refresh setting, power board capacitors"
+            ],
+            [
+              "Single bright or dark dot",
+              "Pixel defect in the panel"
+            ],
+            [
+              "Line across screen",
+              "Panel or its flat cable"
+            ],
+            [
+              "Blurred picture",
+              "Not set to native resolution"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Torch test",
+          "steps": [
+            "The screen looks black but the power lamp is on.",
+            "Shine a torch at an angle and look closely.",
+            "A faint desktop is visible.",
+            "The panel receives a picture, so the backlight or its supply has failed."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not open a monitor without training. Capacitors on the power board can hold a dangerous charge."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Swap the cable and try another computer before opening anything."
+        },
+        {
+          "t": "h",
+          "text": "Handling and disposal"
+        },
+        {
+          "t": "p",
+          "text": "Lift a monitor by its frame, not the screen. Transport it upright and padded. Some older backlights use fluorescent tubes containing mercury, so dispose of them through an electronic waste service."
+        },
+        {
+          "t": "h",
+          "text": "Reporting to the customer"
+        },
+        {
+          "t": "p",
+          "text": "State whether the fault is in the cable, the computer or the monitor, and whether repair costs more than replacement."
         }
       ]
     }
@@ -1603,6 +2040,132 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m12-l6",
       "explain": "Machines can keep copies of documents. These belong to the customer, so they are erased, or handled as the customer requires. Copying them away breaks confidentiality."
+    },
+    {
+      "id": "m12-q41",
+      "q": "Where does an inkjet head rest when it is not printing?",
+      "options": [
+        "On the capped service station",
+        "On the paper feed roller",
+        "Inside the waste ink bottle",
+        "Against the encoder strip"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m12-l7",
+      "explain": "The cap on the service station stops the nozzles drying."
+    },
+    {
+      "id": "m12-q42",
+      "q": "What is the encoder strip used for?",
+      "options": [
+        "Measuring the ink level",
+        "Reporting the carriage position",
+        "Drying the printed page",
+        "Cleaning the nozzles"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m12-l7",
+      "explain": "A sensor reads marks on the strip as the carriage moves."
+    },
+    {
+      "id": "m12-q43",
+      "q": "Black text has gaps after a printer stood unused for weeks. What should you do first?",
+      "options": [
+        "Replace the main board",
+        "Replace the paper feed motor",
+        "Print a nozzle check and run one cleaning cycle",
+        "Run ten cleaning cycles at once"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m12-l7",
+      "explain": "Dried ink is likely. Check, clean once and check again to avoid wasting ink."
+    },
+    {
+      "id": "m12-q44",
+      "q": "Which printer can make carbon copies on multipart forms?",
+      "options": [
+        "Laser",
+        "Inkjet",
+        "Direct thermal",
+        "Dot-matrix"
+      ],
+      "answer": 3,
+      "level": 1,
+      "lesson": "m12-l8",
+      "explain": "Only impact printing presses through several layers."
+    },
+    {
+      "id": "m12-q45",
+      "q": "How does a direct thermal printer make a mark?",
+      "options": [
+        "Heat darkens coated paper",
+        "Pins strike a ribbon",
+        "Toner is fused",
+        "Drops of ink are fired"
+      ],
+      "answer": 0,
+      "level": 2,
+      "lesson": "m12-l8",
+      "explain": "Heat from the head darkens the coating on the paper, so no ink or ribbon is needed."
+    },
+    {
+      "id": "m12-q46",
+      "q": "Every receipt shows a thin blank line in the same place after cleaning. What is likely?",
+      "options": [
+        "A worn ribbon",
+        "Dead dots on the thermal head",
+        "Low toner",
+        "A wrong tax setting"
+      ],
+      "answer": 1,
+      "level": 3,
+      "lesson": "m12-l8",
+      "explain": "A fixed gap along the feed direction means those heating elements no longer work."
+    },
+    {
+      "id": "m12-q47",
+      "q": "Which screen type needs no backlight?",
+      "options": [
+        "TN LCD",
+        "IPS LCD",
+        "OLED",
+        "VA LCD"
+      ],
+      "answer": 2,
+      "level": 1,
+      "lesson": "m12-l9",
+      "explain": "Each OLED pixel makes its own light. LCD panels of every type need a backlight behind them."
+    },
+    {
+      "id": "m12-q48",
+      "q": "A picture is blurred on a new monitor. What should you check first?",
+      "options": [
+        "The mains fuse",
+        "The backlight supply",
+        "The stand",
+        "The resolution setting"
+      ],
+      "answer": 3,
+      "level": 2,
+      "lesson": "m12-l9",
+      "explain": "A non-native resolution is scaled and looks soft."
+    },
+    {
+      "id": "m12-q49",
+      "q": "A faint image is visible with a torch but the screen looks dark. What has probably failed?",
+      "options": [
+        "The backlight or its supply",
+        "The video cable",
+        "The computer",
+        "The on-screen menu buttons"
+      ],
+      "answer": 0,
+      "level": 3,
+      "lesson": "m12-l9",
+      "explain": "The panel is receiving a picture but is not lit."
     }
   ],
   "cards": [
@@ -1791,6 +2354,42 @@ OMM.registerModule({
       "front": "How do you dispose of used toner cartridges?",
       "back": "Through a take-back or recycling scheme, or as local rules require. Never burn them.",
       "lesson": "m12-l6"
+    },
+    {
+      "id": "m12-c32",
+      "front": "Dye ink and pigment ink",
+      "back": "Dye gives bright colour but resists water poorly. Pigment holds solid particles and is more water resistant.",
+      "lesson": "m12-l7"
+    },
+    {
+      "id": "m12-c33",
+      "front": "What does the service station do?",
+      "back": "Caps, wipes and primes the print head.",
+      "lesson": "m12-l7"
+    },
+    {
+      "id": "m12-c34",
+      "front": "Thermal transfer versus direct thermal",
+      "back": "Transfer melts ribbon ink and lasts longer. Direct darkens coated paper and fades.",
+      "lesson": "m12-l8"
+    },
+    {
+      "id": "m12-c35",
+      "front": "What is a tractor feed?",
+      "back": "Pins that engage edge holes to pull continuous paper.",
+      "lesson": "m12-l8"
+    },
+    {
+      "id": "m12-c36",
+      "front": "What is native resolution?",
+      "back": "The panel's physical pixel grid. It gives the sharpest picture.",
+      "lesson": "m12-l9"
+    },
+    {
+      "id": "m12-c37",
+      "front": "What is refresh rate?",
+      "back": "How many pictures the screen shows each second, in hertz.",
+      "lesson": "m12-l9"
     }
   ]
 });

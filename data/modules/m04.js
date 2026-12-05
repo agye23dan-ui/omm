@@ -195,6 +195,10 @@ OMM.registerModule({
           "text": "This lesson covers the parts that carry motion from a motor to the rollers, carriages and mechanisms of an office machine, and the faults each part can develop."
         },
         {
+          "t": "photo",
+          "name": "motor-gear-train"
+        },
+        {
           "t": "h",
           "text": "Transmitting motion"
         },
@@ -881,6 +885,152 @@ OMM.registerModule({
           "text": "Run with covers open only if the manual allows it. Never defeat an interlock to listen."
         }
       ]
+    },
+    {
+      "id": "m04-l7",
+      "title": "Bearings, belts, clutches and drive calculations",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson looks more closely at the parts that carry and switch motion, and how wear shows itself."
+        },
+        {
+          "t": "h",
+          "text": "Bearings"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Plain bushing",
+              "Simple, often oil-soaked metal or plastic"
+            ],
+            [
+              "Ball bearing",
+              "Low friction, takes higher speed"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A worn bearing gives play, noise, heat and black dust."
+        },
+        {
+          "t": "h",
+          "text": "Belts and pulleys"
+        },
+        {
+          "t": "formula",
+          "text": "driven speed = driver speed × driver diameter ÷ driven diameter"
+        },
+        {
+          "t": "example",
+          "title": "Pulley speed",
+          "steps": [
+            "A 20 mm pulley turns at 900 rpm.",
+            "It drives a 60 mm pulley.",
+            "Speed = 900 × 20 ÷ 60 = 300 rpm."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Flat and round belts can slip. **Timing belts** have teeth that keep exact position."
+        },
+        {
+          "t": "h",
+          "text": "Clutches"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Clutch",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Electromagnetic",
+              "A coil pulls plates together when powered"
+            ],
+            [
+              "Spring (wrap) clutch",
+              "A spring grips a hub, released by a solenoid"
+            ],
+            [
+              "One-way",
+              "Drives in one direction and slips in the other"
+            ],
+            [
+              "Torque limiter",
+              "Slips above a set force"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A torque limiter is common in separation rollers. If it fails, multi-feeds or no feed result."
+        },
+        {
+          "t": "h",
+          "text": "Wear checks"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Unplug the machine.",
+            "Check shafts for side play.",
+            "Look for belt cracks, glazing and missing teeth.",
+            "Turn one-way parts both ways.",
+            "Look for dust under moving parts."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Replacing"
+        },
+        {
+          "t": "p",
+          "text": "Note the position of washers, spacers and clips. Wear eye protection with spring clips. Never lever against a plastic shaft."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Springs and clips can fly off. Wear eye protection."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Black or metallic dust under an assembly shows where wear is happening."
+        },
+        {
+          "t": "h",
+          "text": "Gears"
+        },
+        {
+          "t": "p",
+          "text": "Check gear teeth for chips, wear and cracks at the hub. A cracked hub lets the gear turn on its shaft only under load, so the fault seems to come and go. Replace damaged meshing gears together where both are worn."
+        },
+        {
+          "t": "h",
+          "text": "Calculating wear intervals"
+        },
+        {
+          "t": "p",
+          "text": "A part that turns often wears sooner. Rollers with small diameters turn more times for each sheet than large ones. This is one reason pick rollers are listed as wear parts with a page life."
+        },
+        {
+          "t": "h",
+          "text": "Proving the repair"
+        },
+        {
+          "t": "p",
+          "text": "Turn the drive by hand, then run it with covers fitted. Listen for the original noise and feed a batch of sheets from the affected tray."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1431,6 +1581,48 @@ OMM.registerModule({
       "level": 3,
       "lesson": "m04-l6",
       "explain": "Squeal at start-up with a slow roller is typical of a slipping belt. The motor runs normally, so power is not the problem, and an open interlock would stop the motor altogether."
+    },
+    {
+      "id": "m04-q37",
+      "q": "Which part drives in one direction only?",
+      "options": [
+        "One-way clutch",
+        "Plain bushing",
+        "Flat pulley",
+        "Spacer"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m04-l7",
+      "explain": "A one-way clutch locks in one direction and slips in the other. A bushing only supports a shaft."
+    },
+    {
+      "id": "m04-q38",
+      "q": "A 30 mm pulley at 600 rpm drives a 90 mm pulley. What is the driven speed?",
+      "options": [
+        "1800 rpm",
+        "200 rpm",
+        "600 rpm",
+        "300 rpm"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m04-l7",
+      "explain": "Driven speed is 600 × 30 ÷ 90 = 200 rpm. The larger driven pulley turns more slowly."
+    },
+    {
+      "id": "m04-q39",
+      "q": "A separation roller's torque limiter turns too freely. What may result?",
+      "options": [
+        "A blank screen",
+        "A blown fuse",
+        "Two sheets feeding together",
+        "A fax handshake failure"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m04-l7",
+      "explain": "With too little resistance the second sheet is not held back."
     }
   ],
   "cards": [
@@ -1613,6 +1805,18 @@ OMM.registerModule({
       "front": "Why use a service test mode?",
       "back": "It runs one motor, clutch or sensor on its own, which separates a mechanical fault from a control fault.",
       "lesson": "m04-l6"
+    },
+    {
+      "id": "m04-c31",
+      "front": "Why use a timing belt?",
+      "back": "Its teeth prevent slip and keep exact position.",
+      "lesson": "m04-l7"
+    },
+    {
+      "id": "m04-c32",
+      "front": "Signs of a worn bearing",
+      "back": "Play, noise, heat and dust.",
+      "lesson": "m04-l7"
     }
   ]
 });

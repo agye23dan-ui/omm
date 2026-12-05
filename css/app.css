@@ -633,3 +633,9 @@ table.faulttable { width: 100%; border-collapse: collapse; font-size: 0.92rem; l
   .codetable tbody td.applies { font-size: 0.88rem; }
   .codetable .brandtag { display: inline-block; margin: 0 0.5rem 0 0; }
 }
+
+/* Photographs in lessons */
+.photo { margin: 1.25rem 0; }
+.photo img { display: block; width: auto; max-width: 100%; height: auto; max-height: 28rem; margin: 0 auto; border-radius: 8px; background: #fff; }
+.photo figcaption { margin-top: .5rem; font-size: .9rem; color: var(--ink-2); }
+.photo .credit { display: block; margin-top: .2rem; font-size: .78rem; overflow-wrap: anywhere; }

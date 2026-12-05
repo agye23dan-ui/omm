@@ -740,6 +740,128 @@ OMM.registerModule({
           "text": "Safe mode working suggests that a driver or start-up item is the cause."
         }
       ]
+    },
+    {
+      "id": "m09-l7",
+      "title": "Printer sharing, print servers and drivers across a network",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers how an office shares printers and how to set up and repair that sharing."
+        },
+        {
+          "t": "h",
+          "text": "Ways to print over a network"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Direct IP",
+              "Each computer sends straight to the printer"
+            ],
+            [
+              "Shared from a computer",
+              "One PC shares its printer, and must be on"
+            ],
+            [
+              "Print server",
+              "A server holds the queues and drivers"
+            ],
+            [
+              "Cloud printing",
+              "Jobs pass through an internet service"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Adding a direct printer"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Give the printer a fixed or reserved address.",
+            "Ping it from the computer.",
+            "Add a printer by that address.",
+            "Install the correct driver.",
+            "Set default paper size and duplex.",
+            "Print a test page."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Driver choices"
+        },
+        {
+          "t": "p",
+          "text": "A **universal driver** works with many models. A model driver may offer more features. Match 32-bit or 64-bit and the operating system version."
+        },
+        {
+          "t": "h",
+          "text": "Queue problems"
+        },
+        {
+          "t": "p",
+          "text": "A job that stays at the head of the queue blocks the others. Cancel it, restart the spooler where permitted and check free disk space."
+        },
+        {
+          "t": "example",
+          "title": "One user cannot print",
+          "steps": [
+            "Other users print normally.",
+            "The printer is therefore working.",
+            "Look at that computer: its queue, driver, port address and permissions."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Permissions"
+        },
+        {
+          "t": "p",
+          "text": "Servers can limit who prints and who manages queues. Ask the administrator rather than granting wide rights."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not turn off security software to make printing work without the administrator's agreement."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Record the printer name, address, driver version and port in your notes."
+        },
+        {
+          "t": "h",
+          "text": "Testing step by step"
+        },
+        {
+          "t": "p",
+          "text": "First ping the printer. Then check the port in the printer's properties points to the same address. Then send a test page. If the ping works but nothing prints, look at the port type, driver and firewall."
+        },
+        {
+          "t": "h",
+          "text": "After a server change"
+        },
+        {
+          "t": "p",
+          "text": "A new server or a new printer address can leave old connections on every computer. Remove the old queue and add the new one, or ask the administrator to publish it centrally."
+        },
+        {
+          "t": "h",
+          "text": "Documentation"
+        },
+        {
+          "t": "p",
+          "text": "Keep a short table of printers with location, address, driver and server queue name. It saves time on every later visit and helps a colleague who has never seen the site."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1289,6 +1411,48 @@ OMM.registerModule({
       "level": 3,
       "lesson": "m09-l6",
       "explain": "Disconnecting stops malware spreading or sending data out. Deleting unknown system files can break the system, and formatting without a backup or the customer's agreement is not acceptable."
+    },
+    {
+      "id": "m09-q37",
+      "q": "In direct IP printing, where do computers send jobs?",
+      "options": [
+        "Straight to the printer",
+        "To a USB stick",
+        "To the scanner",
+        "To the fax line"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m09-l7",
+      "explain": "With direct IP printing each computer sends to the printer itself, so no other computer has to be on."
+    },
+    {
+      "id": "m09-q38",
+      "q": "Why reserve an address for a printer?",
+      "options": [
+        "So it prints in colour",
+        "So its address does not change",
+        "So toner is saved",
+        "So the driver is not needed"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m09-l7",
+      "explain": "Computers are set to that address. If it changes, their print queues can no longer reach the printer."
+    },
+    {
+      "id": "m09-q39",
+      "q": "Only one computer cannot print. Where do you look first?",
+      "options": [
+        "The printer's fuser",
+        "The network provider",
+        "That computer's queue and driver",
+        "The toner supply"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m09-l7",
+      "explain": "Others succeed, so the shared printer works."
     }
   ],
   "cards": [
@@ -1465,6 +1629,18 @@ OMM.registerModule({
       "front": "First action when malware is suspected",
       "back": "Disconnect the computer from the network, then scan with up-to-date tools and tell the customer.",
       "lesson": "m09-l6"
+    },
+    {
+      "id": "m09-c30",
+      "front": "What is a print server?",
+      "back": "A computer or device that holds print queues and drivers for many users.",
+      "lesson": "m09-l7"
+    },
+    {
+      "id": "m09-c31",
+      "front": "What does the spooler do?",
+      "back": "Queues print jobs and sends them in turn.",
+      "lesson": "m09-l7"
     }
   ]
 });

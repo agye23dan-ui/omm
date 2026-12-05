@@ -894,6 +894,164 @@ OMM.registerModule({
           "text": "Do live tests only on low-voltage circuits, following the manual. Keep probes from slipping between pins."
         }
       ]
+    },
+    {
+      "id": "m03-l7",
+      "title": "Electric motors in office machines",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the motors that drive office machines, how they are controlled and how to test them."
+        },
+        {
+          "t": "photo",
+          "name": "stepper-motor-photo"
+        },
+        {
+          "t": "h",
+          "text": "How a motor works"
+        },
+        {
+          "t": "p",
+          "text": "A current in a winding makes a magnetic field. The field pushes against a magnet or another field and turns the **rotor**. The fixed part is the **stator**."
+        },
+        {
+          "t": "h",
+          "text": "Motor types"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "Features",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Brushed DC",
+              "Simple, brushes wear",
+              "Small drives"
+            ],
+            [
+              "Brushless DC",
+              "Electronic switching, long life",
+              "Main drives, fans"
+            ],
+            [
+              "Stepper",
+              "Moves in exact steps",
+              "Feed and carriage"
+            ],
+            [
+              "Universal",
+              "Runs on AC or DC, fast, noisy",
+              "Small shredders"
+            ],
+            [
+              "Induction",
+              "No brushes, uses a capacitor on single phase",
+              "Larger shredders"
+            ]
+          ]
+        },
+        {
+          "t": "diagram",
+          "name": "stepper-motor"
+        },
+        {
+          "t": "h",
+          "text": "Stepper arithmetic"
+        },
+        {
+          "t": "formula",
+          "text": "steps per turn = 360 ÷ step angle"
+        },
+        {
+          "t": "example",
+          "title": "Paper movement",
+          "steps": [
+            "The step angle is 1.8°, so there are 200 steps per turn.",
+            "A roller of 12.7 mm diameter moves 3.14 × 12.7 ≈ 39.9 mm per turn.",
+            "One step moves 39.9 ÷ 200 ≈ 0.2 mm."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Speed control"
+        },
+        {
+          "t": "p",
+          "text": "**PWM** switches the supply on and off quickly. A longer on time gives more average voltage and speed. An encoder lets the controller check the real speed."
+        },
+        {
+          "t": "h",
+          "text": "Testing"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Shaft stiff",
+              "Bearing or jam"
+            ],
+            [
+              "Winding open",
+              "Broken coil"
+            ],
+            [
+              "Windings unequal in a stepper",
+              "Faulty phase"
+            ],
+            [
+              "Supply present but no turn",
+              "Motor or driver signal"
+            ],
+            [
+              "No supply",
+              "Driver, interlock, cable"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Disconnect power before turning a motor by hand or measuring resistance. A hot motor can burn."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Check power, drive signal and free movement before condemning a motor."
+        },
+        {
+          "t": "h",
+          "text": "Motor faults you can hear"
+        },
+        {
+          "t": "p",
+          "text": "A grinding noise suggests bearings. A buzz without movement suggests a jam, a missing phase in a stepper, or a missing capacitor effect in an induction motor. Surging speed may mean a dirty encoder or a poor feedback signal."
+        },
+        {
+          "t": "h",
+          "text": "Drivers"
+        },
+        {
+          "t": "p",
+          "text": "A controller output cannot supply a motor directly. A **driver circuit** switches the larger current. A shorted driver can make a motor run all the time. An open driver leaves it dead."
+        },
+        {
+          "t": "h",
+          "text": "Replacing a motor"
+        },
+        {
+          "t": "p",
+          "text": "Match voltage, mounting, shaft, gear and connector. Note wire order before removal. After fitting, run the motor test and check for unusual heat or noise."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1384,6 +1542,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m03-l6",
       "explain": "A resistance range supplies a small test current and expects no other voltage. Live voltage or other parallel paths in the circuit give wrong readings and can damage the meter."
+    },
+    {
+      "id": "m03-q33",
+      "q": "Which motor moves in fixed steps?",
+      "options": [
+        "Stepper",
+        "Universal",
+        "Induction",
+        "Brushed DC"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m03-l7",
+      "explain": "A stepper turns by a set angle for each pulse."
+    },
+    {
+      "id": "m03-q34",
+      "q": "A motor has a step angle of 7.5°. How many steps make one turn?",
+      "options": [
+        "75",
+        "48",
+        "24",
+        "360"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m03-l7",
+      "explain": "Steps per turn are 360 ÷ step angle, so 360 ÷ 7.5 = 48 steps."
+    },
+    {
+      "id": "m03-q35",
+      "q": "Supply and drive signals reach a motor that turns freely by hand but does not run. What is likely?",
+      "options": [
+        "A blown mains fuse",
+        "A worn pick roller",
+        "A fault in the motor winding",
+        "A dirty platen"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m03-l7",
+      "explain": "Power and mechanics are good, leaving the motor."
     }
   ],
   "cards": [
@@ -1554,6 +1754,18 @@ OMM.registerModule({
       "front": "What reading do you expect across a good closed switch carrying load current?",
       "back": "Almost 0 V. A reading near the full supply means the contacts are not conducting.",
       "lesson": "m03-l6"
+    },
+    {
+      "id": "m03-c29",
+      "front": "Rotor and stator",
+      "back": "Rotor is the turning part. Stator is the fixed part.",
+      "lesson": "m03-l7"
+    },
+    {
+      "id": "m03-c30",
+      "front": "How does PWM change motor speed?",
+      "back": "By changing the share of time the supply is on.",
+      "lesson": "m03-l7"
     }
   ]
 });

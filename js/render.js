@@ -6,6 +6,20 @@ import { hasDiagram, diagram } from './diagrams-more.js';
 var NOTE_LABEL = { safety: 'Safety', tip: 'Workshop tip', key: 'Remember' };
 var NOTE_ICON = { safety: 'warning', tip: 'wrench', key: 'flag' };
 
+/* A real photograph, always shown with its author, licence and source. */
+function photo(name) {
+  var all = (window.OMM.course || {}).photos || {};
+  var p = all[name];
+  if (!p) return null;
+  var out = { target: '_blank', rel: 'noopener noreferrer' };
+  return h('figure', { class: 'photo' },
+    h('img', { src: 'images/photos/' + name + '.jpg', alt: p.alt, width: p.w, height: p.h, loading: 'lazy', decoding: 'async' }),
+    h('figcaption', null, p.caption,
+      h('span', { class: 'credit' }, 'Photo: ' + p.author + ', ',
+        p.licenceUrl ? h('a', Object.assign({ href: p.licenceUrl }, out), p.licence) : p.licence,
+        ', via ', h('a', Object.assign({ href: p.source }, out), 'Wikimedia Commons'), ' (resized).')));
+}
+
 function block(b) {
   switch (b.t) {
     case 'p': return h('p', null, rich(b.text));
@@ -28,6 +42,8 @@ function block(b) {
         h('ol', null, b.steps.map(function (s) { return h('li', null, rich(s)); })));
     case 'diagram':
       return hasDiagram(b.name) ? diagram(b.name) : null;
+    case 'photo':
+      return photo(b.name);
     default:
       return null;
   }

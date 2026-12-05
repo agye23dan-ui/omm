@@ -32,6 +32,10 @@ OMM.registerModule({
           "text": "This lesson covers the types of photocopier and the main assemblies inside them, so that you can find any part you are asked to service. A **photocopier** reproduces a paper original onto new paper using light, static electricity, toner and heat."
         },
         {
+          "t": "photo",
+          "name": "office-copier"
+        },
+        {
           "t": "h",
           "text": "Types of copier"
         },
@@ -190,6 +194,10 @@ OMM.registerModule({
           "text": "This lesson explains the electrophotographic process, the series of stages that turns an image into toner on paper. It is also called **xerography**. Every copier and laser printer uses it. The diagram shows the stages around the drum."
         },
         {
+          "t": "photo",
+          "name": "colour-drum-units"
+        },
+        {
           "t": "diagram",
           "name": "xerography-cycle"
         },
@@ -346,6 +354,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "A **tandem** colour engine has four drums in a row, one for each colour. Each image moves onto a moving **intermediate transfer belt**. This first move is **primary transfer**. The complete four-colour image then moves to the paper in **secondary transfer**. Some smaller machines use one drum and four passes, so colour printing is much slower than mono."
+        },
+        {
+          "t": "diagram",
+          "name": "tandem-colour"
         },
         {
           "t": "h",
@@ -509,6 +521,10 @@ OMM.registerModule({
           "text": "This lesson covers the laser unit, also called the **laser scanner unit** or **LSU**: its parts, how it draws a page on the drum, how it is timed, and how to find its faults. In a digital copier the laser unit is the writer. The scanner reads the original, and the laser unit writes it onto the drum."
         },
         {
+          "t": "photo",
+          "name": "laser-scanner-unit"
+        },
+        {
           "t": "h",
           "text": "What the laser unit does"
         },
@@ -589,6 +605,10 @@ OMM.registerModule({
             "Near the start of the line, the beam hits the beam detect sensor, which sends a timing signal.",
             "The beam leaves through the window and writes the line on the charged drum."
           ]
+        },
+        {
+          "t": "diagram",
+          "name": "laser-unit"
         },
         {
           "t": "h",
@@ -767,6 +787,10 @@ OMM.registerModule({
           "text": "An **organic photoconductor** (OPC) drum has thin layers on an aluminium tube."
         },
         {
+          "t": "diagram",
+          "name": "drum-layers"
+        },
+        {
           "t": "table",
           "head": [
             "Layer",
@@ -847,6 +871,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "The developer sleeve is held at a voltage called the **development bias**. It sits between the voltage of the background and the voltage of the exposed spots. Negative toner moves towards the more positive surface."
+        },
+        {
+          "t": "diagram",
+          "name": "image-voltages"
         },
         {
           "t": "example",
@@ -938,6 +966,10 @@ OMM.registerModule({
           "text": "This lesson covers toner as a subject of its own: what it is made of, how it gets its charge, how it is used and counted, and how to handle it and solve toner faults."
         },
         {
+          "t": "photo",
+          "name": "toner-bottle"
+        },
+        {
           "t": "h",
           "text": "What toner contains"
         },
@@ -973,6 +1005,10 @@ OMM.registerModule({
               "In magnetic toner only, so a magnet can carry it"
             ]
           ]
+        },
+        {
+          "t": "diagram",
+          "name": "toner-particle"
         },
         {
           "t": "h",
@@ -1137,6 +1173,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "This lesson covers the materials that make the image: developer, toner, the drum and the cleaning blade. Most image quality faults involve one of these, so knowing how they behave saves time."
+        },
+        {
+          "t": "photo",
+          "name": "opc-drum"
         },
         {
           "t": "h",

@@ -893,6 +893,117 @@ OMM.registerModule({
           "text": "Use ESD protection. A slipped probe can destroy a chip, so clip to test points."
         }
       ]
+    },
+    {
+      "id": "m08-l7",
+      "title": "How a controller runs a machine",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson shows how digital parts work together to run a machine, using the idea of inputs, processing and outputs."
+        },
+        {
+          "t": "h",
+          "text": "Inputs, process, outputs"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Inputs",
+            "Process",
+            "Outputs"
+          ],
+          "rows": [
+            [
+              "Sensors, switches, keys",
+              "Processor following firmware",
+              "Motors, clutches, lamps, display"
+            ],
+            [
+              "Thermistor reading",
+              "Compare with a target",
+              "Heater on or off"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Timing a paper path"
+        },
+        {
+          "t": "p",
+          "text": "The controller starts a motor and expects a sensor to change within a set time. If it does not, it reports a jam."
+        },
+        {
+          "t": "example",
+          "title": "Expected arrival",
+          "steps": [
+            "Distance to the sensor is 150 mm and paper speed is 100 mm/s.",
+            "Expected time = 150 ÷ 100 = 1.5 s.",
+            "The controller may allow a margin, for example to 1.8 s.",
+            "A later arrival is reported as a jam."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Feedback control"
+        },
+        {
+          "t": "p",
+          "text": "A fuser thermistor reports temperature. The controller switches the heater to hold the target. This loop of measure, compare and act is **feedback**. If the thermistor reads falsely, the controller acts falsely."
+        },
+        {
+          "t": "h",
+          "text": "State sequences"
+        },
+        {
+          "t": "p",
+          "text": "A machine moves through states: power on, self-test, warm-up, ready, printing, error, sleep. Knowing the state where it stops narrows the search."
+        },
+        {
+          "t": "h",
+          "text": "Watchdog"
+        },
+        {
+          "t": "p",
+          "text": "A **watchdog timer** resets the processor if the program stops responding. Repeated resets may point to supply, firmware or hardware faults."
+        },
+        {
+          "t": "h",
+          "text": "Diagnosis"
+        },
+        {
+          "t": "p",
+          "text": "Check the input at the board, then the output command, then the load. This shows which of the three has failed."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Use the sensor and motor tests in the manual. Do not force outputs by shorting pins."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A good controller with a false input still gives a wrong result."
+        },
+        {
+          "t": "h",
+          "text": "Interlocks in the sequence"
+        },
+        {
+          "t": "p",
+          "text": "Before it moves a motor or fires the laser, the controller checks that covers are closed. Many designs also cut power to the dangerous parts directly through the switch, so safety does not depend on software alone."
+        },
+        {
+          "t": "h",
+          "text": "Example sequence"
+        },
+        {
+          "t": "p",
+          "text": "A print job wakes the machine, warms the fuser, starts the main motor and polygon motor, then picks paper. If any step does not report success in time, the machine stops and shows an error for that step."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1523,6 +1634,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m08-l6",
       "explain": "Keep to the low-voltage logic side and away from the primary side of the supply. Interlocks must never be removed, and frame metal may not be at the logic reference."
+    },
+    {
+      "id": "m08-q43",
+      "q": "What is feedback control?",
+      "options": [
+        "Measuring and adjusting to a target",
+        "Printing a report",
+        "Erasing memory",
+        "Switching off the mains"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m08-l7",
+      "explain": "The result is measured and used to correct the output."
+    },
+    {
+      "id": "m08-q44",
+      "q": "Paper travels 200 mm at 160 mm/s. How long should it take?",
+      "options": [
+        "0.8 s",
+        "1.25 s",
+        "2.0 s",
+        "1.6 s"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m08-l7",
+      "explain": "Time is distance ÷ speed, so 200 mm ÷ 160 mm/s = 1.25 s."
+    },
+    {
+      "id": "m08-q45",
+      "q": "A sensor tests correctly at the board but the motor gets no command. Where is the fault likely?",
+      "options": [
+        "In the sensor",
+        "In the motor bearing",
+        "In the control board or firmware",
+        "In the paper"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m08-l7",
+      "explain": "The input arrives but no output is given."
     }
   ],
   "cards": [
@@ -1705,6 +1858,18 @@ OMM.registerModule({
       "front": "Formula for frequency from the period",
       "back": "f = 1 ÷ T. A period of 100 µs gives 10 kHz.",
       "lesson": "m08-l6"
+    },
+    {
+      "id": "m08-c31",
+      "front": "What does a watchdog timer do?",
+      "back": "Resets the processor if the program stops responding.",
+      "lesson": "m08-l7"
+    },
+    {
+      "id": "m08-c32",
+      "front": "Three parts of a control system",
+      "back": "Inputs, processing and outputs.",
+      "lesson": "m08-l7"
     }
   ]
 });

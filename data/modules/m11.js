@@ -31,6 +31,10 @@ OMM.registerModule({
           "text": "This lesson names the main parts of a personal computer, explains what each one does and shows how they connect. You need this map before you can build, test or repair any PC."
         },
         {
+          "t": "photo",
+          "name": "pc-motherboard"
+        },
+        {
           "t": "p",
           "text": "A **microcomputer** is a small computer built around a single **processor**. Desktop PCs, laptops and the computers inside many office machines all follow the same basic plan."
         },
@@ -770,6 +774,162 @@ OMM.registerModule({
         }
       ],
       "id": "m11-l6"
+    },
+    {
+      "id": "m11-l7",
+      "title": "Laptops and portable computers",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the differences between laptops and desktops that matter to a service technician."
+        },
+        {
+          "t": "photo",
+          "name": "laptop-parts"
+        },
+        {
+          "t": "h",
+          "text": "Differences"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Laptop"
+          ],
+          "rows": [
+            [
+              "Power",
+              "Battery and external adaptor"
+            ],
+            [
+              "Parts",
+              "Compact, often model specific"
+            ],
+            [
+              "Memory and storage",
+              "Sometimes soldered"
+            ],
+            [
+              "Screen",
+              "Joined by a hinge and flat cable"
+            ],
+            [
+              "Cooling",
+              "Small fan and heat pipe"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Before opening"
+        },
+        {
+          "t": "p",
+          "text": "Back up data if possible, note the model, shut down fully, unplug and disconnect the battery as the manual directs. Track screws by position, as lengths differ."
+        },
+        {
+          "t": "h",
+          "text": "Fault guide"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Check"
+          ],
+          "rows": [
+            [
+              "No power",
+              "Adaptor, socket on the laptop, battery"
+            ],
+            [
+              "Works on mains only",
+              "Battery worn or not charging"
+            ],
+            [
+              "Overheating",
+              "Blocked vents, fan, heat paste"
+            ],
+            [
+              "Screen dark",
+              "External monitor test"
+            ],
+            [
+              "Wi-Fi gone",
+              "Switch or setting, driver, antenna"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "External monitor test",
+          "steps": [
+            "The laptop screen stays black.",
+            "An external monitor shows the desktop.",
+            "The computer works. Suspect the screen, its cable or backlight."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Battery care"
+        },
+        {
+          "t": "p",
+          "text": "Lithium batteries age with heat and charge cycles. A swollen battery must be removed from use and disposed of safely."
+        },
+        {
+          "t": "h",
+          "text": "Handover"
+        },
+        {
+          "t": "p",
+          "text": "Test charging, keyboard, ports, camera, sound and network before returning the machine."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never puncture or pry on a battery. A swollen one can catch fire."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Use a screw mat or labelled cups so each screw returns to its place."
+        },
+        {
+          "t": "h",
+          "text": "Dock and ports"
+        },
+        {
+          "t": "p",
+          "text": "A docking station gives a laptop extra ports and displays. If devices fail only when docked, test them directly on the laptop and check the dock's power and drivers."
+        },
+        {
+          "t": "h",
+          "text": "Liquid spills"
+        },
+        {
+          "t": "p",
+          "text": "Switch off at once, unplug and remove the battery where the design allows. Do not switch on to test. Corrosion continues, so the machine needs to be opened, cleaned and dried by a trained person."
+        },
+        {
+          "t": "h",
+          "text": "Hinges and cables"
+        },
+        {
+          "t": "p",
+          "text": "The screen cable passes through the hinge. A picture that changes when the lid moves points to that cable or hinge."
+        },
+        {
+          "t": "h",
+          "text": "Customer data"
+        },
+        {
+          "t": "p",
+          "text": "A laptop often holds personal files. Ask for permission before you open any, and never copy them for your own use."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1403,6 +1563,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m11-l6",
       "explain": "Handover builds trust and confirms the result. It supports the service record, not replaces it."
+    },
+    {
+      "id": "m11-q43",
+      "q": "What often limits laptop upgrades?",
+      "options": [
+        "Soldered parts",
+        "The mains plug colour",
+        "The printer driver",
+        "The desk height"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m11-l7",
+      "explain": "Soldered memory or storage cannot be swapped."
+    },
+    {
+      "id": "m11-q44",
+      "q": "A laptop screen is black but an external monitor works. What is suspect?",
+      "options": [
+        "The processor",
+        "The built-in screen or cable",
+        "The power adaptor",
+        "The hard drive"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m11-l7",
+      "explain": "The rest of the system produces a picture."
+    },
+    {
+      "id": "m11-q45",
+      "q": "A battery is swollen. What should you do?",
+      "options": [
+        "Press the case shut",
+        "Charge it overnight",
+        "Remove it from use and dispose of it safely",
+        "Pierce it to release gas"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m11-l7",
+      "explain": "A swollen battery is a fire hazard. Pressing, piercing or charging it can set it alight."
     }
   ],
   "cards": [
@@ -1585,6 +1787,18 @@ OMM.registerModule({
       "front": "What goes in a PC service record?",
       "back": "Customer, date, fault, tests, parts changed, readings, data handling and final result.",
       "lesson": "m11-l6"
+    },
+    {
+      "id": "m11-c31",
+      "front": "First test for a dark laptop screen",
+      "back": "Connect an external monitor.",
+      "lesson": "m11-l7"
+    },
+    {
+      "id": "m11-c32",
+      "front": "Causes of laptop overheating",
+      "back": "Blocked vents, failed fan or dried heat paste.",
+      "lesson": "m11-l7"
     }
   ]
 });

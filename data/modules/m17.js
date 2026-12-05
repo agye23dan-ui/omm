@@ -778,6 +778,127 @@ OMM.registerModule({
           "text": "Read meters on the same day each period."
         }
       ]
+    },
+    {
+      "id": "m17-l7",
+      "title": "Meter readings, contracts and cost control",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers how many service firms charge by the page and how to keep such contracts accurate."
+        },
+        {
+          "t": "h",
+          "text": "Contract types"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "Customer pays"
+          ],
+          "rows": [
+            [
+              "Time and materials",
+              "Each visit and part"
+            ],
+            [
+              "Fixed maintenance",
+              "A set fee for agreed service"
+            ],
+            [
+              "Cost per page",
+              "A rate for each page, often with toner"
+            ],
+            [
+              "Rental or lease",
+              "A periodic fee for the machine"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Meter readings"
+        },
+        {
+          "t": "formula",
+          "text": "pages used = current reading − previous reading"
+        },
+        {
+          "t": "p",
+          "text": "Mono and colour are often counted separately. Check that readings are not lower than before, which suggests a wrong entry or replaced board."
+        },
+        {
+          "t": "example",
+          "title": "Monthly bill",
+          "steps": [
+            "Mono readings go from 41 200 to 47 700: 6500 pages.",
+            "Colour readings go from 8100 to 8900: 800 pages.",
+            "At example rates of 0.01 and 0.08: 65 + 64 = 129."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Minimum volume"
+        },
+        {
+          "t": "p",
+          "text": "Some contracts bill a minimum. If the minimum is 5000 pages and 3000 are used, 5000 are billed."
+        },
+        {
+          "t": "h",
+          "text": "Service levels"
+        },
+        {
+          "t": "p",
+          "text": "A **service level agreement** states response time, hours, what is included and what is excluded."
+        },
+        {
+          "t": "h",
+          "text": "Controlling costs"
+        },
+        {
+          "t": "p",
+          "text": "Track parts and visits per machine. A machine with many repeat calls may need a larger repair or replacement."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not rush a safety check to meet a response time."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Agree in writing what is included before the first visit."
+        },
+        {
+          "t": "h",
+          "text": "Reading meters well"
+        },
+        {
+          "t": "p",
+          "text": "Take readings on the agreed date, from the machine's counter page or monitoring system. Keep the evidence. Estimate only if the contract allows it, mark it clearly, and correct it with the next real reading."
+        },
+        {
+          "t": "h",
+          "text": "Reviewing a contract"
+        },
+        {
+          "t": "example",
+          "title": "Is the contract profitable?",
+          "steps": [
+            "A contract earns 150 a month.",
+            "Toner costs 60, parts average 30 and two hours of labour cost 40.",
+            "Total cost = 130, so the margin is 20.",
+            "One extra visit would use all of it. Review the rate or the machine."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Share the result with the customer and agree any change in writing."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1296,6 +1417,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m17-l5",
       "explain": "Passwords, screen locks and keeping devices out of sight reduce the chance of data being seen or stolen. Extra copies on sticks or paper only create more things that can be lost."
+    },
+    {
+      "id": "m17-q35",
+      "q": "What does a cost per page contract charge for?",
+      "options": [
+        "Each page printed",
+        "Each staff member",
+        "Each room visited",
+        "Each cable used"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m17-l7",
+      "explain": "The customer pays a rate for every page, and the meter reading shows how many pages that is."
+    },
+    {
+      "id": "m17-q36",
+      "q": "Readings go from 12 300 to 15 100. How many pages were used?",
+      "options": [
+        "27 400",
+        "2800",
+        "3800",
+        "1800"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m17-l7",
+      "explain": "Pages used are the current reading minus the previous one: 15 100 − 12 300 = 2800."
+    },
+    {
+      "id": "m17-q37",
+      "q": "A contract has a 4000 page minimum and 2500 pages are used. How many are billed?",
+      "options": [
+        "2500",
+        "6500",
+        "4000",
+        "1500"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m17-l7",
+      "explain": "Use is below the minimum, so the agreed minimum of 4000 pages is billed."
     }
   ],
   "cards": [
@@ -1478,6 +1641,18 @@ OMM.registerModule({
       "front": "Formula for mark-up percentage?",
       "back": "(Selling price - cost) ÷ cost × 100.",
       "lesson": "m17-l6"
+    },
+    {
+      "id": "m17-c31",
+      "front": "What is a service level agreement?",
+      "back": "A document stating response times, hours and what is included.",
+      "lesson": "m17-l7"
+    },
+    {
+      "id": "m17-c32",
+      "front": "Pages used formula",
+      "back": "Current meter reading minus previous reading.",
+      "lesson": "m17-l7"
     }
   ]
 });

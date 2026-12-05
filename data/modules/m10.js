@@ -314,6 +314,10 @@ OMM.registerModule({
           "text": "This lesson covers the cables and plugs you will wire and test: twisted-pair Ethernet, RJ45 connectors, fibre, USB and serial links. A cable made badly can pass a simple check and still cause slow or unreliable printing."
         },
         {
+          "t": "photo",
+          "name": "crimping-tool"
+        },
+        {
           "t": "h",
           "text": "Twisted-pair cable"
         },
@@ -815,6 +819,153 @@ OMM.registerModule({
           "text": "A failed ping does not always mean the device is off. Some firewalls block it."
         }
       ]
+    },
+    {
+      "id": "m10-l7",
+      "title": "Wireless networking for office machines",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers connecting printers and multifunction products by Wi-Fi and finding wireless faults."
+        },
+        {
+          "t": "photo",
+          "name": "wireless-router"
+        },
+        {
+          "t": "h",
+          "text": "Terms"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "SSID",
+              "The network name"
+            ],
+            [
+              "Access point",
+              "Radio link to the wired network"
+            ],
+            [
+              "WPA2 and WPA3",
+              "Current security standards"
+            ],
+            [
+              "Band",
+              "2.4 GHz or 5 GHz, and 6 GHz on newer equipment"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Bands"
+        },
+        {
+          "t": "p",
+          "text": "2.4 GHz reaches further but is crowded. 5 GHz is faster with shorter range. Many older printers support only 2.4 GHz."
+        },
+        {
+          "t": "h",
+          "text": "Connecting"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Confirm the SSID and security type with the administrator.",
+            "Place the machine within good signal.",
+            "Use the panel setup wizard.",
+            "Enter the key carefully.",
+            "Print the network report and check the address.",
+            "Test printing from a client."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Direct wireless"
+        },
+        {
+          "t": "p",
+          "text": "Some machines make their own link so a phone can print without the office network. Turn it off or secure it if not needed."
+        },
+        {
+          "t": "h",
+          "text": "Faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Check"
+          ],
+          "rows": [
+            [
+              "Network not listed",
+              "Band not supported, hidden name, distance"
+            ],
+            [
+              "Key rejected",
+              "Typing, security type"
+            ],
+            [
+              "Connects then drops",
+              "Weak signal, interference, power saving"
+            ],
+            [
+              "Connected but no print",
+              "Different network or client isolation"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Guest network trap",
+          "steps": [
+            "The printer joins the guest network, staff computers use the office network.",
+            "Each shows a good connection but printing fails.",
+            "Move the printer to the correct network as approved."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never leave a customer's wireless key in your notes or on a report."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Both ends must be able to reach each other, not just be connected."
+        },
+        {
+          "t": "h",
+          "text": "Placing the machine"
+        },
+        {
+          "t": "p",
+          "text": "Metal cabinets, thick walls and microwave ovens weaken or disturb radio signals. Test the signal where the machine will stand, before you promise wireless operation. Where possible, a cable is more reliable for a busy shared machine."
+        },
+        {
+          "t": "h",
+          "text": "After a router change"
+        },
+        {
+          "t": "p",
+          "text": "A new router often has a new network name or key. Every wireless printer then needs to be set up again. Reserve the printer's address on the new router and print the network report to confirm."
+        },
+        {
+          "t": "h",
+          "text": "Security"
+        },
+        {
+          "t": "p",
+          "text": "Use the current standard the equipment supports. Do not use open networks for office printing, and change default passwords on the machine."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1309,6 +1460,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m10-l6",
       "explain": "Ping and printing use different protocols and ports, so a firewall can pass one and block the other. An open wire or a disconnected printer would stop the ping too."
+    },
+    {
+      "id": "m10-q33",
+      "q": "What is an SSID?",
+      "options": [
+        "The network name",
+        "The printer serial number",
+        "The security key",
+        "The cable type"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m10-l7",
+      "explain": "The SSID is the network name that users choose from the list. The key is a separate secret."
+    },
+    {
+      "id": "m10-q34",
+      "q": "An old printer cannot see a 5 GHz network. What is a likely reason?",
+      "options": [
+        "Its toner is low",
+        "It supports only 2.4 GHz",
+        "Its fuser is cold",
+        "Its tray is empty"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m10-l7",
+      "explain": "Many older devices have only a 2.4 GHz radio, so a 5 GHz network never appears to them."
+    },
+    {
+      "id": "m10-q35",
+      "q": "Printer and laptop are both connected but cannot reach each other. What should you check?",
+      "options": [
+        "The drum life",
+        "The staple count",
+        "Whether they are on the same permitted network",
+        "The mains frequency"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m10-l7",
+      "explain": "Guest networks and isolation block traffic."
     }
   ],
   "cards": [
@@ -1503,6 +1696,18 @@ OMM.registerModule({
       "front": "How do you test for a duplicate IP address?",
       "back": "Unplug the machine and ping its address. If something still replies, another device has that address.",
       "lesson": "m10-l6"
+    },
+    {
+      "id": "m10-c33",
+      "front": "2.4 GHz versus 5 GHz",
+      "back": "2.4 GHz reaches further. 5 GHz is faster over shorter distances.",
+      "lesson": "m10-l7"
+    },
+    {
+      "id": "m10-c34",
+      "front": "Current Wi-Fi security standards",
+      "back": "WPA2 and WPA3.",
+      "lesson": "m10-l7"
     }
   ]
 });

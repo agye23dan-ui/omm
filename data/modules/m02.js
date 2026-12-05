@@ -189,6 +189,10 @@ OMM.registerModule({
           "text": "This lesson explains how to use a digital multimeter to measure voltage, resistance, continuity, diodes and current, how its safety rating and fuses protect you, and the mistakes that cause wrong readings or damage."
         },
         {
+          "t": "photo",
+          "name": "digital-multimeter"
+        },
+        {
           "t": "h",
           "text": "What the meter measures"
         },
@@ -916,6 +920,126 @@ OMM.registerModule({
           "text": "Note the source and date beside every setting or value you copy."
         }
       ]
+    },
+    {
+      "id": "m02-l7",
+      "title": "Test pages, service modes and diagnostic tools",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the diagnostic help built into office machines and how to use it before reaching for instruments."
+        },
+        {
+          "t": "h",
+          "text": "Built-in reports"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Report",
+            "Tells you"
+          ],
+          "rows": [
+            [
+              "Configuration page",
+              "Model, firmware, memory, options, addresses"
+            ],
+            [
+              "Supplies status",
+              "Remaining life of consumables"
+            ],
+            [
+              "Event or error log",
+              "Past faults with page counts"
+            ],
+            [
+              "Print quality page",
+              "Colour and defect patterns"
+            ],
+            [
+              "Network page",
+              "Address and link settings"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Service mode tests"
+        },
+        {
+          "t": "p",
+          "text": "Service mode often lets you read sensors, switch on one motor, clutch or fan, and run the engine alone. Use the manual's entry method. Write down values before changing any."
+        },
+        {
+          "t": "h",
+          "text": "Using the log"
+        },
+        {
+          "t": "p",
+          "text": "Look for patterns. The same jam code many times points to one place. Errors that began after a date may follow a part change or move."
+        },
+        {
+          "t": "example",
+          "title": "Reading a log",
+          "steps": [
+            "The log shows 14 jams in a week, 12 of them from tray 2.",
+            "Trays 1 and 3 rarely jam.",
+            "Start with tray 2 paper, guides and rollers.",
+            "Do not replace the fuser, which every tray shares."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Software tools"
+        },
+        {
+          "t": "p",
+          "text": "Many network devices offer a web page for status and settings. Makers may supply utilities to update firmware or print tests. Use only genuine sources and keep passwords safe."
+        },
+        {
+          "t": "h",
+          "text": "Comparing"
+        },
+        {
+          "t": "p",
+          "text": "A known-good page, sensor reading or machine gives a reference. Save samples before and after a repair."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "A service mode can run motors with a cover open on some models. Keep hands and tools clear."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Print the configuration and settings pages before any major work so that you can restore them."
+        },
+        {
+          "t": "h",
+          "text": "A diagnostic order"
+        },
+        {
+          "t": "p",
+          "text": "Start with what the machine already knows. Read the panel message, then the error log, then print the configuration and quality pages. Use sensor and motor tests to confirm your idea. Only then take out a meter or remove a part."
+        },
+        {
+          "t": "h",
+          "text": "Limits of built-in diagnostics"
+        },
+        {
+          "t": "p",
+          "text": "An error code names the symptom the controller noticed, not always the failed part. A heater error may come from the lamp, the thermistor, a connector or the supply. Follow the manual's checks for that code in order."
+        },
+        {
+          "t": "h",
+          "text": "Recording results"
+        },
+        {
+          "t": "p",
+          "text": "Note the report date, page count and what you changed. Keep customer addresses and passwords out of notes that leave the site."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1412,6 +1536,48 @@ OMM.registerModule({
       "level": 3,
       "lesson": "m02-l6",
       "explain": "Cross-references save time but can be wrong. Checking the catalogue and then the part itself avoids a wasted job. Trying a part that you have not confirmed can also damage the machine."
+    },
+    {
+      "id": "m02-q33",
+      "q": "Which report usually shows the firmware version?",
+      "options": [
+        "Configuration page",
+        "Waste report",
+        "Staple report",
+        "Time sheet"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m02-l7",
+      "explain": "The configuration page lists the machine details."
+    },
+    {
+      "id": "m02-q34",
+      "q": "Why write down values before changing them in service mode?",
+      "options": [
+        "So the machine prints faster",
+        "So they can be restored",
+        "So toner lasts longer",
+        "So the log is erased"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m02-l7",
+      "explain": "A wrong change can be reversed only if the old value is known."
+    },
+    {
+      "id": "m02-q35",
+      "q": "Most jams in a log come from one tray. Where do you start?",
+      "options": [
+        "The shared fuser",
+        "The laser unit",
+        "That tray's paper and rollers",
+        "The main power supply"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m02-l7",
+      "explain": "The pattern points to that tray. The fuser is shared by every tray, so it would affect them all."
     }
   ],
   "cards": [
@@ -1594,6 +1760,18 @@ OMM.registerModule({
       "front": "Why keep a record of the source of each value?",
       "back": "So you can check it again and tell whether it is official and current.",
       "lesson": "m02-l6"
+    },
+    {
+      "id": "m02-c31",
+      "front": "What is an error log?",
+      "back": "A stored list of past faults, often with page counts.",
+      "lesson": "m02-l7"
+    },
+    {
+      "id": "m02-c32",
+      "front": "What can a sensor test show?",
+      "back": "Whether a sensor changes state when operated.",
+      "lesson": "m02-l7"
     }
   ]
 });

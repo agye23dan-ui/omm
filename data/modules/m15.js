@@ -30,6 +30,10 @@ OMM.registerModule({
           "text": "This lesson covers what sales registration equipment is, the parts of a register or point-of-sale terminal, and the difference between stand-alone and networked set-ups."
         },
         {
+          "t": "photo",
+          "name": "cash-register"
+        },
+        {
           "t": "h",
           "text": "Two kinds of machine"
         },
@@ -280,6 +284,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "This lesson covers how barcode scanners work, how to calculate an EAN-13 check digit, what Code 128 is, and how scales measure and are kept legal for trade."
+        },
+        {
+          "t": "photo",
+          "name": "barcode-scanner"
         },
         {
           "t": "h",
@@ -721,6 +729,160 @@ OMM.registerModule({
         }
       ],
       "id": "m15-l6"
+    },
+    {
+      "id": "m15-l7",
+      "title": "Label printers and point-of-sale peripherals",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the other devices found around a till: label printers, customer displays, keyboards and card readers, and how they connect."
+        },
+        {
+          "t": "h",
+          "text": "Label printers"
+        },
+        {
+          "t": "p",
+          "text": "Label printers are usually thermal. A sensor finds the **gap** or black mark between labels so each print starts in the right place. After changing label size, run the printer's **calibration**."
+        },
+        {
+          "t": "h",
+          "text": "Label faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely cause"
+          ],
+          "rows": [
+            [
+              "Print drifts down labels",
+              "Sensor not calibrated"
+            ],
+            [
+              "Blank labels",
+              "Wrong side out, or ribbon missing"
+            ],
+            [
+              "Faint print",
+              "Low heat setting, dirty head, wrong ribbon"
+            ],
+            [
+              "Skewed labels",
+              "Guides loose"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Other peripherals"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Device",
+            "Check"
+          ],
+          "rows": [
+            [
+              "Customer display",
+              "Cable, port setting, power"
+            ],
+            [
+              "Keyboard",
+              "Stuck keys, spills, layout setting"
+            ],
+            [
+              "Card terminal",
+              "Link to till and network, never open it"
+            ],
+            [
+              "Scale",
+              "Level, zero, seal"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Connections"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Interface",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "USB",
+              "Common and simple, power may be included"
+            ],
+            [
+              "Serial",
+              "Speed, data bits and parity must match"
+            ],
+            [
+              "Ethernet",
+              "Needs correct network address"
+            ],
+            [
+              "Bluetooth",
+              "Needs pairing and charge"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Serial setting mismatch",
+          "steps": [
+            "A display shows random symbols after the till was replaced.",
+            "The cable is connected, so data arrives.",
+            "The new till uses a different speed from the display.",
+            "Set both to the same speed, data bits, parity and stop bits."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Before you leave"
+        },
+        {
+          "t": "p",
+          "text": "Print a test label, scan its barcode, make a test sale and open the drawer. Remove or void test sales as the owner's procedure requires."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Spilled drinks and mains power are a hazard. Unplug before cleaning a wet device."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Garbled output usually means settings do not match. No output usually means power, cable or port."
+        },
+        {
+          "t": "h",
+          "text": "Setting up a new device"
+        },
+        {
+          "t": "p",
+          "text": "Read the old device's settings before removing it, usually from its self-test printout. Set the new one to match, or change both the till and the device together. Label the cable and port so that the next person can reconnect them correctly."
+        },
+        {
+          "t": "h",
+          "text": "Spares"
+        },
+        {
+          "t": "p",
+          "text": "Shops depend on their tills. A spare cable, power adaptor and printer roll can restore sales quickly while a repair is arranged."
+        },
+        {
+          "t": "p",
+          "text": "Test again after the covers and cables are back in place."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1395,6 +1557,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m15-l6",
       "explain": "Old sales data and codes belong to the previous owner. Leaving them is a privacy and security risk."
+    },
+    {
+      "id": "m15-q46",
+      "q": "How does a label printer find the start of each label?",
+      "options": [
+        "By sensing the gap or black mark",
+        "By counting the sales",
+        "By weighing the roll",
+        "By reading the barcode first"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m15-l7",
+      "explain": "A sensor detects the gap or black mark between labels, so each print starts in the right place."
+    },
+    {
+      "id": "m15-q47",
+      "q": "A serial display shows random symbols. What should you check?",
+      "options": [
+        "That the drawer is locked",
+        "That the port settings match",
+        "That the paper is thermal",
+        "That the scale is level"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m15-l7",
+      "explain": "Mismatched speed or parity garbles data."
+    },
+    {
+      "id": "m15-q48",
+      "q": "Printing drifts further down each label after new rolls are fitted. What next?",
+      "options": [
+        "Replace the head",
+        "Replace the till",
+        "Run label calibration",
+        "Raise the heat to maximum"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m15-l7",
+      "explain": "The sensor must learn the new label length."
     }
   ],
   "cards": [
@@ -1601,6 +1805,18 @@ OMM.registerModule({
       "front": "First action after a liquid spill into a register",
       "back": "Switch off and unplug it.",
       "lesson": "m15-l6"
+    },
+    {
+      "id": "m15-c35",
+      "front": "Why calibrate a label printer?",
+      "back": "So it learns the label length and gap and starts each print correctly.",
+      "lesson": "m15-l7"
+    },
+    {
+      "id": "m15-c36",
+      "front": "Four serial settings that must match",
+      "back": "Speed, data bits, parity and stop bits.",
+      "lesson": "m15-l7"
     }
   ]
 });

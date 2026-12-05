@@ -750,6 +750,140 @@ OMM.registerModule({
           "text": "Run several pages, including duplex and every tray, to find a fault that appears only when warm."
         }
       ]
+    },
+    {
+      "id": "m05-l7",
+      "title": "Connectors, wiring harnesses and flat cables",
+      "minutes": 6,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers repairing and handling the connections inside a machine, a frequent source of faults after servicing."
+        },
+        {
+          "t": "photo",
+          "name": "flat-cable-connectors"
+        },
+        {
+          "t": "h",
+          "text": "Connector types"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "Handling"
+          ],
+          "rows": [
+            [
+              "Locking plug",
+              "Release the latch, pull on the body"
+            ],
+            [
+              "Flat flexible cable in a flip lock",
+              "Lift the lock first, then slide out"
+            ],
+            [
+              "Press-fit flat cable",
+              "Pull straight and evenly"
+            ],
+            [
+              "Spring contact",
+              "Clean gently, do not bend"
+            ],
+            [
+              "Crimp terminal",
+              "Use the correct crimp tool"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Damage to look for"
+        },
+        {
+          "t": "p",
+          "text": "Bent pins, browned plastic, green corrosion, broken wires near hinges, crushed insulation and cables not fully seated."
+        },
+        {
+          "t": "h",
+          "text": "Repairing a wire"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Unplug the machine.",
+            "Cut out the damaged part.",
+            "Fit heat-shrink tube on one side.",
+            "Join with an approved crimp or solder method.",
+            "Cover and secure, away from heat and moving parts."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Replace the whole harness when it carries mains, runs to a safety device or is badly damaged and the maker requires it."
+        },
+        {
+          "t": "h",
+          "text": "Flat cables"
+        },
+        {
+          "t": "p",
+          "text": "Note which side the contacts face and take a photograph. Do not fold sharply. A cable inserted at an angle can short neighbouring pins."
+        },
+        {
+          "t": "example",
+          "title": "Intermittent fault",
+          "steps": [
+            "A scanner error appears only when the lid moves.",
+            "With power off, a harness at the hinge shows a broken core.",
+            "Repair or replace it and route it as the original.",
+            "Test by opening and closing the lid many times."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Checks after reassembly"
+        },
+        {
+          "t": "p",
+          "text": "Count the connectors against your photographs. Check no cable is trapped under a cover."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never join damaged mains wiring with tape. Use the approved part."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Many faults after a repair are connectors left loose or cables trapped."
+        },
+        {
+          "t": "h",
+          "text": "Crimping"
+        },
+        {
+          "t": "p",
+          "text": "Strip only the length the terminal needs. The conductor crimp grips bare wire, and the insulation crimp holds the covering. Pull gently to test. A crimp tool of the wrong size gives a weak joint."
+        },
+        {
+          "t": "h",
+          "text": "Harness routing"
+        },
+        {
+          "t": "p",
+          "text": "Follow the original path through clips and guides. Leave enough slack at moving parts, but not so much that the wire can touch gears. Keep signal cables away from mains and high-voltage wires where the original design did."
+        },
+        {
+          "t": "h",
+          "text": "ESD at connectors"
+        },
+        {
+          "t": "p",
+          "text": "Connector pins lead straight into chips. Discharge yourself and avoid touching the pins."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1244,6 +1378,48 @@ OMM.registerModule({
       "level": 1,
       "lesson": "m05-l6",
       "explain": "A full record lets another technician understand what happened and helps if the fault returns. A name, date or cost alone says nothing about the work."
+    },
+    {
+      "id": "m05-q33",
+      "q": "What should you pull when releasing a plug?",
+      "options": [
+        "The connector body",
+        "The wires",
+        "The circuit board",
+        "The nearest gear"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m05-l7",
+      "explain": "Pull on the connector body after releasing the latch. Pulling the wires damages the crimps."
+    },
+    {
+      "id": "m05-q34",
+      "q": "What must you do first with a flip-lock flat cable?",
+      "options": [
+        "Cut the end",
+        "Lift the lock",
+        "Pull hard",
+        "Twist the cable"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m05-l7",
+      "explain": "The flip lock holds the cable on its contacts. Pulling before lifting it can tear the cable."
+    },
+    {
+      "id": "m05-q35",
+      "q": "A fault appears only when a hinged lid moves. What should you suspect?",
+      "options": [
+        "A wrong tax rate",
+        "An empty toner bottle",
+        "A broken wire at the hinge",
+        "A bad paper type"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m05-l7",
+      "explain": "Movement of the lid opens and closes a broken core at the hinge, so the fault comes and goes."
     }
   ],
   "cards": [
@@ -1414,6 +1590,18 @@ OMM.registerModule({
       "front": "What goes into the repair record?",
       "back": "Fault, cause, parts, adjustments, test results and counter reading.",
       "lesson": "m05-l6"
+    },
+    {
+      "id": "m05-c29",
+      "front": "Before unplugging several connectors",
+      "back": "Photograph or label them.",
+      "lesson": "m05-l7"
+    },
+    {
+      "id": "m05-c30",
+      "front": "Signs of an overheated connector",
+      "back": "Browned or melted plastic and discoloured pins.",
+      "lesson": "m05-l7"
     }
   ]
 });

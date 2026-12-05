@@ -31,6 +31,10 @@ OMM.registerModule({
           "text": "This lesson covers the kinds of automated teller machine you may service, the main assemblies inside one, and which areas of the machine a technician may open."
         },
         {
+          "t": "photo",
+          "name": "atm-photo"
+        },
+        {
           "t": "h",
           "text": "What an ATM is"
         },
@@ -644,6 +648,144 @@ OMM.registerModule({
           "text": "A repair is complete only when the host shows the machine online."
         }
       ]
+    },
+    {
+      "id": "m18-l7",
+      "title": "ATM installation and preventive care",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the technician's part in installing and maintaining an ATM. Cash and safe access remain with authorised custodians."
+        },
+        {
+          "t": "h",
+          "text": "Site requirements"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Requirement",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Firm floor and anchoring",
+              "Stability and security"
+            ],
+            [
+              "Stable power with earth",
+              "Safe, reliable operation"
+            ],
+            [
+              "Network link",
+              "Contact with the host"
+            ],
+            [
+              "Shelter and ventilation",
+              "Heat, rain and dust damage parts"
+            ],
+            [
+              "Lighting and camera view",
+              "User safety and security"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Installation steps"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Confirm the work order and your identity with the site.",
+            "Check the site against the plan.",
+            "Position and anchor the machine with the authorised team.",
+            "Connect power and network.",
+            "Load software and settings by the approved method.",
+            "Run device tests with test media only.",
+            "Have the custodians load cash and run the acceptance check.",
+            "Record serial numbers and results."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Preventive care"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Area",
+            "Task"
+          ],
+          "rows": [
+            [
+              "Card reader",
+              "Cleaning card made for the reader"
+            ],
+            [
+              "Screen and keypad",
+              "Approved cloth and cleaner"
+            ],
+            [
+              "Printer",
+              "Clean head, check paper"
+            ],
+            [
+              "Dispenser rollers",
+              "Clean and inspect for wear"
+            ],
+            [
+              "Sensors",
+              "Remove dust"
+            ],
+            [
+              "Fans and filters",
+              "Clean for cooling"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Power protection"
+        },
+        {
+          "t": "p",
+          "text": "A UPS or surge protection reduces damage and unfinished transactions during power cuts. Check battery condition on schedule."
+        },
+        {
+          "t": "example",
+          "title": "Planning a visit",
+          "steps": [
+            "The journal shows more reject notes each week.",
+            "The dispenser has not been cleaned since installation.",
+            "Arrange a visit with the custodian, clean and inspect the pick rollers, then test with test media.",
+            "Compare the reject count after a week."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never work alone on open safe areas or live cash. Follow the bank's security rules at every step."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Check the surroundings on each visit for new damage, loose fittings or strange devices."
+        },
+        {
+          "t": "h",
+          "text": "After installation"
+        },
+        {
+          "t": "p",
+          "text": "Watch the first transactions with the custodian, using approved test cards where available. Confirm receipts print and the host records each action. Give the site staff contact details for faults and for reporting suspected tampering."
+        },
+        {
+          "t": "p",
+          "text": "Leave the record with the people named in the work order."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1135,6 +1277,48 @@ OMM.registerModule({
       "level": 2,
       "lesson": "m18-l6",
       "explain": "A secure machine and a complete record are part of the job. Leaving doors open or the alarm off exposes the cash."
+    },
+    {
+      "id": "m18-q33",
+      "q": "What should be used for dispenser tests by a technician?",
+      "options": [
+        "Approved test media",
+        "Live customer cash",
+        "Photocopied notes",
+        "Plain card strips"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m18-l7",
+      "explain": "Test media prove the transport without handling cash."
+    },
+    {
+      "id": "m18-q34",
+      "q": "Why fit a UPS to an ATM?",
+      "options": [
+        "To increase cash capacity",
+        "To protect against power cuts",
+        "To read chip cards",
+        "To print larger receipts"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m18-l7",
+      "explain": "It keeps power steady and reduces unfinished transactions."
+    },
+    {
+      "id": "m18-q35",
+      "q": "Reject notes increase steadily. What is a sensible action with the custodian present?",
+      "options": [
+        "Bypass the note sensors",
+        "Raise the thickness limit freely",
+        "Clean and inspect the pick parts",
+        "Ignore until it stops"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m18-l7",
+      "explain": "Wear and dirt on pick parts are common causes. Bypassing checks risks wrong payouts."
     }
   ],
   "cards": [
@@ -1329,6 +1513,18 @@ OMM.registerModule({
       "front": "What must you do before leaving a serviced ATM?",
       "back": "Check doors are locked, the alarm is restored and the machine is back in service, then complete the report.",
       "lesson": "m18-l6"
+    },
+    {
+      "id": "m18-c33",
+      "front": "Who loads cash into an ATM?",
+      "back": "The authorised custodians, not the technician.",
+      "lesson": "m18-l7"
+    },
+    {
+      "id": "m18-c34",
+      "front": "Why anchor an ATM?",
+      "back": "For stability and to resist theft.",
+      "lesson": "m18-l7"
     }
   ]
 });

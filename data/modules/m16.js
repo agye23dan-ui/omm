@@ -800,6 +800,128 @@ OMM.registerModule({
           "text": "Close a ticket only after the user confirms the result."
         }
       ]
+    },
+    {
+      "id": "m16-l7",
+      "title": "Using device web pages and remote monitoring",
+      "minutes": 5,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers checking a networked machine from a distance, through its own web page or a monitoring system."
+        },
+        {
+          "t": "h",
+          "text": "The embedded web page"
+        },
+        {
+          "t": "p",
+          "text": "Type the machine's address into a browser on the same network, with permission. You can often see supplies, counters, error logs, firmware and network settings."
+        },
+        {
+          "t": "h",
+          "text": "What to do and not do"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Do",
+            "Avoid"
+          ],
+          "rows": [
+            [
+              "Read status and logs",
+              "Changing settings without consent"
+            ],
+            [
+              "Export settings first",
+              "Updating firmware during office hours unasked"
+            ],
+            [
+              "Use secure access",
+              "Leaving default passwords"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Monitoring"
+        },
+        {
+          "t": "p",
+          "text": "**SNMP** and fleet tools collect page counts, toner levels and alerts. This lets a service firm send toner before it runs out. The customer must agree what is collected."
+        },
+        {
+          "t": "example",
+          "title": "Planning a toner delivery",
+          "steps": [
+            "Toner is at 20% and the bottle yields 10 000 pages.",
+            "About 2000 pages remain.",
+            "The office prints 250 pages a day.",
+            "Toner will last about 8 days, so deliver within a week."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Remote diagnosis steps"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Confirm identity and consent.",
+            "Read the status and log.",
+            "Compare with the caller's description.",
+            "Try safe fixes.",
+            "Arrange a visit with the right part if needed."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Records"
+        },
+        {
+          "t": "p",
+          "text": "Record what you viewed and changed, and when."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not restart or update a machine remotely while someone may be working on it. Tell the user first."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Read first, change second, and record both."
+        },
+        {
+          "t": "h",
+          "text": "Security of web pages"
+        },
+        {
+          "t": "p",
+          "text": "Change default administrator passwords with the customer's agreement. Do not expose a printer's web page to the public internet. Sign out when finished."
+        },
+        {
+          "t": "h",
+          "text": "Limits"
+        },
+        {
+          "t": "p",
+          "text": "A web page cannot show everything. A worn roller or broken gear needs eyes and ears on site. Ask the caller to describe noises or send a photograph of a sample page, avoiding confidential content."
+        },
+        {
+          "t": "h",
+          "text": "Using history"
+        },
+        {
+          "t": "p",
+          "text": "Compare today's counters and log with the last visit. A sudden rise in jams or toner use is worth a question to the user."
+        },
+        {
+          "t": "p",
+          "text": "Note any alert you cleared, so that a repeat fault is not missed on a later check."
+        }
+      ]
     }
   ],
   "practical": {
@@ -1321,6 +1443,48 @@ OMM.registerModule({
       "level": 1,
       "lesson": "m16-l6",
       "explain": "Tickets are stored and read by many staff, so passwords and card numbers must never be recorded. The other items are normal technical facts that help the next person."
+    },
+    {
+      "id": "m16-q35",
+      "q": "How is a machine's embedded web page usually reached?",
+      "options": [
+        "By its address in a browser",
+        "By dialling its fax number",
+        "By pressing its power button",
+        "By reading its rating plate"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m16-l7",
+      "explain": "Networked machines serve a web page at their address."
+    },
+    {
+      "id": "m16-q36",
+      "q": "What can fleet monitoring report?",
+      "options": [
+        "Paper colour preferences",
+        "Page counts and toner levels",
+        "The contents of drawers",
+        "Room furniture"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m16-l7",
+      "explain": "Page counts and toner levels are standard device data. What is collected must be agreed with the customer."
+    },
+    {
+      "id": "m16-q37",
+      "q": "A toner has about 1500 pages left and the office prints 300 a day. How long will it last?",
+      "options": [
+        "About 50 days",
+        "About 2 days",
+        "About 5 days",
+        "About 15 days"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m16-l7",
+      "explain": "Days left are 1500 pages ÷ 300 pages a day = 5 days."
     }
   ],
   "cards": [
@@ -1515,6 +1679,18 @@ OMM.registerModule({
       "front": "What does closing the loop mean?",
       "back": "Confirming with the customer that the fix works, explaining what was done and giving the ticket number.",
       "lesson": "m16-l6"
+    },
+    {
+      "id": "m16-c33",
+      "front": "What protocol is often used to monitor printers?",
+      "back": "SNMP.",
+      "lesson": "m16-l7"
+    },
+    {
+      "id": "m16-c34",
+      "front": "Before changing settings remotely",
+      "back": "Get consent and export or record current settings.",
+      "lesson": "m16-l7"
     }
   ]
 });

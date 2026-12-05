@@ -1,7 +1,7 @@
 /* Service worker. Generated into sw.js by scripts/build.js, which fills in VERSION and FILES. */
 'use strict';
 
-var VERSION = 'c3b22bcc1379';
+var VERSION = '36ad7e3979d3';
 var CACHE = 'omm-' + VERSION;
 var FILES = [
   "css/app.css",
@@ -87,6 +87,34 @@ var FILES = [
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",
+  "images/photos/atm-photo.jpg",
+  "images/photos/barcode-scanner.jpg",
+  "images/photos/cash-register.jpg",
+  "images/photos/colour-drum-units.jpg",
+  "images/photos/crimping-tool.jpg",
+  "images/photos/digital-multimeter.jpg",
+  "images/photos/document-feeder.jpg",
+  "images/photos/dot-matrix-printer.jpg",
+  "images/photos/fax-machine.jpg",
+  "images/photos/flat-cable-connectors.jpg",
+  "images/photos/flatbed-scanner.jpg",
+  "images/photos/inkjet-cartridge.jpg",
+  "images/photos/inkjet-print-head.jpg",
+  "images/photos/laptop-parts.jpg",
+  "images/photos/laser-scanner-unit.jpg",
+  "images/photos/motor-gear-train.jpg",
+  "images/photos/office-copier.jpg",
+  "images/photos/office-shredder.jpg",
+  "images/photos/opc-drum.jpg",
+  "images/photos/pc-motherboard.jpg",
+  "images/photos/shredder-blades.jpg",
+  "images/photos/shredder-inside.jpg",
+  "images/photos/smps-board.jpg",
+  "images/photos/stepper-motor-photo.jpg",
+  "images/photos/toner-bottle.jpg",
+  "images/photos/toner-cartridge.jpg",
+  "images/photos/ups-rear.jpg",
+  "images/photos/wireless-router.jpg",
   "index.html",
   "js/app.js",
   "js/data.js",
@@ -96,6 +124,7 @@ var FILES = [
   "js/dg-machines.js",
   "js/dg-practice.js",
   "js/dg-real.js",
+  "js/dg-topics.js",
   "js/diagnose.js",
   "js/diagrams-more.js",
   "js/diagrams.js",

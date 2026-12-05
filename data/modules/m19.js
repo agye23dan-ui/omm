@@ -30,6 +30,10 @@ OMM.registerModule({
           "text": "This lesson covers the kinds of paper shredder, how their cutting is rated and how to match a machine to a job. A **shredder** destroys documents so that the information on them cannot easily be read again."
         },
         {
+          "t": "photo",
+          "name": "office-shredder"
+        },
+        {
           "t": "h",
           "text": "Why offices shred"
         },
@@ -195,6 +199,10 @@ OMM.registerModule({
           "text": "This lesson covers the mechanical parts of a shredder and how paper moves from the slot to the bin. Most repairs involve one of these parts."
         },
         {
+          "t": "photo",
+          "name": "shredder-inside"
+        },
+        {
           "t": "h",
           "text": "The paper path"
         },
@@ -306,6 +314,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "Mains → plug and lead → fuse → safety switch → thermal cut-out → control switch or board → motor. The exact order differs between designs, so follow the wiring diagram."
+        },
+        {
+          "t": "diagram",
+          "name": "shredder-circuit"
         },
         {
           "t": "h",
@@ -653,6 +665,10 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "This lesson covers the routine care that keeps a shredder cutting well, and the checks to make before returning it to use."
+        },
+        {
+          "t": "photo",
+          "name": "shredder-blades"
         },
         {
           "t": "h",
