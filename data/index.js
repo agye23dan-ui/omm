@@ -19,7 +19,8 @@ window.OMM.index = {
   "m15",
   "m16",
   "m17",
-  "m18"
+  "m18",
+  "m19"
  ],
  "modules": {
   "m01": {
@@ -33,36 +34,36 @@ window.OMM.index = {
     {
      "id": "m01-l1",
      "title": "Hazards, risk and the hierarchy of controls",
-     "minutes": 8
+     "minutes": 12
     },
     {
      "id": "m01-l2",
      "title": "Working safely on mains-powered equipment",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m01-l3",
      "title": "Static electricity and handling electronics",
-     "minutes": 7
+     "minutes": 9
     },
     {
      "id": "m01-l4",
      "title": "Laser, toner, chemicals and waste",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m01-l5",
      "title": "Lifting, fire and first aid",
-     "minutes": 9
+     "minutes": 11
     },
     {
      "id": "m01-l6",
      "title": "Professional conduct and customers",
-     "minutes": 8
+     "minutes": 9
     }
    ],
-   "minutes": 51,
-   "words": 2930,
+   "minutes": 63,
+   "words": 3431,
    "quiz": 33,
    "cards": 28,
    "cases": [
@@ -94,7 +95,7 @@ window.OMM.index = {
     {
      "id": "m02-l1",
      "title": "Hand tools, special tools and cleaning materials",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m02-l2",
@@ -104,7 +105,7 @@ window.OMM.index = {
     {
      "id": "m02-l3",
      "title": "Other instruments: oscilloscope, probes and meters",
-     "minutes": 10
+     "minutes": 11
     },
     {
      "id": "m02-l4",
@@ -119,11 +120,11 @@ window.OMM.index = {
     {
      "id": "m02-l6",
      "title": "Finding and checking information",
-     "minutes": 8
+     "minutes": 9
     }
    ],
-   "minutes": 60,
-   "words": 2923,
+   "minutes": 64,
+   "words": 3387,
    "quiz": 32,
    "cards": 30,
    "cases": [
@@ -155,12 +156,12 @@ window.OMM.index = {
     {
      "id": "m03-l1",
      "title": "Charge, current, voltage and resistance",
-     "minutes": 7
+     "minutes": 9
     },
     {
      "id": "m03-l2",
      "title": "Ohm's law and power",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m03-l3",
@@ -170,21 +171,21 @@ window.OMM.index = {
     {
      "id": "m03-l4",
      "title": "AC and mains supply",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m03-l5",
      "title": "Electrical components in office machines",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m03-l6",
      "title": "Systematic electrical fault diagnosis",
-     "minutes": 10
+     "minutes": 9
     }
    ],
-   "minutes": 54,
-   "words": 2722,
+   "minutes": 58,
+   "words": 3172,
    "quiz": 32,
    "cards": 28,
    "cases": [
@@ -216,12 +217,12 @@ window.OMM.index = {
     {
      "id": "m04-l1",
      "title": "Mechanical principles",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m04-l2",
      "title": "Drive systems",
-     "minutes": 11
+     "minutes": 12
     },
     {
      "id": "m04-l3",
@@ -236,7 +237,7 @@ window.OMM.index = {
     {
      "id": "m04-l5",
      "title": "Dismantling and reassembly",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m04-l6",
@@ -244,8 +245,8 @@ window.OMM.index = {
      "minutes": 10
     }
    ],
-   "minutes": 59,
-   "words": 3011,
+   "minutes": 63,
+   "words": 3349,
    "quiz": 36,
    "cards": 30,
    "cases": [
@@ -277,27 +278,27 @@ window.OMM.index = {
     {
      "id": "m05-l1",
      "title": "Planning a repair",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m05-l2",
      "title": "Basic workshop fabrication",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m05-l3",
      "title": "Fasteners and assembly",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m05-l4",
      "title": "Soldering and desoldering",
-     "minutes": 11
+     "minutes": 10
     },
     {
      "id": "m05-l5",
      "title": "Repairing housings, panels and doors",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m05-l6",
@@ -305,8 +306,8 @@ window.OMM.index = {
      "minutes": 9
     }
    ],
-   "minutes": 53,
-   "words": 2910,
+   "minutes": 58,
+   "words": 3311,
    "quiz": 32,
    "cards": 28,
    "cases": [
@@ -338,12 +339,12 @@ window.OMM.index = {
     {
      "id": "m06-l1",
      "title": "Diodes and semiconductor basics",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m06-l2",
      "title": "Transistors",
-     "minutes": 9
+     "minutes": 11
     },
     {
      "id": "m06-l3",
@@ -363,11 +364,11 @@ window.OMM.index = {
     {
      "id": "m06-l6",
      "title": "Reading schematics and finding analogue faults",
-     "minutes": 9
+     "minutes": 8
     }
    ],
-   "minutes": 53,
-   "words": 2611,
+   "minutes": 56,
+   "words": 2973,
    "quiz": 32,
    "cards": 28,
    "cases": [
@@ -399,12 +400,12 @@ window.OMM.index = {
     {
      "id": "m07-l1",
      "title": "The role of power supplies in office machines",
-     "minutes": 7
+     "minutes": 9
     },
     {
      "id": "m07-l2",
      "title": "Linear power supplies",
-     "minutes": 10
+     "minutes": 9
     },
     {
      "id": "m07-l3",
@@ -419,16 +420,16 @@ window.OMM.index = {
     {
      "id": "m07-l5",
      "title": "High-voltage supplies for imaging",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m07-l6",
      "title": "Safe testing and repair",
-     "minutes": 9
+     "minutes": 8
     }
    ],
-   "minutes": 53,
-   "words": 2527,
+   "minutes": 54,
+   "words": 2915,
    "quiz": 36,
    "cards": 30,
    "cases": [
@@ -460,17 +461,17 @@ window.OMM.index = {
     {
      "id": "m08-l1",
      "title": "Number systems: binary, hexadecimal and decimal",
-     "minutes": 9
+     "minutes": 12
     },
     {
      "id": "m08-l2",
      "title": "Logic gates and truth tables",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m08-l3",
      "title": "Combinational and sequential logic",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m08-l4",
@@ -480,7 +481,7 @@ window.OMM.index = {
     {
      "id": "m08-l5",
      "title": "Interfacing: converters, drivers and serial links",
-     "minutes": 10
+     "minutes": 11
     },
     {
      "id": "m08-l6",
@@ -488,8 +489,8 @@ window.OMM.index = {
      "minutes": 9
     }
    ],
-   "minutes": 54,
-   "words": 2998,
+   "minutes": 61,
+   "words": 3338,
    "quiz": 42,
    "cards": 30,
    "cases": [
@@ -521,22 +522,22 @@ window.OMM.index = {
     {
      "id": "m09-l1",
      "title": "What an operating system does",
-     "minutes": 7
+     "minutes": 9
     },
     {
      "id": "m09-l2",
      "title": "Disk and file management",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m09-l3",
      "title": "Command-line basics",
-     "minutes": 9
+     "minutes": 8
     },
     {
      "id": "m09-l4",
      "title": "Drivers and software installation",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m09-l5",
@@ -546,11 +547,11 @@ window.OMM.index = {
     {
      "id": "m09-l6",
      "title": "Troubleshooting software faults",
-     "minutes": 10
+     "minutes": 9
     }
    ],
-   "minutes": 52,
-   "words": 2599,
+   "minutes": 54,
+   "words": 2864,
    "quiz": 36,
    "cards": 29,
    "cases": [
@@ -582,12 +583,12 @@ window.OMM.index = {
     {
      "id": "m10-l1",
      "title": "Network fundamentals",
-     "minutes": 9
+     "minutes": 12
     },
     {
      "id": "m10-l2",
      "title": "Network hardware and topologies",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m10-l3",
@@ -597,21 +598,21 @@ window.OMM.index = {
     {
      "id": "m10-l4",
      "title": "Telephone lines and fax links",
-     "minutes": 8
+     "minutes": 11
     },
     {
      "id": "m10-l5",
      "title": "Protocols for printing and scanning",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m10-l6",
      "title": "Testing and troubleshooting links",
-     "minutes": 9
+     "minutes": 11
     }
    ],
-   "minutes": 53,
-   "words": 3113,
+   "minutes": 64,
+   "words": 3438,
    "quiz": 32,
    "cards": 32,
    "cases": [
@@ -648,12 +649,12 @@ window.OMM.index = {
     {
      "id": "m11-l2",
      "title": "Assembling and installing components",
-     "minutes": 9
+     "minutes": 10
     },
     {
      "id": "m11-l3",
      "title": "Diagnosing hardware faults",
-     "minutes": 10
+     "minutes": 9
     },
     {
      "id": "m11-l4",
@@ -663,7 +664,7 @@ window.OMM.index = {
     {
      "id": "m11-l5",
      "title": "Upgrading and updating",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m11-l6",
@@ -671,8 +672,8 @@ window.OMM.index = {
      "minutes": 8
     }
    ],
-   "minutes": 53,
-   "words": 2552,
+   "minutes": 54,
+   "words": 2749,
    "quiz": 42,
    "cards": 30,
    "cases": [
@@ -704,22 +705,22 @@ window.OMM.index = {
     {
      "id": "m12-l1",
      "title": "Printer technologies",
-     "minutes": 8
+     "minutes": 12
     },
     {
      "id": "m12-l2",
      "title": "The laser printer engine",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m12-l3",
      "title": "Inkjet and dot-matrix servicing",
-     "minutes": 9
+     "minutes": 12
     },
     {
      "id": "m12-l4",
      "title": "Scanners and monitors",
-     "minutes": 10
+     "minutes": 11
     },
     {
      "id": "m12-l5",
@@ -732,8 +733,8 @@ window.OMM.index = {
      "minutes": 9
     }
    ],
-   "minutes": 55,
-   "words": 2369,
+   "minutes": 65,
+   "words": 3286,
    "quiz": 40,
    "cards": 31,
    "cases": [
@@ -760,48 +761,63 @@ window.OMM.index = {
    "area": "equipment",
    "title": "Photocopiers",
    "short": "Photocopiers",
-   "summary": "Identify the main assemblies of a photocopier, explain the electrophotographic process, diagnose image faults including repeating defects, and carry out safe installation and preventive maintenance.",
+   "summary": "Identify copier assemblies, explain the laser unit, image formation, toner and the printing process, diagnose image faults, and carry out safe installation and maintenance.",
    "lessons": [
     {
      "id": "m13-l1",
      "title": "Types and main assemblies",
-     "minutes": 8
+     "minutes": 11
     },
     {
      "id": "m13-l2",
-     "title": "The electrophotographic process",
-     "minutes": 10
+     "title": "The printing process (electrophotography)",
+     "minutes": 16
     },
     {
      "id": "m13-l3",
      "title": "Scanning, optics and image processing",
-     "minutes": 9
+     "minutes": 13
     },
     {
      "id": "m13-l4",
-     "title": "Developer, toner and the drum",
-     "minutes": 10
+     "title": "The laser unit",
+     "minutes": 17
     },
     {
      "id": "m13-l5",
-     "title": "Paper path, registration and fusing",
-     "minutes": 10
+     "title": "Image formation",
+     "minutes": 12
     },
     {
      "id": "m13-l6",
-     "title": "Image quality faults and diagnosis",
+     "title": "Toner",
      "minutes": 12
     },
     {
      "id": "m13-l7",
+     "title": "Developer, toner and the drum",
+     "minutes": 12
+    },
+    {
+     "id": "m13-l8",
+     "title": "Paper path, registration and fusing",
+     "minutes": 13
+    },
+    {
+     "id": "m13-l9",
+     "title": "Image quality faults and diagnosis",
+     "minutes": 11
+    },
+    {
+     "id": "m13-l10",
      "title": "Installation, maintenance and service procedure",
-     "minutes": 10
+     "minutes": 11
     }
    ],
-   "minutes": 69,
-   "words": 3276,
-   "quiz": 41,
-   "cards": 28,
+   "minutes": 128,
+   "words": 6374,
+   "quiz": 53,
+   "cards": 39,
    "cases": [
     {
      "id": "m13-d1",
@@ -831,43 +847,38 @@ window.OMM.index = {
     {
      "id": "m14-l1",
      "title": "What a multifunction product is",
-     "minutes": 9
+     "minutes": 12
     },
     {
      "id": "m14-l2",
      "title": "Fax operation and faults",
-     "minutes": 11
+     "minutes": 12
     },
     {
      "id": "m14-l3",
      "title": "Scan-to and network features",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m14-l4",
      "title": "Finishers, sorters and staplers",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m14-l5",
      "title": "Paper handling options",
-     "minutes": 10
+     "minutes": 12
     },
     {
      "id": "m14-l6",
      "title": "Peripherals, options and service",
-     "minutes": 10
-    },
-    {
-     "id": "m14-l7",
-     "title": "Shredders and document destruction",
-     "minutes": 10
+     "minutes": 11
     }
    ],
-   "minutes": 70,
-   "words": 3658,
-   "quiz": 40,
-   "cards": 33,
+   "minutes": 71,
+   "words": 3679,
+   "quiz": 36,
+   "cards": 28,
    "cases": [
     {
      "id": "m14-d1",
@@ -897,22 +908,22 @@ window.OMM.index = {
     {
      "id": "m15-l1",
      "title": "Cash registers and point-of-sale systems",
-     "minutes": 7
+     "minutes": 9
     },
     {
      "id": "m15-l2",
      "title": "Receipt printers and cash drawers",
-     "minutes": 8
+     "minutes": 11
     },
     {
      "id": "m15-l3",
      "title": "Barcode scanners and scales",
-     "minutes": 10
+     "minutes": 11
     },
     {
      "id": "m15-l4",
      "title": "Configuring a register",
-     "minutes": 10
+     "minutes": 9
     },
     {
      "id": "m15-l5",
@@ -922,11 +933,11 @@ window.OMM.index = {
     {
      "id": "m15-l6",
      "title": "Diagnosing and servicing sales equipment",
-     "minutes": 10
+     "minutes": 9
     }
    ],
-   "minutes": 53,
-   "words": 2905,
+   "minutes": 57,
+   "words": 3121,
    "quiz": 45,
    "cards": 34,
    "cases": [
@@ -958,17 +969,17 @@ window.OMM.index = {
     {
      "id": "m16-l1",
      "title": "Principles of remote support",
-     "minutes": 8
+     "minutes": 11
     },
     {
      "id": "m16-l2",
      "title": "Communicating by phone and chat",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m16-l3",
      "title": "Remote support tools and security",
-     "minutes": 10
+     "minutes": 11
     },
     {
      "id": "m16-l4",
@@ -978,16 +989,16 @@ window.OMM.index = {
     {
      "id": "m16-l5",
      "title": "Guiding a customer through a fix",
-     "minutes": 8
+     "minutes": 10
     },
     {
      "id": "m16-l6",
      "title": "Records and follow-up",
-     "minutes": 8
+     "minutes": 9
     }
    ],
-   "minutes": 52,
-   "words": 2835,
+   "minutes": 60,
+   "words": 3075,
    "quiz": 34,
    "cards": 32,
    "cases": [
@@ -1019,12 +1030,12 @@ window.OMM.index = {
     {
      "id": "m17-l1",
      "title": "Receiving and planning service requests",
-     "minutes": 8
+     "minutes": 9
     },
     {
      "id": "m17-l2",
      "title": "Writing service reports",
-     "minutes": 9
+     "minutes": 7
     },
     {
      "id": "m17-l3",
@@ -1034,7 +1045,7 @@ window.OMM.index = {
     {
      "id": "m17-l4",
      "title": "Estimates, quotations and invoices",
-     "minutes": 10
+     "minutes": 9
     },
     {
      "id": "m17-l5",
@@ -1044,11 +1055,11 @@ window.OMM.index = {
     {
      "id": "m17-l6",
      "title": "Maintenance programmes and running a service business",
-     "minutes": 10
+     "minutes": 9
     }
    ],
-   "minutes": 54,
-   "words": 2522,
+   "minutes": 51,
+   "words": 2729,
    "quiz": 34,
    "cards": 30,
    "cases": [
@@ -1090,26 +1101,26 @@ window.OMM.index = {
     {
      "id": "m18-l3",
      "title": "Card readers, PIN pads and tamper checks",
-     "minutes": 9
+     "minutes": 8
     },
     {
      "id": "m18-l4",
      "title": "Printers, screen, computer core and the bank link",
-     "minutes": 9
+     "minutes": 8
     },
     {
      "id": "m18-l5",
      "title": "Cash handling, the safe and physical security",
-     "minutes": 9
+     "minutes": 7
     },
     {
      "id": "m18-l6",
      "title": "Diagnosing and servicing ATMs",
-     "minutes": 10
+     "minutes": 7
     }
    ],
-   "minutes": 54,
-   "words": 2257,
+   "minutes": 47,
+   "words": 2484,
    "quiz": 32,
    "cards": 32,
    "cases": [
@@ -1126,6 +1137,77 @@ window.OMM.index = {
     {
      "id": "m18-d3",
      "title": "Short payouts and many rejects",
+     "level": 3
+    }
+   ]
+  },
+  "m19": {
+   "id": "m19",
+   "number": 19,
+   "area": "equipment",
+   "title": "Paper shredders",
+   "short": "Shredders",
+   "summary": "Choose, install, maintain, dismantle and repair paper shredders, from security levels and cutting mechanisms to motors, sensors, safety devices and fault diagnosis.",
+   "lessons": [
+    {
+     "id": "m19-l1",
+     "title": "Shredder types and security levels",
+     "minutes": 7
+    },
+    {
+     "id": "m19-l2",
+     "title": "Mechanical construction: cutters, gears and housing",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l3",
+     "title": "Electrical circuit, sensors and control",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l4",
+     "title": "Performance, duty cycle and calculations",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l5",
+     "title": "Choosing, installing and operating",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l6",
+     "title": "Preventive maintenance and safety checks",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l7",
+     "title": "Dismantling, repair and reassembly",
+     "minutes": 6
+    },
+    {
+     "id": "m19-l8",
+     "title": "Fault diagnosis",
+     "minutes": 6
+    }
+   ],
+   "minutes": 49,
+   "words": 2251,
+   "quiz": 30,
+   "cards": 24,
+   "cases": [
+    {
+     "id": "m19-d1",
+     "title": "Shredder dead after being moved",
+     "level": 1
+    },
+    {
+     "id": "m19-d2",
+     "title": "Motor hums but cutters do not move",
+     "level": 2
+    },
+    {
+     "id": "m19-d3",
+     "title": "Shredder keeps running with an empty slot",
      "level": 3
     }
    ]
@@ -1158,7 +1240,7 @@ window.OMM.index = {
     "m04-l5": 1,
     "m06-l5": 2,
     "m12-l5": 7,
-    "m13-l5": 4,
+    "m13-l8": 4,
     "m07-l4": 2,
     "m04-l4": 1,
     "m05-l5": 1,
@@ -1264,17 +1346,17 @@ window.OMM.index = {
    "steps": 36,
    "lessons": {
     "m04-l3": 1,
-    "m13-l5": 5,
+    "m13-l8": 5,
     "m14-l5": 1,
     "m04-l5": 1,
-    "m13-l6": 5,
-    "m13-l4": 4,
+    "m13-l9": 5,
+    "m13-l7": 4,
     "m13-l3": 3,
-    "m13-l7": 3,
+    "m13-l10": 3,
     "m07-l4": 2,
     "m04-l6": 1
    },
-   "installLesson": "m13-l7"
+   "installLesson": "m13-l10"
   },
   {
    "id": "mfp",
@@ -1381,7 +1463,7 @@ window.OMM.index = {
    "title": "Paper shredders",
    "blurb": "Strip-cut, cross-cut and micro-cut shredders for confidential paper.",
    "modules": [
-    "m14"
+    "m19"
    ],
    "groups": [
     "Feeding and jams",
@@ -1392,9 +1474,9 @@ window.OMM.index = {
    "count": 14,
    "steps": 24,
    "lessons": {
-    "m14-l7": 14
+    "m19-l8": 14
    },
-   "installLesson": "m14-l7"
+   "installLesson": "m19-l5"
   },
   {
    "id": "monitor",
@@ -1556,7 +1638,7 @@ window.OMM.index = {
   ],
   "lessons": {
    "m12-l5": 12,
-   "m13-l5": 11,
+   "m13-l8": 11,
    "m14-l6": 12,
    "m14-l2": 6,
    "m14-l5": 2,
@@ -1565,20 +1647,20 @@ window.OMM.index = {
    "m05-l5": 2,
    "m04-l6": 2,
    "m04-l3": 3,
-   "m13-l6": 1,
-   "m13-l7": 11,
+   "m13-l9": 1,
+   "m13-l10": 11,
    "m08-l4": 2
   },
   "lookupLesson": "m02-l4"
  },
  "totals": {
-  "lessons": 110,
-  "minutes": 1002,
-  "quiz": 651,
-  "cards": 543,
-  "words": 50718,
-  "cases": 54,
+  "lessons": 120,
+  "minutes": 1177,
+  "quiz": 689,
+  "cards": 573,
+  "words": 61926,
+  "cases": 57,
   "faults": 242
  },
- "examPool": 651
+ "examPool": 689
 };

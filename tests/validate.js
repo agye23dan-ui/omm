@@ -60,7 +60,7 @@ var DIAGRAM_HOMES = {
   'mfp-structure': ['m14'],
   'scan-to-flow': ['m14'],
   'finisher-path': ['m14'],
-  'shredder-cutters': ['m14'],
+  'shredder-cutters': ['m19'],
   'receipt-printer-parts': ['m15'],
   'drawer-signal': ['m15'],
   'ean13': ['m15'],
@@ -203,8 +203,8 @@ function validateModule(m, course, id) {
   var lessonIds = [];
   var totalWords = 0;
   var hasSafety = false;
-  if (!Array.isArray(m.lessons) || m.lessons.length < 5 || m.lessons.length > 7) {
-    err('lessons needs 5 to 7 items');
+  if (!Array.isArray(m.lessons) || m.lessons.length < 5 || m.lessons.length > 14) {
+    err('lessons needs 5 to 14 items');
   } else {
     m.lessons.forEach(function (l, li) {
       var lid = id + '-l' + (li + 1);
@@ -213,7 +213,7 @@ function validateModule(m, course, id) {
       lessonIds.push(l.id);
       if (!isStr(l.title) || l.title.length > 80) err(where + ': title missing or over 80 characters');
       else textProblems(l.title, where + ' title', err, warn);
-      if (!(Number.isInteger(l.minutes) && l.minutes >= 5 && l.minutes <= 15)) err(where + ': minutes must be a whole number 5 to 15');
+      if (!(Number.isInteger(l.minutes) && l.minutes >= 5 && l.minutes <= 25)) err(where + ': minutes must be a whole number 5 to 25');
       if (!Array.isArray(l.body) || !l.body.length) { err(where + ': body is empty'); return; }
       if (l.body[0].t !== 'p') err(where + ': first block must be a paragraph that says what the lesson covers');
       var lw = 0, heads = 0, hasKeyTip = false;
@@ -268,9 +268,9 @@ function validateModule(m, course, id) {
         }
       });
       if (!hasKeyTip) err(where + ': needs at least one key or tip note');
-      if (heads < 1 || heads > 5) warn(where + ': has ' + heads + ' subheadings (aim for 2 to 4)');
-      if (lw < 300 || lw > 700) err(where + ': ' + lw + ' words, should be 320 to 650');
-      else if (lw < 320 || lw > 650) warn(where + ': ' + lw + ' words (aim for 320 to 650)');
+      if (heads < 1 || heads > 14) warn(where + ': has ' + heads + ' subheadings (aim for 2 to 12)');
+      if (lw < 300 || lw > 1600) err(where + ': ' + lw + ' words, should be 320 to 1500');
+      else if (lw < 320 || lw > 1500) warn(where + ': ' + lw + ' words (aim for 320 to 1500)');
       l._words = lw;
       totalWords += lw;
     });

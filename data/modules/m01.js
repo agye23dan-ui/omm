@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m01-l1",
       "title": "Hazards, risk and the hierarchy of controls",
-      "minutes": 8,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -135,13 +135,46 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Treat anything near a fuser as hot until you have proved it is cool, for example by holding the back of your hand near it, not on it."
+        },
+        {
+          "t": "h",
+          "text": "Assessing a risk"
+        },
+        {
+          "t": "p",
+          "text": "Risk depends on how likely harm is and how severe it would be."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Identify the hazard.",
+            "Decide who could be harmed and how.",
+            "Rate likelihood and severity.",
+            "Choose controls, starting at the top of the hierarchy.",
+            "Check that the controls work and review after changes."
+          ]
+        },
+        {
+          "t": "example",
+          "title": "A simple risk score",
+          "steps": [
+            "Use a scale of 1 to 5 for likelihood and for severity.",
+            "A trailing mains lead across a walkway: likelihood 4, severity 3.",
+            "Score = 4 × 3 = 12, which needs action now.",
+            "Rerouting the lead lowers likelihood to 1, so the score becomes 3."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Personal protective equipment is the last line of defence. Remove or reduce the hazard first."
         }
       ]
     },
     {
       "id": "m01-l2",
       "title": "Working safely on mains-powered equipment",
-      "minutes": 10,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -229,13 +262,57 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Dead before you touch: unplug, test, discharge. Treat every machine as live until you have proved it dead."
+        },
+        {
+          "t": "h",
+          "text": "Safe isolation in order"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Tell the user and save any waiting jobs.",
+            "Switch off at the machine, then unplug.",
+            "Keep the plug where you can see it, or lock and tag it.",
+            "Wait for stored energy and hot parts.",
+            "Prove your tester on a known source, test the point, then prove the tester again."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Protection that saves lives"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Device",
+            "Protects against"
+          ],
+          "rows": [
+            [
+              "Fuse or circuit breaker",
+              "Overcurrent, mainly to prevent fire"
+            ],
+            [
+              "Residual current device",
+              "Leakage to earth, including through a person"
+            ],
+            [
+              "Protective earth",
+              "Gives fault current a safe path from metal parts"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "A residual current device does not protect you if you touch live and neutral together. Isolation is still required."
         }
       ]
     },
     {
       "id": "m01-l3",
       "title": "Static electricity and handling electronics",
-      "minutes": 7,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -307,13 +384,39 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Earth yourself first, then touch the board, and carry it by its edges."
+        },
+        {
+          "t": "h",
+          "text": "How much voltage matters"
+        },
+        {
+          "t": "p",
+          "text": "People often feel a static spark only at a few thousand volts. Many components can be damaged by far less than that, so you may harm a part without noticing. Damage can also be **latent**: the part works now and fails later."
+        },
+        {
+          "t": "h",
+          "text": "Setting up a static-safe area"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "A mat connected to earth through its resistor.",
+            "A wrist strap worn against the skin and tested.",
+            "Boards kept in shielding bags until needed.",
+            "Plastic cups, foam and wrappers kept away."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "A wrist strap is for low-voltage handling. Never wear it while working on a live or mains-powered circuit."
         }
       ]
     },
     {
       "id": "m01-l4",
       "title": "Laser, toner, chemicals and waste",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -416,13 +519,55 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Never blow toner, never burn it, and never put it in the ordinary bin."
+        },
+        {
+          "t": "h",
+          "text": "Safety data sheets"
+        },
+        {
+          "t": "p",
+          "text": "A **safety data sheet** (SDS) tells you the hazards of a product, protective equipment, first aid, fire measures, storage, spill action and disposal. Read it before using a new chemical."
+        },
+        {
+          "t": "h",
+          "text": "Waste streams"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Waste",
+            "Handling"
+          ],
+          "rows": [
+            [
+              "Toner containers and drums",
+              "Return or recycling scheme"
+            ],
+            [
+              "Batteries",
+              "Separate collection, protect terminals"
+            ],
+            [
+              "Circuit boards and machines",
+              "Licensed electronic waste route"
+            ],
+            [
+              "Solvent wipes",
+              "Closed container, as the SDS says"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Use solvents only with ventilation and away from heat and sparks. Never use them on a hot fuser."
         }
       ]
     },
     {
       "id": "m01-l5",
       "title": "Lifting, fire and first aid",
-      "minutes": 9,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -535,13 +680,55 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Switch off first, then help. Never become a second casualty."
+        },
+        {
+          "t": "h",
+          "text": "Fire extinguishers"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Carbon dioxide",
+              "Often used for electrical fires"
+            ],
+            [
+              "Dry powder",
+              "Many fire types, but messy and harmful to equipment"
+            ],
+            [
+              "Water or foam",
+              "Not for live electrical equipment"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Colour codes differ between countries, so read the label."
+        },
+        {
+          "t": "h",
+          "text": "Lifting plan"
+        },
+        {
+          "t": "p",
+          "text": "Check the weight, the route and the doors. Agree who gives the command. Bend your knees, keep the load close and do not twist. Use lifting handles, never covers or trays."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "In an electric shock, switch off the supply before touching the person. Call emergency help and give only the first aid you are trained to give."
         }
       ]
     },
     {
       "id": "m01-l6",
       "title": "Professional conduct and customers",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -617,6 +804,34 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Customers trust you with their machine, their data and their premises. If you lose that trust, you lose the customer."
+        },
+        {
+          "t": "h",
+          "text": "A professional visit"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Introduce yourself and show identification.",
+            "Listen to the problem.",
+            "Ask before moving documents or using a computer.",
+            "Keep the work area tidy.",
+            "Explain what you found and did.",
+            "Get sign-off and leave the area clean."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Data on machines"
+        },
+        {
+          "t": "p",
+          "text": "Scanned and printed pages may stay in memory or storage. Do not read, copy or remove them. Follow the customer's policy when a storage device is replaced or a machine leaves the site."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Trust is part of the job. One careless remark about a customer's documents can end a contract."
         }
       ]
     }

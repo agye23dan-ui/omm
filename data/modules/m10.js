@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m10-l1",
       "title": "Network fundamentals",
-      "minutes": 9,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -152,13 +152,34 @@ OMM.registerModule({
         {
           "t": "diagram",
           "name": "network-layers"
+        },
+        {
+          "t": "h",
+          "text": "IPv6 in brief"
+        },
+        {
+          "t": "p",
+          "text": "An IPv6 address is 128 bits, written in hexadecimal groups separated by colons. Addresses starting fe80 are link-local and work only on the local link."
+        },
+        {
+          "t": "h",
+          "text": "Unicast and broadcast"
+        },
+        {
+          "t": "p",
+          "text": "A **unicast** goes to one device. A **broadcast** goes to all devices in the subnet. A DHCP request starts as a broadcast."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Print the machine's network configuration page before changing anything."
         }
       ]
     },
     {
       "id": "m10-l2",
       "title": "Network hardware and topologies",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -259,6 +280,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Switch = connects devices inside one network. Router = connects different networks. Access point = adds wireless to a wired network. Modem = links to the provider line."
+        },
+        {
+          "t": "h",
+          "text": "Hub, switch and router"
+        },
+        {
+          "t": "p",
+          "text": "A hub repeats everything to all ports and is now rare. A switch sends frames to the port with the right MAC address. A router moves packets between networks."
+        },
+        {
+          "t": "h",
+          "text": "Link lights"
+        },
+        {
+          "t": "p",
+          "text": "No light suggests cable, port or power. A steady or blinking light shows a link, but it does not prove the address settings are right."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Wireless problems often come from distance, walls, interference or a changed password."
         }
       ]
     },
@@ -377,13 +419,51 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "**USB** connects printers and scanners directly to a PC. It has a limited cable length, about 5 m for USB 2.0, so use a good-quality cable. A **serial** link, such as RS-232, sends bits one at a time. Both ends must agree on speed (baud), data bits, parity and stop bits. A common setting is 9600 baud, 8 data bits, no parity, 1 stop bit."
+        },
+        {
+          "t": "h",
+          "text": "Cable categories"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Category",
+            "Typical speed"
+          ],
+          "rows": [
+            [
+              "Cat5e",
+              "1 Gbit/s"
+            ],
+            [
+              "Cat6",
+              "1 Gbit/s, 10 Gbit/s over short runs"
+            ],
+            [
+              "Cat6A",
+              "10 Gbit/s"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Cable tester results"
+        },
+        {
+          "t": "p",
+          "text": "Open means a broken wire or bad crimp. Short means two wires touch. Crossed means wires in the wrong positions. Split pair means the right continuity but the wrong pairing, which causes errors."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not look into the end of a fibre. The light may be invisible."
         }
       ]
     },
     {
       "id": "m10-l4",
       "title": "Telephone lines and fax links",
-      "minutes": 8,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -459,13 +539,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A fax needs a clean voice-quality line. If voice calls work but faxes fail, think about compression, delay, line noise and speed settings."
+        },
+        {
+          "t": "h",
+          "text": "Isolating a line fault"
+        },
+        {
+          "t": "p",
+          "text": "Test the line with a simple telephone, then the fax on the same socket, then the fax on a known-good line. This shows whether the fault is the line, the cable or the machine."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not open or repair the network operator's equipment."
         }
       ]
     },
     {
       "id": "m10-l5",
       "title": "Protocols for printing and scanning",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -567,13 +660,32 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A machine that answers a ping is reachable, but that does not prove a service works. Printing, scanning and monitoring each use their own port and settings."
+        },
+        {
+          "t": "h",
+          "text": "Scan and print checklist"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Port and protocol match on both ends.",
+            "Firewall allows the traffic.",
+            "Account has the correct rights.",
+            "Server name resolves.",
+            "Time and security settings are correct."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Prefer the secure version of a protocol where the machine and server support it."
         }
       ]
     },
     {
       "id": "m10-l6",
       "title": "Testing and troubleshooting links",
-      "minutes": 9,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -682,6 +794,25 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Change one thing at a time, test after each change, and write down what you did. Never change the settings of a customer router or firewall without permission."
+        },
+        {
+          "t": "h",
+          "text": "A worked search"
+        },
+        {
+          "t": "example",
+          "title": "Printer unreachable",
+          "steps": [
+            "Link light is on.",
+            "The printer's page shows 169.254.10.5.",
+            "This means it received no DHCP answer.",
+            "Check the router service, network segment and the printer's address settings, then retest with ping."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A failed ping does not always mean the device is off. Some firewalls block it."
         }
       ]
     }

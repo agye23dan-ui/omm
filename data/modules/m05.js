@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m05-l1",
       "title": "Planning a repair",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -114,13 +114,40 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Plan before you open the machine: safety first, then cost, then the right part, then an honest estimate."
+        },
+        {
+          "t": "h",
+          "text": "Repair or replace"
+        },
+        {
+          "t": "example",
+          "title": "Comparing costs",
+          "steps": [
+            "A repair needs a 40-unit part and 1.5 hours at 20 per hour.",
+            "Repair cost = 40 + 30 = 70.",
+            "A replacement unit costs 85 and takes 0.5 hours: 85 + 10 = 95.",
+            "Repair is cheaper, but also compare warranty and reliability."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Planning"
+        },
+        {
+          "t": "p",
+          "text": "Confirm the part number from the serial number or revision, check stock, and plan the downtime with the customer."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Order wear parts that are normally changed together to avoid a second visit."
         }
       ]
     },
     {
       "id": "m05-l2",
       "title": "Basic workshop fabrication",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -209,13 +236,34 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Mark, centre-punch, clamp and wear eye protection. Deburr every cut edge and check the finished size against the tolerance."
+        },
+        {
+          "t": "h",
+          "text": "Safe fabrication"
+        },
+        {
+          "t": "p",
+          "text": "Clamp the work. Use a centre punch before drilling. Choose a low speed for large drills and plastics that melt. Remove all swarf before the part goes near a machine."
+        },
+        {
+          "t": "h",
+          "text": "Drilling and tapping"
+        },
+        {
+          "t": "p",
+          "text": "A tapped hole needs a pilot hole smaller than the thread. For a metric coarse thread, tapping drill ≈ diameter − pitch. An M4 thread with 0.7 mm pitch uses about a 3.3 mm drill."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Wear eye protection. Do not wear gloves near a rotating drill."
         }
       ]
     },
     {
       "id": "m05-l3",
       "title": "Fasteners and assembly",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -297,13 +345,34 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Right screw, right place, right tightness. Check the manual for torque and for locking compound."
+        },
+        {
+          "t": "h",
+          "text": "Reading a screw size"
+        },
+        {
+          "t": "p",
+          "text": "**M3 × 8** means a 3 mm metric thread and 8 mm length. A screw that is too long can crack plastic, short a board or foul a moving part."
+        },
+        {
+          "t": "h",
+          "text": "Washers and locking"
+        },
+        {
+          "t": "p",
+          "text": "A flat washer spreads the load. A spring or star washer resists loosening or helps an earth bond. Keep every earth washer in its original order."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Refit earth wires and earth screws exactly as found, then check earth continuity."
         }
       ]
     },
     {
       "id": "m05-l4",
       "title": "Soldering and desoldering",
-      "minutes": 11,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -395,13 +464,51 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Heat the joint, not the solder. Feed solder to the joint. Hold still while it cools."
+        },
+        {
+          "t": "h",
+          "text": "Temperatures and technique"
+        },
+        {
+          "t": "p",
+          "text": "Typical soldering tip temperatures are around 300 to 370 °C, depending on solder and joint. Heat the pad and lead together, feed solder to the joint, then remove solder and iron without moving the part."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Joint appearance",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Smooth, concave fillet",
+              "Good"
+            ],
+            [
+              "Dull, grainy or cracked",
+              "Cold or disturbed joint"
+            ],
+            [
+              "Ball sitting on the pad",
+              "Not enough heat or dirty surface"
+            ],
+            [
+              "Solder joining two pads",
+              "Bridge, remove it"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Use fume extraction. Wash your hands after handling solder."
         }
       ]
     },
     {
       "id": "m05-l5",
       "title": "Repairing housings, panels and doors",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -528,6 +635,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Ask what the cover protects before you repair it. If it protects people, replace it."
+        },
+        {
+          "t": "h",
+          "text": "Fixing plastic"
+        },
+        {
+          "t": "p",
+          "text": "Small cracks may be bonded or reinforced where the part carries no safety duty. Replace parts that hold interlocks, support heavy loads, sit near the fuser or keep fingers from live parts."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A cover is part of the safety system. A missing tab that leaves an interlock loose must not be taped over."
         }
       ]
     },
@@ -608,6 +728,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A repair is finished only when it is tested, safe, recorded and explained to the customer."
+        },
+        {
+          "t": "h",
+          "text": "A closing checklist"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "The original fault is gone under the same conditions.",
+            "Test pages and copies are good.",
+            "All functions work, not only the repaired one.",
+            "Covers, screws and earth bonds are fitted.",
+            "Counters are reset only where parts were replaced.",
+            "The report is complete."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Run several pages, including duplex and every tray, to find a fault that appears only when warm."
         }
       ]
     }

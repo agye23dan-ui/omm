@@ -119,6 +119,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Learn the layout of one machine well. Open the manual diagram, find each assembly on the real machine and trace the cables between them."
+        },
+        {
+          "t": "h",
+          "text": "Two zones"
+        },
+        {
+          "t": "p",
+          "text": "The upper area holds the computer, screen and card reader. The safe holds cash and the dispenser parts. Access to each is separately controlled."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Work in the safe area only with the authorised custodian present."
         }
       ]
     },
@@ -226,13 +239,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Fix the cause, not only the jam. A jam that returns usually points to a worn roller, a dirty sensor or damaged notes."
+        },
+        {
+          "t": "h",
+          "text": "Checks on each note"
+        },
+        {
+          "t": "p",
+          "text": "Sensors check thickness and position so doubles go to the reject bin. Damp, torn or taped notes raise the reject rate."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A rising reject count is an early sign of worn pick parts or poor notes."
         }
       ]
     },
     {
       "id": "m18-l3",
       "title": "Card readers, PIN pads and tamper checks",
-      "minutes": 9,
+      "minutes": 8,
       "body": [
         {
           "t": "p",
@@ -302,13 +328,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Clean the card path with the card the manufacturer recommends. Do not use sharp tools or liquids that can leave residue on the heads or chip contacts."
+        },
+        {
+          "t": "h",
+          "text": "Chip and stripe"
+        },
+        {
+          "t": "p",
+          "text": "A chip card creates data unique to each transaction. A magnetic stripe holds fixed data and is easier to copy."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "If you find a suspected skimmer, do not remove or handle it. Report it and protect the scene."
         }
       ]
     },
     {
       "id": "m18-l4",
       "title": "Printers, screen, computer core and the bank link",
-      "minutes": 9,
+      "minutes": 8,
       "body": [
         {
           "t": "p",
@@ -378,13 +417,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Fit a protective cover over the printer paper path when you clean the machine, so no liquid or dust enters the cutter."
+        },
+        {
+          "t": "h",
+          "text": "When the ATM is out of service"
+        },
+        {
+          "t": "p",
+          "text": "Check power, network link, host response, device status and the event log, in that order."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Note the time of the failure to match it with host and network records."
         }
       ]
     },
     {
       "id": "m18-l5",
       "title": "Cash handling, the safe and physical security",
-      "minutes": 9,
+      "minutes": 7,
       "body": [
         {
           "t": "p",
@@ -452,13 +504,35 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Note the alarm status when you arrive and again when you leave. Tell the monitoring centre before you open anything that can trigger an alarm, if your procedure says so."
+        },
+        {
+          "t": "h",
+          "text": "Reconciliation"
+        },
+        {
+          "t": "formula",
+          "text": "expected cash = loaded − dispensed"
+        },
+        {
+          "t": "example",
+          "title": "Balance",
+          "steps": [
+            "Loaded 40 000, journal shows 27 500 dispensed.",
+            "Expected remaining = 12 500.",
+            "Any difference is reported by the custodians."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Technicians do not count or handle live cash alone."
         }
       ]
     },
     {
       "id": "m18-l6",
       "title": "Diagnosing and servicing ATMs",
-      "minutes": 10,
+      "minutes": 7,
       "body": [
         {
           "t": "p",
@@ -555,6 +629,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Write down the journal entries that led you to the fault. They make a repeat visit faster for the next technician."
+        },
+        {
+          "t": "h",
+          "text": "Before leaving"
+        },
+        {
+          "t": "p",
+          "text": "Run the device tests, check the journal, close and secure all access, confirm the ATM is back in service and complete the record."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A repair is complete only when the host shows the machine online."
         }
       ]
     }

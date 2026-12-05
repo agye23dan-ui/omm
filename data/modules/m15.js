@@ -23,7 +23,7 @@ OMM.registerModule({
   "lessons": [
     {
       "title": "Cash registers and point-of-sale systems",
-      "minutes": 7,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -127,13 +127,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Always ask the owner when the shop is quiet. Never take a till out of service during the busiest trading hours unless the owner agrees and has another way to take payment."
+        },
+        {
+          "t": "h",
+          "text": "Signal flow of a sale"
+        },
+        {
+          "t": "p",
+          "text": "The item is entered by key or scanner, the price is found, the total and tax are calculated, payment is recorded, the receipt prints and the drawer opens."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Find which step fails, and you know which part to test."
         }
       ],
       "id": "m15-l1"
     },
     {
       "title": "Receipt printers and cash drawers",
-      "minutes": 8,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -222,13 +235,47 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "The self-test page proves the printer itself works. If the self-test is good but the register prints nothing, the fault is in the cable, the interface settings or the register."
+        },
+        {
+          "t": "h",
+          "text": "Printer fault table"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely cause"
+          ],
+          "rows": [
+            [
+              "Blank receipt",
+              "Thermal roll loaded wrong side"
+            ],
+            [
+              "Faded stripes",
+              "Dirty or damaged head"
+            ],
+            [
+              "Paper not cut",
+              "Blocked or worn cutter"
+            ],
+            [
+              "Drawer does not open",
+              "Cable, setting, solenoid or lock"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "The cutter and head can injure you. Unplug and allow the head to cool."
         }
       ],
       "id": "m15-l2"
     },
     {
       "title": "Barcode scanners and scales",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -313,13 +360,32 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A scale used to sell by weight is **legal for trade**. This means a weights and measures authority has checked it and sealed its settings. Never break a seal or change sealed settings. If a seal is broken, tell the owner. The scale must be checked again by the authority before it is used for trade."
+        },
+        {
+          "t": "h",
+          "text": "Check digit"
+        },
+        {
+          "t": "example",
+          "title": "EAN-13",
+          "steps": [
+            "Digits: 400638133393.",
+            "Odd positions sum: 4+0+3+1+3+9 = 20.",
+            "Even positions sum: 0+6+8+3+3+3 = 23, times 3 = 69.",
+            "Total 89, so the check digit is 1."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "If one product will not scan, inspect its label before blaming the scanner."
         }
       ],
       "id": "m15-l3"
     },
     {
       "title": "Configuring a register",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -407,6 +473,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "safety",
           "text": "Clearing the memory erases prices, tax settings and totals. Do it only with the owner permission, after a backup and after a Z report has been printed."
+        },
+        {
+          "t": "h",
+          "text": "Reports"
+        },
+        {
+          "t": "p",
+          "text": "An **X report** shows totals without clearing them. A **Z report** shows totals and resets the period counters. Run a Z report only when the owner agrees."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Back up the configuration before changing tax rates or prices."
         }
       ],
       "id": "m15-l4"
@@ -497,13 +576,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "safety",
           "text": "A tampered or damaged payment device can put the customer money at risk. Never ignore a seal that looks wrong, even when the terminal still works."
+        },
+        {
+          "t": "h",
+          "text": "Signs of tampering"
+        },
+        {
+          "t": "p",
+          "text": "Broken seals, new overlays, extra cables, loose card slots or a changed serial number. Stop use and report it to the responsible person."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not open a payment terminal. Doing so may destroy its keys and breaks security rules."
         }
       ],
       "id": "m15-l5"
     },
     {
       "title": "Diagnosing and servicing sales equipment",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -613,6 +705,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Finish every job with a full test sale, and show the owner that the receipt, drawer and totals are correct."
+        },
+        {
+          "t": "h",
+          "text": "Diagnosing by swap"
+        },
+        {
+          "t": "p",
+          "text": "Test the peripheral on a known-good port, or a known-good peripheral on the same port. This separates the device, cable and terminal."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Print a self-test from the printer before checking software."
         }
       ],
       "id": "m15-l6"

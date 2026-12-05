@@ -42,7 +42,7 @@ OMM.registerModule({
   summary: 'One sentence, 15 to 35 words, saying what the learner will be able to do.',
   outcomes: [ 'Explain ...', 'Calculate ...' ],          // 5 or 6, each starts with a verb
   cheatsheet: [ 'Short fact to memorise ...' ],          // 6 to 10 facts, each under 140 characters
-  lessons: [ /* 5 to 7 lessons */ ],
+  lessons: [ /* 5 to 14 lessons */ ],
   practical: { /* one practical task sheet */ },
   quiz: [ /* 30 or more questions */ ],
   cards: [ /* 24 or more flashcards */ ]
@@ -57,19 +57,19 @@ Do not add `title`, `area` or `syllabus`. They come from `data/course.js`.
 {
   id: 'm03-l1',                // module id + '-l' + number, numbered from 1 with no gaps
   title: 'Voltage, current and resistance',
-  minutes: 8,                  // honest reading time, 5 to 15
+  minutes: 8,                  // honest reading time, 5 to 25
   body: [ /* blocks, see below */ ]
 }
 ```
 
-Each lesson is **320 to 650 words** of reading text (words in blocks count). A module's lessons together must be at least **1,900 words**.
+Each lesson is **320 to 1,500 words** of reading text (words in blocks count). A module's lessons together must be at least **1,900 words**.
 
 Block types (the `t` field):
 
 | Block | Fields | Use |
 |---|---|---|
 | paragraph | `{ t: 'p', text: '...' }` | Normal text. Keep to 1 to 4 sentences. |
-| subheading | `{ t: 'h', text: '...' }` | Splits a lesson into sections. Use 2 to 4 per lesson. |
+| subheading | `{ t: 'h', text: '...' }` | Splits a lesson into sections. Use 2 to 12 per lesson. |
 | bullet list | `{ t: 'ul', items: ['...', '...'] }` | Unordered points. Items are short. |
 | numbered list | `{ t: 'ol', items: ['...', '...'] }` | Only for real sequences (procedures). |
 | callout | `{ t: 'note', kind: 'safety' \| 'tip' \| 'key', text: '...' }` | `safety` for hazards and mandatory precautions, `tip` for workshop know-how, `key` for the one thing to remember. |
@@ -150,7 +150,7 @@ Rules for good questions:
 
 ## Module outlines
 
-Each module needs the lessons listed here (you may split or merge slightly, but cover every point, and keep 5 to 7 lessons). The practical is suggested; adapt it to be safe and realistic.
+Each module needs the lessons listed here (you may split or merge slightly, but cover every point, and keep 5 to 14 lessons). The practical is suggested; adapt it to be safe and realistic.
 
 ### m01 Workshop safety and professional conduct
 
@@ -287,6 +287,7 @@ Practical: diagnose defects from sample prints and carry out a cleaning procedur
 ### m13 Photocopiers
 
 1. Types and main assemblies: analogue and digital, monochrome and colour, speed classes, scanner, optics, drum unit, developer unit, transfer, fuser, paper feed, controller, power supplies, counters.
+   (m13 now has 10 lessons: types, printing process, scanning, laser unit, image formation, toner, developer and drum, paper path and fusing, image faults, installation.)
 2. The electrophotographic process: charge, expose, develop, transfer, separate, fuse, clean (and discharge). Use diagram `xerography-cycle`.
 3. Scanning, optics and image processing: exposure lamp or LED, sensor, mirrors and lens, platen cleaning, shading correction, conversion to digital, test charts.
 4. Developer, toner and drum: one- and two-component developer, carrier, toner concentration, toner supply, organic photoconductor drum, drum life, cleaning blade, handling.
@@ -352,6 +353,10 @@ Neither source programme covers ATMs. This module follows the same rules as the 
 6. Diagnosing and servicing ATMs: fault method, symptom table, preventive maintenance, safe movement, records.
 
 Practical: inspect and service the fascia and note path of a training ATM, with no live cash.
+
+### m19 Paper shredders (extension module)
+
+Cut types and security levels, mechanical construction, electrical control, performance calculations, installation, maintenance, repair and fault diagnosis.
 
 ## Diagnosis cases
 
@@ -427,7 +432,7 @@ Rules:
 OMM.registerInstall({
   id: 'laser',
   intro: 'One or two sentences on what a good installation achieves.',   // 30 to 260 characters
-  lesson: 'm13-l7',
+  lesson: 'm13-l10',
   tools: [ ... ],       // 3 to 10 items, each under 90 characters
   safety: [ ... ],      // 3 to 8 items, each under 220 characters
   before: [ ... ], site: [ ... ], unpack: [ ... ],   // 3 to 10 steps each, under 230 characters

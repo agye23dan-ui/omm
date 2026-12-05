@@ -1,13 +1,13 @@
 OMM.registerModule({
   "id": "m13",
-  "summary": "Identify the main assemblies of a photocopier, explain the electrophotographic process, diagnose image faults including repeating defects, and carry out safe installation and preventive maintenance.",
+  "summary": "Identify copier assemblies, explain the laser unit, image formation, toner and the printing process, diagnose image faults, and carry out safe installation and maintenance.",
   "outcomes": [
     "Name the main assemblies of an analogue and a digital copier and state what each one does.",
-    "Describe the stages of the electrophotographic process in the correct order.",
-    "Explain how the scanner, optics and image processing turn an original into a digital image.",
-    "Describe developer, toner, the drum and the cleaning blade, and handle them safely.",
-    "Explain how paper is registered and fused, and why fuser safety devices must never be bypassed.",
-    "Use the spacing of a repeating defect and the formula circumference = π × diameter to find the faulty roller."
+    "Describe the printing process from input to finished sheet, in the correct order.",
+    "Explain how the scanner reads an original and how the laser unit writes it on the drum.",
+    "Explain image formation using drum charge, exposure and development bias.",
+    "Describe toner, developer and the drum, and handle them safely.",
+    "Diagnose paper path, fusing and image quality faults, including repeating defects."
   ],
   "cheatsheet": [
     "Process order: charge, expose, develop, transfer, separate, fuse, clean. Many machines also discharge.",
@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m13-l1",
       "title": "Types and main assemblies",
-      "minutes": 8,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -114,13 +114,76 @@ OMM.registerModule({
             "Paper path: tray → feed → registration → transfer → fuser → output.",
             "Control path: panel and network → controller → motors, sensors and high-voltage supplies."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Reading the specification"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "cpm",
+              "Copies or pages per minute, usually for a common office sheet size"
+            ],
+            [
+              "First copy time",
+              "Time from pressing start to the first finished copy"
+            ],
+            [
+              "Warm-up time",
+              "Time from switch-on until ready"
+            ],
+            [
+              "Duty cycle",
+              "The most pages the maker says the machine can make in a month"
+            ],
+            [
+              "Resolution",
+              "Dots per inch for scanning and printing"
+            ],
+            [
+              "Zoom range",
+              "Smallest to largest scaling, as a percentage"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Drives and electronics"
+        },
+        {
+          "t": "p",
+          "text": "A **main motor** drives the drum, developer, feed and fuser through gears and belts. Smaller motors, **solenoids** and **electromagnetic clutches** start and stop single parts at the right moment. A main control board reads sensors and switches these loads. A low-voltage supply feeds logic and motors. High-voltage supplies feed charge, bias and transfer."
+        },
+        {
+          "t": "h",
+          "text": "Choosing the right machine"
+        },
+        {
+          "t": "p",
+          "text": "A machine run far above its recommended monthly volume wears early. Ask how many pages the office makes, which paper sizes it needs, and whether it needs colour, duplex or finishing."
+        },
+        {
+          "t": "example",
+          "title": "Is the machine big enough?",
+          "steps": [
+            "An office makes 900 copies a day for 22 working days.",
+            "Monthly volume = 900 × 22 = 19 800 copies.",
+            "A machine with a recommended monthly volume of 5000 is far too small.",
+            "Recommended volume is not the same as duty cycle, which is a maximum. Plan with the recommended figure."
+          ]
         }
       ]
     },
     {
       "id": "m13-l2",
-      "title": "The electrophotographic process",
-      "minutes": 10,
+      "title": "The printing process (electrophotography)",
+      "minutes": 16,
       "body": [
         {
           "t": "p",
@@ -195,13 +258,125 @@ OMM.registerModule({
           "t": "note",
           "kind": "safety",
           "text": "The charge and transfer parts run on high voltage. Their contacts can shock you or leave a charge. Charging also makes a small amount of **ozone** gas, so keep the machine in a ventilated room. Do not touch charging parts while the machine is powered. Follow the manual before you test them."
+        },
+        {
+          "t": "h",
+          "text": "The whole printing process, from request to finished sheet"
+        },
+        {
+          "t": "p",
+          "text": "The electrophotographic stages are only the middle of the job. A complete copy or print passes through these steps."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Input**: the scanner reads an original, or a computer sends a print job.",
+            "**Processing**: the controller builds a page of dots. This is called **rasterising**, done by a raster image processor (RIP).",
+            "**Preparation**: the fuser warms, the main motor and polygon motor reach speed, and the drum is cleaned and discharged.",
+            "**Feed**: a pick roller takes one sheet and a separation system holds back the others.",
+            "**Registration**: the sheet is squared and held until the image is ready.",
+            "**Imaging**: charge, expose and develop happen on the turning drum.",
+            "**Transfer and separation**: toner moves to the paper, and the paper leaves the drum.",
+            "**Fusing**: heat and pressure fix the image.",
+            "**Exit**: the sheet goes to a tray, a finisher or the duplex path.",
+            "**Cleaning**: the drum is made ready for the next image."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Stage by stage"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Stage",
+            "Main part",
+            "What fails look like"
+          ],
+          "rows": [
+            [
+              "Charge",
+              "Charge roller or corona",
+              "Black page, grey background, bands"
+            ],
+            [
+              "Expose",
+              "Laser unit or LED head",
+              "Blank page, white lines"
+            ],
+            [
+              "Develop",
+              "Developer unit",
+              "Light, blank or dirty image"
+            ],
+            [
+              "Transfer",
+              "Transfer roller, corona or belt",
+              "Light or patchy image on paper"
+            ],
+            [
+              "Separate",
+              "Discharge needle or claws",
+              "Paper wraps on the drum, jams"
+            ],
+            [
+              "Fuse",
+              "Fuser",
+              "Toner rubs off, wrinkles"
+            ],
+            [
+              "Clean",
+              "Blade and waste path",
+              "Lines, streaks, ghost images"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Overlap of stages"
+        },
+        {
+          "t": "p",
+          "text": "The drum circumference is often shorter than the page. So the stages do not happen one page at a time. While one part of the drum is being charged, another part is transferring and a third is being cleaned. A ghost image appears when something from one turn of the drum remains on the next turn."
+        },
+        {
+          "t": "h",
+          "text": "Colour printing"
+        },
+        {
+          "t": "p",
+          "text": "A **tandem** colour engine has four drums in a row, one for each colour. Each image moves onto a moving **intermediate transfer belt**. This first move is **primary transfer**. The complete four-colour image then moves to the paper in **secondary transfer**. Some smaller machines use one drum and four passes, so colour printing is much slower than mono."
+        },
+        {
+          "t": "h",
+          "text": "Duplex printing"
+        },
+        {
+          "t": "p",
+          "text": "For two-sided printing, the first side is printed and fused. Rollers then reverse the sheet through a **duplex unit** and send it back to registration for the second side."
+        },
+        {
+          "t": "example",
+          "title": "Following one fault through the process",
+          "steps": [
+            "A print comes out blank.",
+            "A page of dots was built: the panel preview and job log show the job.",
+            "The developed toner image is seen on the drum in the manual's stop test.",
+            "Charge, exposure and development therefore work.",
+            "The fault is at transfer or later. Check the transfer part and its high-voltage contact."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Learn the order of the stages by heart. A fault is much easier to find when you can test the middle of the process and discard half of it."
         }
       ]
     },
     {
       "id": "m13-l3",
       "title": "Scanning, optics and image processing",
-      "minutes": 9,
+      "minutes": 13,
       "body": [
         {
           "t": "p",
@@ -271,13 +446,693 @@ OMM.registerModule({
           "t": "note",
           "kind": "safety",
           "text": "A digital copier has a **laser scanner unit** with a spinning mirror. The beam may be invisible and can injure the eye. Never open the laser unit, never look into the laser path, and never defeat an interlock switch. If an interlock is faulty, replace it. Keep the covers closed during a live test unless the manual says otherwise."
+        },
+        {
+          "t": "h",
+          "text": "Platen mode and feeder mode"
+        },
+        {
+          "t": "p",
+          "text": "In **platen mode** the original lies still on the glass and the carriage moves under it. In **document feeder** mode the original moves past a narrow slit glass while the carriage stays still. This matters for diagnosis: a line that appears only with the feeder points to the slit glass, while a mark seen only from the platen points to the platen glass."
+        },
+        {
+          "t": "h",
+          "text": "Mirrors, speed and focus"
+        },
+        {
+          "t": "p",
+          "text": "In a mirror and lens scanner, the first carriage holds the lamp and first mirror. A second carriage holds two mirrors and moves at half the speed. This keeps the length of the light path constant, so the image stays in focus. The carriages are usually pulled by wires or belts from a stepper motor."
+        },
+        {
+          "t": "h",
+          "text": "Common scanner faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely causes"
+          ],
+          "rows": [
+            [
+              "Error at start-up",
+              "Transport lock still set, home sensor, motor or lamp fault"
+            ],
+            [
+              "Dim or uneven image",
+              "Weak lamp, dirty mirrors or reference strip"
+            ],
+            [
+              "Wavy or stretched lines",
+              "Slipping belt, dirty rails, wrong feeder speed"
+            ],
+            [
+              "Skewed copy from feeder",
+              "Worn feed rollers or guides set wrong"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Remember to release the scanner lock after moving a machine, and set it again before the next move if the model has one."
         }
       ]
     },
     {
       "id": "m13-l4",
+      "title": "The laser unit",
+      "minutes": 17,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers the laser unit, also called the **laser scanner unit** or **LSU**: its parts, how it draws a page on the drum, how it is timed, and how to find its faults. In a digital copier the laser unit is the writer. The scanner reads the original, and the laser unit writes it onto the drum."
+        },
+        {
+          "t": "h",
+          "text": "What the laser unit does"
+        },
+        {
+          "t": "p",
+          "text": "The drum starts with an even charge. The laser unit switches a thin beam of light on and off while the beam sweeps across the drum. Where light lands, the charge leaks away. The pattern left behind is the **latent image**."
+        },
+        {
+          "t": "p",
+          "text": "The sweep across the drum is the **main scan**. The turning of the drum moves the next line into place. This is the **sub scan**. The two together build a full page, line by line."
+        },
+        {
+          "t": "h",
+          "text": "The parts"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Laser diode",
+              "Makes the beam. The controller switches it on and off very fast"
+            ],
+            [
+              "Collimator lens",
+              "Turns the spreading light from the diode into a narrow parallel beam"
+            ],
+            [
+              "Cylindrical lens",
+              "Shapes the beam onto the mirror face and helps correct small mirror tilt"
+            ],
+            [
+              "Polygon mirror",
+              "A many-sided mirror. Each face sweeps one line across the drum"
+            ],
+            [
+              "Polygon motor",
+              "Spins the mirror at a high, steady speed"
+            ],
+            [
+              "f-theta lenses",
+              "Keep the spot size and spot speed even from one end of the line to the other"
+            ],
+            [
+              "Folding mirrors",
+              "Bend the light path so the unit stays small"
+            ],
+            [
+              "Beam detect sensor",
+              "Senses the beam at the start of each line so every line starts in the same place"
+            ],
+            [
+              "Dust-proof window",
+              "A clear slit that lets the beam out and keeps toner and dust out"
+            ],
+            [
+              "Shutter",
+              "On many machines, blocks the beam path when a cover or unit is removed"
+            ]
+          ],
+          "caption": "Parts of a typical laser unit"
+        },
+        {
+          "t": "h",
+          "text": "The path of the beam"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "The controller sends image data to the laser driver circuit.",
+            "The laser diode switches on and off in step with the data.",
+            "The collimator and cylindrical lenses shape the beam.",
+            "A face of the spinning polygon mirror reflects the beam and sweeps it sideways.",
+            "The beam passes the f-theta lenses and folding mirrors.",
+            "Near the start of the line, the beam hits the beam detect sensor, which sends a timing signal.",
+            "The beam leaves through the window and writes the line on the charged drum."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Line timing and mirror speed"
+        },
+        {
+          "t": "p",
+          "text": "The laser unit must write one line each time the drum moves by one line spacing. At 600 dpi the line spacing is 25.4 mm ÷ 600 ≈ 0.0423 mm."
+        },
+        {
+          "t": "formula",
+          "text": "lines per second = process speed ÷ line spacing"
+        },
+        {
+          "t": "formula",
+          "text": "mirror speed (rpm) = lines per second × 60 ÷ number of faces"
+        },
+        {
+          "t": "example",
+          "title": "Polygon motor speed",
+          "steps": [
+            "A machine has a process speed of 150 mm/s and writes at 600 dpi. These are example figures.",
+            "Lines per second = 150 ÷ 0.0423 ≈ 3546.",
+            "The mirror has 6 faces, so turns per second = 3546 ÷ 6 = 591.",
+            "Speed = 591 × 60 ≈ 35 460 rpm."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Such high speeds explain why the polygon motor needs good bearings and a short time to reach speed before printing starts. Faster machines often use two or more beams, so several lines are written by each mirror face."
+        },
+        {
+          "t": "h",
+          "text": "Power control and dot control"
+        },
+        {
+          "t": "p",
+          "text": "The brightness of a laser diode changes with temperature and age. An **automatic power control** circuit measures the light with a small photodiode and adjusts the current to hold the power steady."
+        },
+        {
+          "t": "p",
+          "text": "**Pulse width modulation** (PWM) changes how long the laser stays on within one dot. A longer pulse makes a larger or darker dot. This gives smoother edges and more grey levels."
+        },
+        {
+          "t": "h",
+          "text": "The LED array alternative"
+        },
+        {
+          "t": "p",
+          "text": "Some machines use an **LED print head** instead: a bar with thousands of tiny light-emitting diodes, one for each dot position across the page. It has no spinning mirror. A dirty or failed LED position gives a thin line down the page that is always in the same place."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Point",
+            "Laser unit",
+            "LED print head"
+          ],
+          "rows": [
+            [
+              "Moving parts",
+              "Polygon mirror and motor",
+              "None"
+            ],
+            [
+              "Size",
+              "Needs a long light path",
+              "Very compact, sits close to the drum"
+            ],
+            [
+              "Typical fault",
+              "Motor or beam detect error, dirty window",
+              "Dirty lens strip, dead LED giving a thin line"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely causes"
+          ],
+          "rows": [
+            [
+              "Completely blank page",
+              "Laser not firing, shutter stuck closed, cable loose. Also check development and transfer"
+            ],
+            [
+              "Completely black page",
+              "Charging failed, so check that first. A driver stuck on is also possible"
+            ],
+            [
+              "White vertical band or line",
+              "Dirt or an object in the beam path, dirty window, packing left behind"
+            ],
+            [
+              "Laser unit or motor error code",
+              "Polygon motor not reaching speed, worn bearing, supply or cable fault"
+            ],
+            [
+              "Beam detect error",
+              "Sensor, cable, weak diode or a blocked beam"
+            ],
+            [
+              "Uneven left-to-right density",
+              "Fogged or dirty window or lenses"
+            ],
+            [
+              "Colour edges on colour prints",
+              "Laser units or registration out of alignment"
+            ]
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Is it the scanner or the laser unit?",
+          "steps": [
+            "Copies show a white band from top to bottom.",
+            "Print the machine's internal test page. This page does not use the scanner.",
+            "The band is on the test page too, so the scanner is not the cause.",
+            "Check the laser window for dirt, then the developer and transfer parts, as any of them can also make a white band."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Service rules"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Replace the laser unit as a complete sealed unit unless the manual gives an adjustment.",
+            "Clean the window only with the tool or method the manual gives.",
+            "Handle the flat cable gently and check it is fully seated.",
+            "Do the adjustments the manual asks for after fitting a new unit, such as margin, magnification or colour registration."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Laser light, often infrared, cannot be seen and can permanently damage your eyes. The machine is safe in normal use because the beam is enclosed, but the diode inside can be far stronger than the rating on the outer label suggests. Never open the laser unit, never power it outside the machine, never put a shiny tool in the beam path and never defeat an interlock."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "The laser unit writes the latent image. It uses no toner. Light only removes charge, and the developer unit makes the image visible afterwards."
+        }
+      ]
+    },
+    {
+      "id": "m13-l5",
+      "title": "Image formation",
+      "minutes": 12,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson explains image formation: how electric charge and light make an invisible picture on the drum, and how toner turns it into a visible one. If you understand the voltages, most image faults become logical instead of mysterious."
+        },
+        {
+          "t": "h",
+          "text": "Static charge in one minute"
+        },
+        {
+          "t": "p",
+          "text": "Like charges **repel** and unlike charges **attract**. Toner carries a charge. The machine moves toner from one place to another by making the next surface more attractive than the last one."
+        },
+        {
+          "t": "h",
+          "text": "The photoconductor"
+        },
+        {
+          "t": "p",
+          "text": "An **organic photoconductor** (OPC) drum has thin layers on an aluminium tube."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Layer",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Aluminium base",
+              "Connected to ground. Charge drains away to it"
+            ],
+            [
+              "Undercoat",
+              "Stops charge leaking in from the base in the dark"
+            ],
+            [
+              "Charge generation layer",
+              "Makes pairs of electric charges when light hits it"
+            ],
+            [
+              "Charge transport layer",
+              "The thick outer layer that carries charge to the surface and takes the wear"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "In the dark the coating is an insulator and holds charge. Where light hits it, it conducts, and the surface charge drains to the base."
+        },
+        {
+          "t": "h",
+          "text": "Charging"
+        },
+        {
+          "t": "p",
+          "text": "A **corona unit** uses a thin wire at high voltage to ionise the air. A **scorotron** adds a metal grid between the wire and the drum to control the final surface voltage. A **charge roller** touches or nearly touches the drum. It uses less voltage and makes much less ozone. Many OPC drums are charged to several hundred volts negative."
+        },
+        {
+          "t": "h",
+          "text": "Exposure and the latent image"
+        },
+        {
+          "t": "p",
+          "text": "In a digital machine, the laser or LED lights the dots that must receive toner. The exposed spots lose most of their charge. The unexposed background keeps it."
+        },
+        {
+          "t": "p",
+          "text": "An analogue copier works the other way. Light reflected from the white parts of the original discharges the drum, and the dark parts keep their charge. Toner of the opposite polarity is then attracted to the charged areas."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Point",
+            "Analogue copier",
+            "Digital copier"
+          ],
+          "rows": [
+            [
+              "What the light hits",
+              "Areas that stay white",
+              "Areas that become black"
+            ],
+            [
+              "Where toner goes",
+              "To charged areas",
+              "To discharged areas"
+            ],
+            [
+              "If exposure fails completely",
+              "Black copy",
+              "Blank page"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Development"
+        },
+        {
+          "t": "p",
+          "text": "The developer sleeve is held at a voltage called the **development bias**. It sits between the voltage of the background and the voltage of the exposed spots. Negative toner moves towards the more positive surface."
+        },
+        {
+          "t": "example",
+          "title": "Reading the voltages",
+          "steps": [
+            "Example values: background −700 V, exposed spot −100 V, developer bias −450 V.",
+            "At an exposed spot, the drum is 350 V more positive than the sleeve. Negative toner jumps to the drum.",
+            "At the background, the drum is 250 V more negative than the sleeve. The toner is pushed back to the sleeve.",
+            "If weak charging leaves the background at only −400 V, it is now more positive than the sleeve. Toner develops on the white areas and the page has a grey background."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Dots, grey levels and halftones"
+        },
+        {
+          "t": "p",
+          "text": "A page is a grid of **pixels**. A toner image cannot make true grey, so the machine builds grey from patterns of dots. This is **halftoning**. Larger or more crowded dots look darker. Laser power and pulse width also change dot size."
+        },
+        {
+          "t": "h",
+          "text": "Density control"
+        },
+        {
+          "t": "p",
+          "text": "Temperature, humidity and wear change how toner behaves. Many machines develop a test patch on the drum or belt and measure it with a **density sensor**. They then adjust charge, bias, laser power or toner supply. This is **process control**. A dirty density sensor can upset the density of every print."
+        },
+        {
+          "t": "h",
+          "text": "What goes wrong"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Fault in image formation",
+            "Result on the page"
+          ],
+          "rows": [
+            [
+              "No charge",
+              "Solid black or very dark page"
+            ],
+            [
+              "Weak or uneven charge",
+              "Grey background, bands"
+            ],
+            [
+              "No exposure (digital)",
+              "Blank page"
+            ],
+            [
+              "Wrong development bias",
+              "Light image or heavy background"
+            ],
+            [
+              "Drum coating worn",
+              "Background, light patches, short repeats"
+            ],
+            [
+              "Drum scratched",
+              "Marks that repeat at the drum circumference"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Charge and bias supplies are high voltage. Do not measure them with an ordinary multimeter or touch contacts with the power on. Use only the method and instrument the service manual gives."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "To find the failing stage, stop the machine part way through a print only if the manual describes this test. A good toner image on the drum means charge, exposure and development work, so look at transfer and later stages."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Toner goes where the voltage difference pushes it. Charge sets the background voltage, light sets the image voltage, and bias sits between them."
+        }
+      ]
+    },
+    {
+      "id": "m13-l6",
+      "title": "Toner",
+      "minutes": 12,
+      "body": [
+        {
+          "t": "p",
+          "text": "This lesson covers toner as a subject of its own: what it is made of, how it gets its charge, how it is used and counted, and how to handle it and solve toner faults."
+        },
+        {
+          "t": "h",
+          "text": "What toner contains"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Ingredient",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Resin (binder)",
+              "The plastic that melts and sticks to the paper"
+            ],
+            [
+              "Colourant",
+              "Carbon black or iron oxide for black. Pigments for cyan, magenta and yellow"
+            ],
+            [
+              "Charge control agent",
+              "Helps the particle take the correct charge quickly"
+            ],
+            [
+              "Wax",
+              "Helps the melted toner release from the fuser roller"
+            ],
+            [
+              "Surface additives",
+              "Very fine particles, often silica, that help the powder flow"
+            ],
+            [
+              "Magnetic material",
+              "In magnetic toner only, so a magnet can carry it"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How toner is made"
+        },
+        {
+          "t": "p",
+          "text": "**Pulverised toner** is mixed as a melt, cooled, crushed and sorted by size. The particles are irregular. **Chemical toner** is grown from smaller particles in a liquid. Its particles are more even and often smaller, which helps fine detail and lower fusing temperature. Typical particles are about 5 to 10 µm across."
+        },
+        {
+          "t": "h",
+          "text": "Charging the toner"
+        },
+        {
+          "t": "p",
+          "text": "Toner is charged by **triboelectric charging**: rubbing against a carrier bead, a blade or a roller moves electrons from one surface to the other. The charge must be of the correct sign and size."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Too little charge: toner flies off, dusts the inside and greys the background.",
+            "Too much charge: toner clings to the developer parts and copies come out light.",
+            "Damp air lowers charge. Very dry air raises it."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Types of toner system"
+        },
+        {
+          "t": "table",
+          "head": [
+            "System",
+            "How it works",
+            "Seen in"
+          ],
+          "rows": [
+            [
+              "Mono-component magnetic",
+              "A magnet inside the sleeve holds the toner, and a blade sets the layer",
+              "Many small mono machines"
+            ],
+            [
+              "Mono-component non-magnetic",
+              "Rollers and a blade carry and charge the toner",
+              "Many small colour machines"
+            ],
+            [
+              "Two-component",
+              "Toner mixed with magnetic carrier beads",
+              "Medium and large copiers"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Colour toner"
+        },
+        {
+          "t": "p",
+          "text": "Colour machines use cyan, magenta, yellow and black, written **CMYK**. Mixing layers of C, M and Y gives other colours. Black is added for solid text and deep shadows, and to save colour toner."
+        },
+        {
+          "t": "h",
+          "text": "Yield and coverage"
+        },
+        {
+          "t": "p",
+          "text": "**Coverage** is the share of the page covered with toner. **Yield** is the number of pages a cartridge or bottle prints. Yields are often rated at 5% coverage using standard test methods."
+        },
+        {
+          "t": "example",
+          "title": "Estimating real yield",
+          "steps": [
+            "A bottle is rated at 20 000 pages at 5% coverage.",
+            "The customer prints reports with graphics at about 8% coverage.",
+            "Estimated yield = 20 000 × 5 ÷ 8 = 12 500 pages.",
+            "The toner is not faulty. The pages simply use more of it."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Replacing toner"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Read the message on the panel and confirm which colour is needed.",
+            "Check the part number against the machine model.",
+            "Shake or rock the new bottle only if the maker's instructions say so.",
+            "Remove seals and fit it as shown, without forcing.",
+            "Let the machine run its supply cycle.",
+            "Check the waste toner container and make a test print."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Waste toner"
+        },
+        {
+          "t": "p",
+          "text": "Toner that does not transfer is cleaned off the drum and belt and collected in a **waste toner container**. A sensor reports when it is full. A full or badly seated container can stop the machine or spill. Do not empty and reuse it unless the maker allows it."
+        },
+        {
+          "t": "h",
+          "text": "Toner faults"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely causes"
+          ],
+          "rows": [
+            [
+              "Light print with toner in the bottle",
+              "Blocked or caked supply path, failed supply motor, sensor fault"
+            ],
+            [
+              "Dark print and grey background",
+              "Over-supply, faulty concentration sensor, weak toner charge"
+            ],
+            [
+              "Toner spilled inside",
+              "Damaged seal, full waste container, wrong or poor toner"
+            ],
+            [
+              "Poor fusing after a change of supplier",
+              "Toner that does not suit the fusing temperature"
+            ],
+            [
+              "Toner lumps in the bottle",
+              "Stored too hot or damp"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Storage and compatibility"
+        },
+        {
+          "t": "p",
+          "text": "Store toner sealed, in its box, in a cool dry place away from sunlight. Use the oldest stock first. Toner is matched to the developer, drum and fuser of a machine. The wrong toner can damage all three, even when the bottle fits."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Toner dust can irritate the lungs, and a cloud of fine dust can ignite. Never use an ordinary household vacuum, because its filter lets toner through and its motor can spark. Use a toner vacuum. Never put toner containers in a fire. Wash skin with cold water."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Toner problems are often supply, charge or storage problems. Check the whole path from bottle to developer before you blame the toner."
+        }
+      ]
+    },
+    {
+      "id": "m13-l7",
       "title": "Developer, toner and the drum",
-      "minutes": 10,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -354,13 +1209,66 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Fit new consumables in the order the manual gives, then reset the matching counters. Without the reset, the machine will ask for service too soon or too late."
+        },
+        {
+          "t": "h",
+          "text": "The developer unit in detail"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Job"
+          ],
+          "rows": [
+            [
+              "Developer roller (magnetic sleeve)",
+              "Carries developer to the drum in a brush-like layer"
+            ],
+            [
+              "Doctor blade",
+              "Sets the thickness of that layer"
+            ],
+            [
+              "Agitators or augers",
+              "Mix toner into carrier and spread it evenly"
+            ],
+            [
+              "Toner concentration sensor",
+              "Tells the controller when to add toner"
+            ],
+            [
+              "Seals",
+              "Keep toner inside the unit"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A wrong doctor blade gap gives light, dark or uneven copies. A worn seal drops toner onto the paper. When developer reaches the end of its life, replace it and run the **developer initialisation** that sets the sensor to the new mix. Run it only with new developer."
+        },
+        {
+          "t": "h",
+          "text": "Cleaning and discharge"
+        },
+        {
+          "t": "p",
+          "text": "Used toner scraped by the cleaning blade is carried by an auger to the waste container. After cleaning, a discharge lamp removes leftover charge. A weak lamp can leave a **ghost** of the previous image."
+        },
+        {
+          "t": "h",
+          "text": "Looking after the drum"
+        },
+        {
+          "t": "p",
+          "text": "Wrap a removed drum in dark paper and keep it flat. Do not leave a front cover open in strong light for long. Note the counter reading each time you fit a drum, so you can see whether it reached its expected life."
         }
       ]
     },
     {
-      "id": "m13-l5",
+      "id": "m13-l8",
       "title": "Paper path, registration and fusing",
-      "minutes": 10,
+      "minutes": 13,
       "body": [
         {
           "t": "p",
@@ -438,13 +1346,70 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Clear a jam by pulling the sheet in the direction of paper travel. Pull gently, in one piece, so scraps of paper do not stay behind to cause the next jam."
+        },
+        {
+          "t": "h",
+          "text": "Transfer and separation in detail"
+        },
+        {
+          "t": "p",
+          "text": "A transfer roller or corona gives the back of the paper a charge opposite to that of the toner. Damp paper leaks this charge, giving patchy or light images. After transfer, the paper is released by a separation charge, the tight curve of a small drum, or separation claws."
+        },
+        {
+          "t": "h",
+          "text": "Jam codes and sensor timing"
+        },
+        {
+          "t": "p",
+          "text": "A jam report usually tells you which sensor saw the problem and whether the sheet arrived late, stayed too long or was present at switch-on."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Report",
+            "Look first at"
+          ],
+          "rows": [
+            [
+              "Sheet never reaches the first sensor",
+              "Pick roller, separation pad, paper in tray"
+            ],
+            [
+              "Sheet late at registration",
+              "Feed rollers, clutch, drag in guides"
+            ],
+            [
+              "Sheet does not leave the fuser",
+              "Fuser rollers, strippers, exit sensor flag"
+            ],
+            [
+              "Jam at switch-on with no paper",
+              "Torn scrap, stuck sensor flag, failed sensor"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Paper"
+        },
+        {
+          "t": "p",
+          "text": "Paper weight is given in **g/m²**. Use the range the maker allows. Store paper wrapped and flat. Damp paper causes curl, wrinkles, jams and poor transfer. Set the paper type on the panel to match the tray, because it changes fusing temperature and speed."
+        },
+        {
+          "t": "h",
+          "text": "Other fuser designs"
+        },
+        {
+          "t": "p",
+          "text": "Some fusers use a thin heated **belt** or film with a ceramic or induction heater. They warm up quickly and save energy. Handle the film with great care, as it tears and marks easily."
         }
       ]
     },
     {
-      "id": "m13-l6",
+      "id": "m13-l9",
       "title": "Image quality faults and diagnosis",
-      "minutes": 12,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -546,13 +1511,75 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Look, test, then change one thing at a time. Record what you see: where the fault is, how often it repeats and whether it shows on prints as well as copies."
+        },
+        {
+          "t": "h",
+          "text": "A step-by-step method"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Ask the user what changed and when it started.",
+            "Collect samples of the bad output.",
+            "Compare a copy from the platen, a copy from the feeder and an internal test print.",
+            "Note the direction: down the page (feed direction) or across it.",
+            "Measure any repeat distance.",
+            "Check consumable levels, counters and error history.",
+            "Change one thing, then test again."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "More symptoms"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely causes"
+          ],
+          "rows": [
+            [
+              "Blank copy",
+              "Transfer failed, developer not turning, exposure failed"
+            ],
+            [
+              "Solid black copy",
+              "No charge, or scanner lamp not lighting on some designs"
+            ],
+            [
+              "White spots",
+              "Damp paper, damaged drum, debris in developer"
+            ],
+            [
+              "Ghost of an earlier image",
+              "Weak cleaning or discharge, fuser offset"
+            ],
+            [
+              "Light on one side",
+              "Developer unevenly spread, transfer part not seated, dirty corona"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Telling ghost types apart"
+        },
+        {
+          "t": "p",
+          "text": "Measure from the original mark to the ghost. If the distance equals the drum circumference, suspect cleaning, discharge or the drum. If it equals the fuser roller circumference, suspect toner offset in the fuser."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Keep good and bad samples with the date and counter reading. They show whether a repair worked."
         }
       ]
     },
     {
-      "id": "m13-l7",
+      "id": "m13-l10",
       "title": "Installation, maintenance and service procedure",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -623,6 +1650,40 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Finish every visit with a service report. Record the faults, work done, parts used, counter readings and test results. Show the customer a good copy, explain what you did, and tell them how to look after the machine."
+        },
+        {
+          "t": "h",
+          "text": "A preventive maintenance routine"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Talk to the user and read the error history and counters.",
+            "Make a test copy before touching anything.",
+            "Switch off, unplug and let the fuser cool.",
+            "Clean the paper path rollers, guides and sensors as the manual directs.",
+            "Clean the scanner glass and the laser window.",
+            "Inspect the drum, blade, developer, transfer part and fuser.",
+            "Replace parts that are due and empty or replace the waste container.",
+            "Reassemble, switch on, reset only the counters of replaced parts.",
+            "Run test copies and compare with the first one."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Relocation"
+        },
+        {
+          "t": "p",
+          "text": "Before moving a machine, follow the manual for locking the scanner, removing or securing toner and developer parts, and fixing trays. Move it upright. After a move from a cold place to a warm room, wait for condensation to clear before switching on."
+        },
+        {
+          "t": "h",
+          "text": "Handover"
+        },
+        {
+          "t": "p",
+          "text": "Show the user how to load paper, clear a simple jam, replace toner and report a fault. Explain which areas are hot and must not be touched."
         }
       ]
     }
@@ -920,7 +1981,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 1,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "Toner is taken from the developer and put on the paper, so it must be refilled. Carrier stays in the developer and only ages slowly over a long time."
     },
     {
@@ -934,7 +1995,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 3,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "Toner = 6% of 500 g = 0.06 × 500 g = 30 g. The value 300 g comes from dividing by 6% as if it were 60%, and 3 g from misplacing the decimal point."
     },
     {
@@ -948,7 +2009,7 @@ OMM.registerModule({
       ],
       "answer": 3,
       "level": 3,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "Excess toner gives dark copies, background fog and scatter. Low concentration is the tempting answer, but it causes light copies. A dirty platen would give lines or spots, not an overall grey background."
     },
     {
@@ -962,7 +2023,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 2,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "The thin organic coating is easily marked by skin oil and scratches, and every mark prints on the copies. A drum that is unplugged is not at a dangerous voltage, so the last answer is wrong."
     },
     {
@@ -976,7 +2037,7 @@ OMM.registerModule({
       ],
       "answer": 0,
       "level": 3,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "A line on both copies and prints points to the engine, and the timing points to the new blade. A dirty slit glass would show on copies only. A cool fuser makes toner rub off, not lines."
     },
     {
@@ -990,7 +2051,7 @@ OMM.registerModule({
       ],
       "answer": 3,
       "level": 1,
-      "lesson": "m13-l4",
+      "lesson": "m13-l7",
       "explain": "A toner vacuum captures the fine dust safely. Compressed air and sweeping put the dust into the air, where you can breathe it and where it settles on other parts."
     },
     {
@@ -1004,7 +2065,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 2,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "The thermostat or thermal fuse is an independent safety device that removes power when the temperature is too high. The thermistor does the measuring for normal control, which is why the first answer is wrong."
     },
     {
@@ -1018,7 +2079,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 1,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "A thermistor changes its resistance with temperature and lets the controller switch the lamp on and off. A thermal fuse only opens at an overheat limit and is not used for regular control."
     },
     {
@@ -1032,7 +2093,7 @@ OMM.registerModule({
       ],
       "answer": 3,
       "level": 2,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "Time = width ÷ speed = 6 mm ÷ 120 mm/s = 0.05 s. Dividing the speed by the width gives 20, which has the wrong units and is not a time."
     },
     {
@@ -1046,7 +2107,7 @@ OMM.registerModule({
       ],
       "answer": 0,
       "level": 3,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "Heavy paper takes more heat from the rollers, and the paper type setting changes the fuser control to suit. Bypassing a safety device or fitting a different lamp is dangerous and not a correct fix."
     },
     {
@@ -1060,7 +2121,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 2,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "Registration squares the sheet and times its arrival so the toner image lands in the correct place. Separating sheets in the tray is the job of the pick-up and separation rollers."
     },
     {
@@ -1074,7 +2135,7 @@ OMM.registerModule({
       ],
       "answer": 3,
       "level": 3,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "The fuser can burn you and its lamp runs at mains voltage, so power off and cooling come first. Metal tools can also damage the roller coating and cause a new fault."
     },
     {
@@ -1088,7 +2149,7 @@ OMM.registerModule({
       ],
       "answer": 0,
       "level": 2,
-      "lesson": "m13-l5",
+      "lesson": "m13-l8",
       "explain": "The controller expects each sensor to switch at set times as a sheet passes. A late or missing signal means the sheet is stuck or lost. The machine does not weigh sheets."
     },
     {
@@ -1102,7 +2163,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 3,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "Circumference = 3.14 × 25 mm = 78.5 mm, which matches. The others give 157 mm (heat roller), 188.4 mm (drum) and 62.8 mm (sleeve)."
     },
     {
@@ -1116,7 +2177,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 3,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "Diameter = 188.4 mm ÷ 3.14 = 60 mm. A 30 mm roller would repeat every 94.2 mm, and a 120 mm roller every 376.8 mm."
     },
     {
@@ -1130,7 +2191,7 @@ OMM.registerModule({
       ],
       "answer": 0,
       "level": 1,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "Circumference is π times the diameter. Using the radius gives only half the true value, which is the usual slip."
     },
     {
@@ -1144,7 +2205,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 2,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "Each turn of a damaged roller leaves another mark, so the spacing equals its circumference. This lets you find the guilty roller without taking the machine apart. Paper weight does not set the spacing."
     },
     {
@@ -1158,7 +2219,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 2,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "When the colour layers do not align, coloured edges appear around text. Run the registration routine. A hot fuser can glaze or curl paper but does not make coloured fringes."
     },
     {
@@ -1172,7 +2233,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 3,
-      "lesson": "m13-l6",
+      "lesson": "m13-l9",
       "explain": "Light copies often come from aged developer or low concentration, so these are the best next checks. A dirty platen causes marks, not an even loss of density, and sensors affect paper timing."
     },
     {
@@ -1186,7 +2247,7 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 2,
-      "lesson": "m13-l7",
+      "lesson": "m13-l10",
       "explain": "The rating plate gives voltage and current, and an earth connection is needed for safety. Adaptors that remove the earth or overload the circuit create a shock and fire risk."
     },
     {
@@ -1200,7 +2261,7 @@ OMM.registerModule({
       ],
       "answer": 2,
       "level": 3,
-      "lesson": "m13-l7",
+      "lesson": "m13-l10",
       "explain": "The next PM is at 240 000 + 60 000 = 300 000. Copies left are 300 000 − 288 000 = 12 000, and 12 000 ÷ 400 = 30 days. Using the whole 60 000 interval would give 150 days."
     },
     {
@@ -1214,7 +2275,7 @@ OMM.registerModule({
       ],
       "answer": 0,
       "level": 2,
-      "lesson": "m13-l7",
+      "lesson": "m13-l10",
       "explain": "Writing down the original value lets you undo a wrong change. Resetting counters hides the true history of the machine and should be done only after replacing the part."
     },
     {
@@ -1228,7 +2289,7 @@ OMM.registerModule({
       ],
       "answer": 3,
       "level": 1,
-      "lesson": "m13-l7",
+      "lesson": "m13-l10",
       "explain": "A part counter shows how much life the part has used, so it is reset only when the part is renewed. Resetting it at each visit would hide a worn drum."
     },
     {
@@ -1242,8 +2303,176 @@ OMM.registerModule({
       ],
       "answer": 1,
       "level": 3,
-      "lesson": "m13-l7",
+      "lesson": "m13-l10",
       "explain": "New machines are secured for transport with locks and packing, and a carriage held by a lock cannot move. A larger fuse would be dangerous and would not free the carriage."
+    },
+    {
+      "id": "m13-q42",
+      "q": "Which part of a laser unit sweeps the beam across the drum?",
+      "options": [
+        "The polygon mirror",
+        "The collimator lens",
+        "The beam detect sensor",
+        "The dust-proof window"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m13-l4",
+      "explain": "The spinning polygon mirror reflects the beam so that each face sweeps one line. The collimator only makes the beam parallel."
+    },
+    {
+      "id": "m13-q43",
+      "q": "What is the job of the beam detect sensor?",
+      "options": [
+        "To measure how much toner is left in the developer unit",
+        "To signal the start of each line so lines begin in the same place",
+        "To measure the temperature of the heat roller in the fuser",
+        "To detect the leading edge of the paper in the feed path"
+      ],
+      "answer": 1,
+      "level": 1,
+      "lesson": "m13-l4",
+      "explain": "The beam hits this sensor near the start of every sweep, which synchronises the image data. Paper edges are detected by paper path sensors."
+    },
+    {
+      "id": "m13-q44",
+      "q": "A mirror has 6 faces and the machine needs 3000 lines per second. How fast must the polygon motor turn?",
+      "options": [
+        "18 000 rpm",
+        "3000 rpm",
+        "30 000 rpm",
+        "500 rpm"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m13-l4",
+      "explain": "Turns per second = 3000 ÷ 6 = 500, and 500 × 60 = 30 000 rpm. The figure 500 is revolutions per second, not per minute."
+    },
+    {
+      "id": "m13-q45",
+      "q": "A white vertical band appears on both copies and internal test prints. What is a sensible first check in the exposure area?",
+      "options": [
+        "Clean the platen glass and the white reference strip",
+        "Raise the fuser temperature in service mode",
+        "Replace the original document feeder rollers",
+        "Look for dirt or an object blocking the laser window"
+      ],
+      "answer": 3,
+      "level": 3,
+      "lesson": "m13-l4",
+      "explain": "A blocked beam leaves charge that is not developed, giving a white band. The platen cannot affect an internal test print."
+    },
+    {
+      "id": "m13-q46",
+      "q": "What is the latent image?",
+      "options": [
+        "The invisible pattern of charge on the drum after exposure",
+        "The toner picture on the paper before it is fused",
+        "The image data held in the controller memory",
+        "The faint mark left on a worn drum from earlier copies"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m13-l5",
+      "explain": "Exposure leaves a pattern of high and low charge that cannot be seen until toner develops it."
+    },
+    {
+      "id": "m13-q47",
+      "q": "In a digital machine with negative toner and drum, where does the toner go?",
+      "options": [
+        "To the areas that kept full charge",
+        "To the spots the laser discharged",
+        "Evenly over the whole drum surface",
+        "Only to the aluminium ends of the drum"
+      ],
+      "answer": 1,
+      "level": 2,
+      "lesson": "m13-l5",
+      "explain": "This is reversal development: exposed spots are more positive than the bias, so negative toner moves to them."
+    },
+    {
+      "id": "m13-q48",
+      "q": "The background is only −350 V and the developer bias is −450 V. What will you most likely see?",
+      "options": [
+        "A completely blank page",
+        "White lines down the page",
+        "Toner on areas that should be white",
+        "Toner that rubs off after fusing"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m13-l5",
+      "explain": "The background is more positive than the sleeve, so negative toner develops on it. Rub-off is a fusing fault."
+    },
+    {
+      "id": "m13-q49",
+      "q": "Why does a machine develop a test patch and measure it?",
+      "options": [
+        "To count the pages for customer billing",
+        "To check that the paper is the right size",
+        "To warm the fuser before the first print",
+        "To adjust process settings and keep density steady"
+      ],
+      "answer": 3,
+      "level": 2,
+      "lesson": "m13-l5",
+      "explain": "Process control compensates for wear, temperature and humidity."
+    },
+    {
+      "id": "m13-q50",
+      "q": "Which toner ingredient melts and bonds to the paper?",
+      "options": [
+        "The resin binder",
+        "The charge control agent",
+        "The carbon black",
+        "The silica additive"
+      ],
+      "answer": 0,
+      "level": 1,
+      "lesson": "m13-l6",
+      "explain": "The resin is the plastic that melts in the fuser. Carbon black gives the colour and silica helps flow."
+    },
+    {
+      "id": "m13-q51",
+      "q": "How does toner usually gain its charge in a developer unit?",
+      "options": [
+        "By being heated in the fuser nip",
+        "By rubbing against carrier, a blade or a roller",
+        "By absorbing light from the laser",
+        "By mixing with oil from the drum bearings"
+      ],
+      "answer": 1,
+      "level": 1,
+      "lesson": "m13-l6",
+      "explain": "This is triboelectric charging, where friction moves electrons between surfaces."
+    },
+    {
+      "id": "m13-q52",
+      "q": "A cartridge rated at 6000 pages at 5% coverage is used for pages with 15% coverage. About how many pages should you expect?",
+      "options": [
+        "6000 pages",
+        "5500 pages",
+        "2000 pages",
+        "18 000 pages"
+      ],
+      "answer": 2,
+      "level": 3,
+      "lesson": "m13-l6",
+      "explain": "6000 × 5 ÷ 15 = 2000. Three times the coverage uses three times the toner on each page."
+    },
+    {
+      "id": "m13-q53",
+      "q": "In a tandem colour engine, what happens at secondary transfer?",
+      "options": [
+        "Each drum places its colour onto the belt",
+        "The belt is cleaned of leftover toner",
+        "The paper is turned over for the second side",
+        "The full colour image moves from the belt to the paper"
+      ],
+      "answer": 3,
+      "level": 2,
+      "lesson": "m13-l2",
+      "explain": "Primary transfer is drum to belt. Secondary transfer is belt to paper."
     }
   ],
   "cards": [
@@ -1335,85 +2564,151 @@ OMM.registerModule({
       "id": "m13-c15",
       "front": "What is carrier?",
       "back": "Small magnetic beads in two-component developer. They charge the toner by friction and carry it to the drum.",
-      "lesson": "m13-l4"
+      "lesson": "m13-l7"
     },
     {
       "id": "m13-c16",
       "front": "What is toner concentration?",
       "back": "The weight of toner as a share of the developer weight. The target is in the service manual.",
-      "lesson": "m13-l4"
+      "lesson": "m13-l7"
     },
     {
       "id": "m13-c17",
       "front": "Symptom: grey background and dark copies, and toner scatters. Likely cause?",
       "back": "Toner concentration too high, or worn developer or weak charging.",
-      "lesson": "m13-l4"
+      "lesson": "m13-l7"
     },
     {
       "id": "m13-c18",
       "front": "What does the cleaning blade do?",
       "back": "It scrapes leftover toner off the drum. A nick lets toner pass and prints a thin line.",
-      "lesson": "m13-l4"
+      "lesson": "m13-l7"
     },
     {
       "id": "m13-c19",
       "front": "How do you remove loose toner safely?",
       "back": "Use a vacuum cleaner made for toner. Never blow it out with air.",
-      "lesson": "m13-l4"
+      "lesson": "m13-l7"
     },
     {
       "id": "m13-c20",
       "front": "What is the fuser thermistor for?",
       "back": "It measures heat roller temperature so the controller can switch the lamp to hold the set value.",
-      "lesson": "m13-l5"
+      "lesson": "m13-l8"
     },
     {
       "id": "m13-c21",
       "front": "What does a thermal fuse or thermostat protect against?",
       "back": "Overheating if the normal control fails. It cuts the lamp power. Never bypass it.",
-      "lesson": "m13-l5"
+      "lesson": "m13-l8"
     },
     {
       "id": "m13-c22",
       "front": "What is the job of registration rollers?",
       "back": "To square up the paper and feed it at the right moment so it meets the toner image.",
-      "lesson": "m13-l5"
+      "lesson": "m13-l8"
     },
     {
       "id": "m13-c23",
       "front": "What is the formula for time in a fuser nip?",
       "back": "Time = nip width ÷ paper speed. For example 6 mm ÷ 120 mm/s = 0.05 s.",
-      "lesson": "m13-l5"
+      "lesson": "m13-l8"
     },
     {
       "id": "m13-c24",
       "front": "What is the circumference of a roller?",
       "back": "circumference = π × diameter, with π ≈ 3.14.",
-      "lesson": "m13-l6"
+      "lesson": "m13-l9"
     },
     {
       "id": "m13-c25",
       "front": "How do you find the diameter of the roller that caused a repeating defect?",
       "back": "Divide the measured spacing by π. For example 157 mm ÷ 3.14 = 50 mm.",
-      "lesson": "m13-l6"
+      "lesson": "m13-l9"
     },
     {
       "id": "m13-c26",
       "front": "Symptom: coloured edges on text in a colour copy. Likely cause?",
       "back": "Colour misregistration. Run the registration routine.",
-      "lesson": "m13-l6"
+      "lesson": "m13-l9"
     },
     {
       "id": "m13-c27",
       "front": "When do you reset a part counter?",
       "back": "Only after you have replaced the part that it counts.",
-      "lesson": "m13-l7"
+      "lesson": "m13-l10"
     },
     {
       "id": "m13-c28",
       "front": "What should you write down before changing a service mode value?",
       "back": "The original value, so you can restore it.",
-      "lesson": "m13-l7"
+      "lesson": "m13-l10"
+    },
+    {
+      "id": "m13-c29",
+      "front": "What does the laser unit do?",
+      "back": "Writes the latent image on the charged drum by removing charge with a switched, sweeping beam.",
+      "lesson": "m13-l4"
+    },
+    {
+      "id": "m13-c30",
+      "front": "What do f-theta lenses do?",
+      "back": "Keep spot size and spot speed even across the whole scan line.",
+      "lesson": "m13-l4"
+    },
+    {
+      "id": "m13-c31",
+      "front": "What is the main scan and what is the sub scan?",
+      "back": "Main scan: the beam sweeping across the drum. Sub scan: the drum turning to move the next line into place.",
+      "lesson": "m13-l4"
+    },
+    {
+      "id": "m13-c32",
+      "front": "What does a scorotron grid do?",
+      "back": "Controls the final voltage on the drum surface during corona charging.",
+      "lesson": "m13-l5"
+    },
+    {
+      "id": "m13-c33",
+      "front": "What is development bias?",
+      "back": "A voltage on the developer sleeve, between background and image voltages, that decides where toner goes.",
+      "lesson": "m13-l5"
+    },
+    {
+      "id": "m13-c34",
+      "front": "What is halftoning?",
+      "back": "Making grey or colour shades from patterns of dots of different size or spacing.",
+      "lesson": "m13-l5"
+    },
+    {
+      "id": "m13-c35",
+      "front": "What is toner coverage?",
+      "back": "The share of the page area covered with toner. Yields are often rated at 5%.",
+      "lesson": "m13-l6"
+    },
+    {
+      "id": "m13-c36",
+      "front": "What does CMYK stand for?",
+      "back": "Cyan, magenta, yellow and black (the key colour).",
+      "lesson": "m13-l6"
+    },
+    {
+      "id": "m13-c37",
+      "front": "What is the job of wax in toner?",
+      "back": "It helps melted toner release from the fuser roller.",
+      "lesson": "m13-l6"
+    },
+    {
+      "id": "m13-c38",
+      "front": "What is rasterising?",
+      "back": "Turning page data into the grid of dots that the engine will write.",
+      "lesson": "m13-l2"
+    },
+    {
+      "id": "m13-c39",
+      "front": "What is an intermediate transfer belt?",
+      "back": "A belt that collects the colour images from the drums and then passes them to the paper.",
+      "lesson": "m13-l2"
     }
   ]
 });

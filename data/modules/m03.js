@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m03-l1",
       "title": "Charge, current, voltage and resistance",
-      "minutes": 7,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -124,13 +124,55 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "A reading of −24 V on a DC meter is not a fault. It means the red probe is on the more negative point. Swap the probes and the reading becomes +24 V."
+        },
+        {
+          "t": "h",
+          "text": "Conductors, insulators and resistance"
+        },
+        {
+          "t": "p",
+          "text": "Copper and aluminium **conduct** well. Plastic, rubber and glass **insulate**. A wire's resistance rises with length and falls with thickness. A thin or long supply lead therefore loses more voltage."
+        },
+        {
+          "t": "h",
+          "text": "Prefixes you will use"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Value",
+            "Same as"
+          ],
+          "rows": [
+            [
+              "4.7 kΩ",
+              "4700 Ω"
+            ],
+            [
+              "2.2 MΩ",
+              "2 200 000 Ω"
+            ],
+            [
+              "150 mA",
+              "0.15 A"
+            ],
+            [
+              "470 µF",
+              "0.000 47 F"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Convert to base units before calculating, then convert the answer back."
         }
       ]
     },
     {
       "id": "m03-l2",
       "title": "Ohm's law and power",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -234,6 +276,37 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Check units before you calculate. 5 mA is 0.005 A, and 2 kΩ is 2,000 Ω."
+        },
+        {
+          "t": "h",
+          "text": "Power in three forms"
+        },
+        {
+          "t": "formula",
+          "text": "P = V × I = I² × R = V² ÷ R"
+        },
+        {
+          "t": "example",
+          "title": "Choosing a resistor rating",
+          "steps": [
+            "A 220 Ω resistor has 11 V across it.",
+            "P = V² ÷ R = 121 ÷ 220 = 0.55 W.",
+            "A 0.5 W part is too small.",
+            "Choose at least 1 W to keep it cool."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Energy"
+        },
+        {
+          "t": "p",
+          "text": "Energy is power multiplied by time. A 600 W fuser running for 2 hours uses 1.2 kWh."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A part that overheats is often undersized or is carrying more current because something else has failed."
         }
       ]
     },
@@ -355,13 +428,40 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Series: one path, same current. Parallel: same voltage, more paths."
+        },
+        {
+          "t": "h",
+          "text": "Combining resistors"
+        },
+        {
+          "t": "formula",
+          "text": "series: R = R1 + R2 + R3"
+        },
+        {
+          "t": "formula",
+          "text": "parallel: 1 ÷ R = 1 ÷ R1 + 1 ÷ R2"
+        },
+        {
+          "t": "example",
+          "title": "Parallel pair",
+          "steps": [
+            "Two resistors of 100 Ω and 300 Ω are in parallel.",
+            "R = (100 × 300) ÷ (100 + 300) = 75 Ω.",
+            "At 12 V the total current is 12 ÷ 75 = 0.16 A.",
+            "Branch currents are 0.12 A and 0.04 A, which add to 0.16 A."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "A parallel result is always smaller than the smallest resistor. Use this to check your arithmetic."
         }
       ]
     },
     {
       "id": "m03-l4",
       "title": "AC and mains supply",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -458,13 +558,47 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A meter on an AC range shows the RMS value. The peak voltage is about 1.4 times higher."
+        },
+        {
+          "t": "h",
+          "text": "Peak and RMS"
+        },
+        {
+          "t": "formula",
+          "text": "V peak = V rms × 1.414"
+        },
+        {
+          "t": "p",
+          "text": "A 230 V RMS supply peaks at about 325 V, and a 120 V supply at about 170 V."
+        },
+        {
+          "t": "h",
+          "text": "Transformers"
+        },
+        {
+          "t": "formula",
+          "text": "Vs ÷ Vp = Ns ÷ Np"
+        },
+        {
+          "t": "example",
+          "title": "Turns ratio",
+          "steps": [
+            "A transformer has 920 primary turns and 48 secondary turns on 230 V.",
+            "Secondary voltage = 230 × 48 ÷ 920 = 12 V.",
+            "A transformer works only with changing current, not steady DC."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Rectified mains can be much higher than the RMS value, and capacitors can hold it after unplugging."
         }
       ]
     },
     {
       "id": "m03-l5",
       "title": "Electrical components in office machines",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -572,13 +706,61 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A thermal fuse that has opened means something overheated. Find the cause, then fit the same type and rating."
+        },
+        {
+          "t": "h",
+          "text": "Testing common parts"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Test with power off",
+            "Fault sign"
+          ],
+          "rows": [
+            [
+              "Switch or interlock",
+              "Continuity while operating it",
+              "No change or erratic"
+            ],
+            [
+              "Solenoid or clutch coil",
+              "Resistance",
+              "Open, or far below specified value"
+            ],
+            [
+              "Brushed motor",
+              "Resistance and free turning",
+              "Open or stiff"
+            ],
+            [
+              "Thermistor",
+              "Resistance against temperature",
+              "Open, short or no change"
+            ],
+            [
+              "Thermal fuse",
+              "Continuity",
+              "Open after overheating"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Disconnect at least one lead so other paths do not mislead you. A coil needs a **flyback diode** across it, which protects the driver from the voltage spike at switch-off."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A blown thermal fuse is a symptom. Find why the part overheated before replacing it."
         }
       ]
     },
     {
       "id": "m03-l6",
       "title": "Systematic electrical fault diagnosis",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -687,6 +869,29 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Test, do not guess. Every part you replace should be backed by a measurement or a clear observation."
+        },
+        {
+          "t": "h",
+          "text": "Voltage drop testing"
+        },
+        {
+          "t": "p",
+          "text": "With the circuit powered, measure across a closed switch, connector or wire. A good one shows nearly 0 V. A large reading shows resistance where there should be none."
+        },
+        {
+          "t": "example",
+          "title": "Finding a bad connector",
+          "steps": [
+            "A 24 V motor circuit shows 24 V at the board but 18 V at the motor.",
+            "6 V is lost on the way.",
+            "Across one connector you read 5.8 V.",
+            "That connector is the fault. Repair it and re-measure."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do live tests only on low-voltage circuits, following the manual. Keep probes from slipping between pins."
         }
       ]
     }

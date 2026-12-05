@@ -1,7 +1,7 @@
 OMM.registerInstall({
   "id": "copier",
   "intro": "Install a photocopier safely, in the right place, with correct power and set-up, and leave the customer able to use it. Follow the manufacturer's installation procedure for the model.",
-  "lesson": "m13-l7",
+  "lesson": "m13-l10",
   "tools": [
     "Full tool kit, including the special tools the model needs",
     "Multimeter and a mains tester",

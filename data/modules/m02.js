@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m02-l1",
       "title": "Hand tools, special tools and cleaning materials",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -126,6 +126,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "The right tool, at the right size, with the fluid named in the manual. Never use a tool as a substitute for another."
+        },
+        {
+          "t": "h",
+          "text": "Choosing the right tool"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Task",
+            "Tool"
+          ],
+          "rows": [
+            [
+              "Small cross-head screws",
+              "Correct size Phillips or Pozidriv driver"
+            ],
+            [
+              "E-clips and circlips",
+              "Clip pliers or a suitable small driver"
+            ],
+            [
+              "Springs",
+              "Spring hook"
+            ],
+            [
+              "Gap setting",
+              "Feeler gauge"
+            ],
+            [
+              "Connectors",
+              "Pull on the housing, never the wires"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A wrong driver tip rounds the screw head. Magnetise tools with care near sensitive parts."
+        },
+        {
+          "t": "h",
+          "text": "Cleaning materials"
+        },
+        {
+          "t": "p",
+          "text": "Use lint-free cloths, soft brushes and a toner vacuum. Use only cleaners approved for the surface. Alcohol can damage some rollers, drums and plastics."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Keep a magnetic parts tray, but never let loose screws fall into a machine."
         }
       ]
     },
@@ -246,13 +296,66 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Before you rely on a reading, ask whether it makes sense. A 24 V supply that reads 2.4 V or 240 V points to a range or connection error before it points to a fault."
+        },
+        {
+          "t": "h",
+          "text": "Measuring step by step"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Choose the quantity and range.",
+            "Put the leads in the correct sockets.",
+            "Test the meter on a known source.",
+            "Connect and read.",
+            "Return the leads to the voltage sockets."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Interpreting readings"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Measurement",
+            "Reading",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Continuity of a fuse",
+              "Near 0 Ω",
+              "Fuse is intact"
+            ],
+            [
+              "Fuse",
+              "Open or OL",
+              "Fuse has blown"
+            ],
+            [
+              "Closed switch",
+              "Near 0 Ω",
+              "Good contact"
+            ],
+            [
+              "Across a wire",
+              "High resistance",
+              "Break or poor joint"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Measure current in series only. A meter on a current range placed across a supply makes a short circuit."
         }
       ]
     },
     {
       "id": "m02-l3",
       "title": "Other instruments: oscilloscope, probes and meters",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -332,6 +435,41 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Scope: multiply squares by the control setting. Frequency is 1 divided by period."
+        },
+        {
+          "t": "h",
+          "text": "Reading a waveform"
+        },
+        {
+          "t": "formula",
+          "text": "period = divisions × time per division"
+        },
+        {
+          "t": "formula",
+          "text": "frequency = 1 ÷ period"
+        },
+        {
+          "t": "example",
+          "title": "From screen to values",
+          "steps": [
+            "One cycle covers 4 divisions at 5 ms per division.",
+            "Period = 4 × 5 ms = 20 ms.",
+            "Frequency = 1 ÷ 0.020 s = 50 Hz.",
+            "Height of 3 divisions at 2 V per division = 6 V peak to peak."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Probes"
+        },
+        {
+          "t": "p",
+          "text": "A ×10 probe reduces loading of the circuit. Set the oscilloscope channel to match."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "The probe ground clip is usually connected to mains earth. Clipping it to a live point causes a short circuit. Use differential equipment and training for mains-side measurements."
         }
       ]
     },
@@ -461,6 +599,33 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Check the manufacturer's service manual for the exact model and revision. Read the bulletin list before you start."
+        },
+        {
+          "t": "h",
+          "text": "Using a service manual well"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Check that the model and revision match your machine.",
+            "Find the safety section first.",
+            "Use the exploded view to find part numbers and the order of assembly.",
+            "Follow troubleshooting charts in order.",
+            "Read service bulletins, which correct or update the manual."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Wiring diagrams"
+        },
+        {
+          "t": "p",
+          "text": "A **block diagram** shows main functions. A **wiring diagram** shows connectors, pins and wires. A **schematic** shows components. A **timing chart** shows when motors, clutches and sensors act."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Write the connector and pin numbers on your job notes so you can retrace your test."
         }
       ]
     },
@@ -616,13 +781,36 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Convert units before you calculate. Mistakes in prefixes are the most common error."
+        },
+        {
+          "t": "h",
+          "text": "Using a micrometer and calliper"
+        },
+        {
+          "t": "p",
+          "text": "Close the tool and check zero before measuring. Hold the jaws square to the part. Measure a roller at both ends and the middle, because uneven wear matters."
+        },
+        {
+          "t": "example",
+          "title": "Checking tolerance",
+          "steps": [
+            "A resistor is marked 1 kΩ ± 5%.",
+            "5% of 1000 Ω = 50 Ω.",
+            "Acceptable range is 950 Ω to 1050 Ω.",
+            "A reading of 1090 Ω is out of tolerance."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A measurement is useful only when you know its unit and the allowed range."
         }
       ]
     },
     {
       "id": "m02-l6",
       "title": "Finding and checking information",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -705,6 +893,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Trust official documents for the exact model, and record where every figure came from."
+        },
+        {
+          "t": "h",
+          "text": "Judging information"
+        },
+        {
+          "t": "p",
+          "text": "Ask who wrote it, when, for which model and whether you can confirm it elsewhere. The maker's current documents come first. Forum advice may be useful as a lead but must be checked, especially for anything that affects safety."
+        },
+        {
+          "t": "h",
+          "text": "A personal fault log"
+        },
+        {
+          "t": "p",
+          "text": "Record model, symptom, cause, remedy and counter reading. Remove customer names and data. After some months, the log shows which faults repeat."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Note the source and date beside every setting or value you copy."
         }
       ]
     }

@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m06-l1",
       "title": "Diodes and semiconductor basics",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -131,13 +131,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "In circuit, other parts in parallel can give a false reading. If a diode looks bad in circuit, lift one leg and test again before you replace it."
+        },
+        {
+          "t": "h",
+          "text": "Diode readings"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Meter diode test",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "About 0.5 to 0.7 V one way, open the other",
+              "Good silicon diode"
+            ],
+            [
+              "Near 0 V both ways",
+              "Shorted"
+            ],
+            [
+              "Open both ways",
+              "Open circuit"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A Schottky diode reads lower. A Zener holds a voltage in reverse and needs a series resistor."
+        },
+        {
+          "t": "example",
+          "title": "LED resistor",
+          "steps": [
+            "Supply 5 V, LED drop 2 V, wanted current 10 mA.",
+            "R = (5 − 2) ÷ 0.010 = 300 Ω.",
+            "Use the next common value, 330 Ω."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A diode conducts easily one way only."
         }
       ]
     },
     {
       "id": "m06-l2",
       "title": "Transistors",
-      "minutes": 9,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -228,6 +271,33 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "A meter finds hard failures only. A transistor that is leaky or has lost gain may still pass. Replace it with the same type and see whether the fault clears. For a MOSFET, the gate can hold charge, so touch gate and source together briefly with the power off before testing."
+        },
+        {
+          "t": "h",
+          "text": "Switching calculation"
+        },
+        {
+          "t": "formula",
+          "text": "Ic = β × Ib"
+        },
+        {
+          "t": "example",
+          "title": "Driving a relay",
+          "steps": [
+            "The relay needs 60 mA and the lowest current gain is 100.",
+            "Minimum base current = 60 ÷ 100 = 0.6 mA.",
+            "For a firm switch, use several times more, such as 3 mA.",
+            "From 5 V with 0.7 V base drop: R = 4.3 ÷ 0.003 ≈ 1.4 kΩ."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A **MOSFET** is controlled by gate voltage and draws almost no steady gate current. It is sensitive to static."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Fit a flyback diode across any coil a transistor switches."
         }
       ]
     },
@@ -348,6 +418,33 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Five time constants take a capacitor to about 99% charged or less than 1% remaining."
+        },
+        {
+          "t": "h",
+          "text": "Time constant"
+        },
+        {
+          "t": "formula",
+          "text": "τ = R × C"
+        },
+        {
+          "t": "example",
+          "title": "Charging time",
+          "steps": [
+            "R = 10 kΩ and C = 100 µF.",
+            "τ = 10 000 × 0.0001 = 1 s.",
+            "After 1 τ the capacitor reaches about 63%.",
+            "After 5 τ it is almost fully charged."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A bulged or leaking electrolytic capacitor must be replaced with one of the same capacitance, at least the same voltage rating and a suitable temperature and ripple rating."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Discharge large capacitors through a suitable resistor and then confirm with a meter."
         }
       ]
     },
@@ -440,6 +537,33 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "The output of an op-amp cannot go beyond its supply. On a 5 V supply, a gain of 10 with a 0.8 V input would need 8 V. The output clips near the supply instead. If a signal looks flat-topped, check the gain and the supply first."
+        },
+        {
+          "t": "h",
+          "text": "Gain formulas"
+        },
+        {
+          "t": "formula",
+          "text": "inverting gain = −Rf ÷ Rin"
+        },
+        {
+          "t": "formula",
+          "text": "non-inverting gain = 1 + Rf ÷ Rg"
+        },
+        {
+          "t": "example",
+          "title": "Sensor amplifier",
+          "steps": [
+            "Rf = 47 kΩ and Rg = 4.7 kΩ.",
+            "Gain = 1 + 47 ÷ 4.7 = 11.",
+            "An input of 0.2 V gives 2.2 V.",
+            "The output cannot exceed the supply rails."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A comparator compares two voltages and gives a high or low output."
         }
       ]
     },
@@ -541,13 +665,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Many machines have a sensor-test mode that shows each sensor changing on the panel. Check the manual for how to enter it. Cleaning with a dry cotton bud solves many sensor faults."
+        },
+        {
+          "t": "h",
+          "text": "Testing sensors"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Sensor",
+            "Test",
+            "Expected"
+          ],
+          "rows": [
+            [
+              "Photo-interrupter",
+              "Block and unblock the gap",
+              "Output changes state"
+            ],
+            [
+              "Reflective",
+              "Move paper near it",
+              "Output changes"
+            ],
+            [
+              "Hall",
+              "Bring the magnet near",
+              "Output changes"
+            ],
+            [
+              "Microswitch",
+              "Operate the lever",
+              "Click and continuity change"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Check supply and ground at the sensor before replacing it. Paper dust is a common cause of false readings."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Use the machine's sensor test mode where one exists."
         }
       ]
     },
     {
       "id": "m06-l6",
       "title": "Reading schematics and finding analogue faults",
-      "minutes": 9,
+      "minutes": 8,
       "body": [
         {
           "t": "p",
@@ -654,6 +821,25 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Find why a part failed before you replace it. A new part in the same fault will fail again."
+        },
+        {
+          "t": "h",
+          "text": "A tracing order"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Check the supply rails.",
+            "Check the input signal.",
+            "Follow it stage by stage to where it disappears or distorts.",
+            "With power off, test the parts at that stage.",
+            "Repair the cause and retest."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never probe the mains side of a board with ordinary tools and methods."
         }
       ]
     }

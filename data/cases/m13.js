@@ -55,7 +55,7 @@ OMM.registerCases("m13", [
     "id": "m13-d2",
     "title": "Repeating spot down every copy",
     "level": 2,
-    "lesson": "m13-l6",
+    "lesson": "m13-l9",
     "report": "A monochrome copier has a small black spot that repeats down every copy at regular intervals. You measure the distance between spots on a copy as 94 mm. The service manual lists these rotating parts: charge roller 14 mm diameter, drum 30 mm diameter, developer roller 18 mm diameter and fuser heat roller 25 mm diameter.",
     "checks": [
       { "id": "c1", "label": "Make a copy of a blank sheet and look at the spots", "result": "A small black spot appears at the same distance along the page, repeating every 94 mm in the feed direction.", "type": "key" },
@@ -107,7 +107,7 @@ OMM.registerCases("m13", [
     "id": "m13-d3",
     "title": "Copies slowly fading with plenty of toner",
     "level": 3,
-    "lesson": "m13-l4",
+    "lesson": "m13-l7",
     "report": "A two-component developer copier produces copies that get paler over several days, with no background and no toner-empty message. The toner bottle is nearly full. A test chart shows the dark areas now at about half their normal density. The service mode shows a toner concentration reading.",
     "checks": [
       { "id": "c1", "label": "Print the density test chart and note the solid and halftone areas", "result": "Solids are pale and halftones nearly vanish. The whole image is weak, with no background and no streaks.", "type": "key" },

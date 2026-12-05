@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m12-l1",
       "title": "Printer technologies",
-      "minutes": 8,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -126,13 +126,83 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Pick the technology from the job: speed and volume suggest laser, photos suggest inkjet, multipart forms suggest dot matrix, receipts suggest thermal."
+        },
+        {
+          "t": "h",
+          "text": "How each technology makes a mark"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Technology",
+            "Marking method",
+            "Consumables",
+            "Strength"
+          ],
+          "rows": [
+            [
+              "Laser and LED",
+              "Toner fixed by heat",
+              "Toner, drum, fuser",
+              "Fast, sharp text, low cost per page"
+            ],
+            [
+              "Inkjet",
+              "Drops of liquid ink",
+              "Ink, sometimes heads",
+              "Good colour, low purchase price"
+            ],
+            [
+              "Dot matrix",
+              "Pins strike an inked ribbon",
+              "Ribbon, head",
+              "Multipart forms"
+            ],
+            [
+              "Thermal",
+              "Heat on coated paper or from a ribbon",
+              "Paper roll or ribbon",
+              "Quiet, simple receipts and labels"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Page, line and serial printers"
+        },
+        {
+          "t": "p",
+          "text": "A **page printer** builds a whole page before or while printing it, as a laser printer does. A **line printer** prints a full line at once. A **serial printer** moves a head across and builds characters step by step."
+        },
+        {
+          "t": "h",
+          "text": "Cost per page"
+        },
+        {
+          "t": "formula",
+          "text": "cost per page = consumable price ÷ yield"
+        },
+        {
+          "t": "example",
+          "title": "Comparing two printers",
+          "steps": [
+            "Printer A uses a 60-unit cartridge rated at 2000 pages: 60 ÷ 2000 = 0.030 per page.",
+            "Printer B uses a 100-unit cartridge rated at 5000 pages: 100 ÷ 5000 = 0.020 per page.",
+            "Over 10 000 pages, A costs 300 in toner and B costs 200.",
+            "Add drum, fuser and paper before advising the customer."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Ask how many pages the customer prints each month and what kind. The right technology depends on the job more than on the price of the machine."
         }
       ]
     },
     {
       "id": "m12-l2",
       "title": "The laser printer engine",
-      "minutes": 10,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -232,13 +302,81 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Charge, expose, develop, transfer, fuse, clean. If you know which step makes each defect, you know where to look."
+        },
+        {
+          "t": "h",
+          "text": "The engine and the formatter"
+        },
+        {
+          "t": "p",
+          "text": "A laser printer has two main electronic parts. The **formatter** (controller) receives the job and builds the page of dots. The **engine controller** runs motors, laser, high voltage and fuser. If the engine test page prints but computer jobs do not, look at the formatter, connection or driver."
+        },
+        {
+          "t": "h",
+          "text": "Cartridge designs"
+        },
+        {
+          "t": "p",
+          "text": "Many small printers use an **all-in-one cartridge** holding the drum, developer, toner and cleaning blade. Replacing it renews most of the imaging parts. Larger printers often have a separate drum unit and toner cartridge, each with its own life counter. A chip on the cartridge may report type and level."
+        },
+        {
+          "t": "h",
+          "text": "Parts outside the cartridge"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Laser scanner unit**: laser diode, spinning polygon mirror, lenses and beam detect sensor. It writes the latent image.",
+            "**Transfer roller**: pulls toner onto the paper. Do not touch its surface.",
+            "**Fuser**: heated roller or film with a pressure roller.",
+            "**Pick roller and separation pad**: feed one sheet at a time.",
+            "**High-voltage supply**: feeds charge, bias and transfer through spring contacts."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Finding the failed stage"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Print result",
+            "Check first"
+          ],
+          "rows": [
+            [
+              "Blank page",
+              "Toner and seals, transfer, development, laser shutter"
+            ],
+            [
+              "All black page",
+              "Charge roller and its contact"
+            ],
+            [
+              "Vertical white line",
+              "Debris in the cartridge or dirty laser window"
+            ],
+            [
+              "Vertical black line",
+              "Scratched drum or damaged cleaning blade"
+            ],
+            [
+              "Toner rubs off",
+              "Fuser and media setting"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "The six steps are the same as in a copier. The difference is where the image comes from: a print job instead of a scanned original."
         }
       ]
     },
     {
       "id": "m12-l3",
       "title": "Inkjet and dot-matrix servicing",
-      "minutes": 9,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -338,13 +476,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Check the print-head nozzles or pins and the supply, whether ink or ribbon, before you replace any expensive part."
+        },
+        {
+          "t": "h",
+          "text": "Two kinds of inkjet head"
+        },
+        {
+          "t": "p",
+          "text": "A **thermal inkjet** head heats a tiny amount of ink so that a bubble pushes out a drop. A **piezoelectric** head uses a crystal that bends when voltage is applied and squeezes the drop out. Some heads are built into the cartridge. Others are fixed in the printer."
+        },
+        {
+          "t": "h",
+          "text": "The service station and carriage"
+        },
+        {
+          "t": "p",
+          "text": "The head parks on a **service station** with caps that stop ink drying and a wiper that cleans it. A pump draws ink during cleaning and sends it to a waste pad. A belt moves the carriage, and an **encoder strip** tells the controller its position. A dirty or damaged strip gives carriage errors and shifted printing."
+        },
+        {
+          "t": "h",
+          "text": "A cleaning order"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Print a nozzle check pattern.",
+            "Run one head cleaning cycle if gaps show.",
+            "Print the pattern again.",
+            "If gaps remain, wait as the manual advises before another cycle.",
+            "Clean the cap and wiper as allowed, then align the head."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Dot-matrix details"
+        },
+        {
+          "t": "p",
+          "text": "A dot-matrix head commonly has 9 or 24 pins, each driven by a small electromagnet. The **platen gap** must suit the paper thickness. Too small a gap smudges and wears the head. A **tractor feed** moves continuous paper by its edge holes. The head becomes hot during long jobs."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not touch a dot-matrix head just after printing. Unplug before cleaning inside, and keep ink off your skin and eyes."
         }
       ]
     },
     {
       "id": "m12-l4",
       "title": "Scanners and monitors",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -450,6 +631,68 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Swap in a known-good cable and a second source before you blame the monitor."
+        },
+        {
+          "t": "h",
+          "text": "Document feeders"
+        },
+        {
+          "t": "p",
+          "text": "An **automatic document feeder** (ADF) picks, separates and moves originals past a slit. Its rollers and pad wear. Multi-feeds, skew and stripes only from the feeder point to these parts or the slit glass."
+        },
+        {
+          "t": "h",
+          "text": "Colour scanning and bit depth"
+        },
+        {
+          "t": "p",
+          "text": "A colour scanner records red, green and blue. **Bit depth** is the number of bits for each pixel. 8 bits per colour gives 256 levels, and 24 bits in total gives about 16.7 million colours."
+        },
+        {
+          "t": "h",
+          "text": "Monitor parts and signals"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Job"
+          ],
+          "rows": [
+            [
+              "LCD panel",
+              "Liquid crystals control how much light passes at each point"
+            ],
+            [
+              "Backlight",
+              "LEDs supply the light"
+            ],
+            [
+              "Driver board",
+              "Turns the video signal into panel signals"
+            ],
+            [
+              "Power board",
+              "Supplies the electronics and backlight"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Common inputs are HDMI, DisplayPort, DVI and VGA."
+        },
+        {
+          "t": "h",
+          "text": "Isolating a monitor fault"
+        },
+        {
+          "t": "p",
+          "text": "Check the power lamp, then the on-screen menu. If the menu appears but there is no picture, suspect the cable, input choice or computer. A very dim picture visible with a torch suggests a backlight or its supply."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Monitor power boards hold mains voltage and charged capacitors. Unplug and follow the safe discharge procedure. Do not press on a cracked panel."
         }
       ]
     },
@@ -569,6 +812,60 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Look at the defect first: place, spacing and whether it is on every page. This usually names the part before you open the machine."
+        },
+        {
+          "t": "h",
+          "text": "Reading a defect sample"
+        },
+        {
+          "t": "p",
+          "text": "Note which way the mark runs. A mark running down the page follows the paper direction and often comes from a surface that stays in one place across the page. A mark across the page often comes from a timing, drive or high-voltage problem."
+        },
+        {
+          "t": "h",
+          "text": "Inkjet and dot-matrix defects"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely causes"
+          ],
+          "rows": [
+            [
+              "Missing lines or colours",
+              "Blocked nozzles, empty ink, head contact"
+            ],
+            [
+              "Banding",
+              "Nozzles, paper type setting, feed error"
+            ],
+            [
+              "Smearing",
+              "Wrong paper, head touching paper, wet output stacked"
+            ],
+            [
+              "Missing dot row on dot matrix",
+              "Broken or stuck pin, ribbon cable"
+            ],
+            [
+              "Faint dot-matrix print",
+              "Worn ribbon or too wide a platen gap"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Print or computer problem"
+        },
+        {
+          "t": "p",
+          "text": "Print the internal test page. If it is good, the engine works. Then check the driver, queue, page description language and connection. Garbled characters usually point to the wrong driver or a bad link, not to the engine."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Divide the system first: computer, connection, formatter, engine. Then diagnose inside the guilty part."
         }
       ]
     },
@@ -648,6 +945,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Do the work in a fixed order, record the counter before and after, and reset a counter only for a part you have actually fitted."
+        },
+        {
+          "t": "h",
+          "text": "Maintenance kit contents"
+        },
+        {
+          "t": "p",
+          "text": "A laser maintenance kit often holds a fuser, transfer roller, pick rollers and separation pads. The exact contents and page interval depend on the model."
+        },
+        {
+          "t": "h",
+          "text": "A servicing record"
+        },
+        {
+          "t": "p",
+          "text": "Record the page count before and after, parts replaced, error history, test page results and firmware version. Keep a printed configuration page when the customer's policy allows."
+        },
+        {
+          "t": "h",
+          "text": "Cleaning guidance"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Method"
+          ],
+          "rows": [
+            [
+              "Rubber rollers",
+              "The cleaner named by the maker, lint-free cloth"
+            ],
+            [
+              "Paper dust",
+              "Soft brush and a suitable vacuum"
+            ],
+            [
+              "Spilled toner",
+              "Toner vacuum, never warm water"
+            ],
+            [
+              "Laser window",
+              "Only the maker's method"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Let the fuser cool before you remove it. Switch off, unplug and use a wrist strap when handling boards."
         }
       ]
     }

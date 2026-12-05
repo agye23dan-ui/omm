@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m08-l1",
       "title": "Number systems: binary, hexadecimal and decimal",
-      "minutes": 9,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -146,13 +146,44 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Use the programmer mode of a phone or computer calculator to check your answers, but practise by hand until it is automatic. You will not always have a calculator in a service mode."
+        },
+        {
+          "t": "h",
+          "text": "Decimal to binary"
+        },
+        {
+          "t": "p",
+          "text": "Divide by 2 repeatedly and read remainders from last to first."
+        },
+        {
+          "t": "example",
+          "title": "Convert 45",
+          "steps": [
+            "45 = 32 + 8 + 4 + 1.",
+            "In 8 bits this is 00101101.",
+            "In hexadecimal, 0010 is 2 and 1101 is D, so 2D.",
+            "Check: 2 × 16 + 13 = 45."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Sizes"
+        },
+        {
+          "t": "p",
+          "text": "8 bits make a byte. n bits give 2ⁿ patterns, so 10 bits give 1024."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Group bits in fours to read hexadecimal."
         }
       ]
     },
     {
       "id": "m08-l2",
       "title": "Logic gates and truth tables",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -306,13 +337,74 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "When you trace a fault, write the truth table for the gate you are looking at and compare it with what the probe shows. A gate whose output breaks its own table is faulty, or one of its inputs is not what you think."
+        },
+        {
+          "t": "h",
+          "text": "Truth table for two inputs"
+        },
+        {
+          "t": "table",
+          "head": [
+            "A B",
+            "AND",
+            "OR",
+            "NAND",
+            "NOR"
+          ],
+          "rows": [
+            [
+              "0 0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0 1",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            [
+              "1 0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            [
+              "1 1",
+              "1",
+              "1",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "XOR gives 1 only when the inputs differ."
+        },
+        {
+          "t": "h",
+          "text": "An interlock chain"
+        },
+        {
+          "t": "p",
+          "text": "A motor may run only if the front door AND side door are closed AND there is no error. If any input is false, the output is off. Test each input to find the one that is missing."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Test interlock logic with the manual's method. Never bypass a switch."
         }
       ]
     },
     {
       "id": "m08-l3",
       "title": "Combinational and sequential logic",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -392,6 +484,29 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "If a counter or register output never changes, check its clock input first. No clock means no change, even when the chip is perfectly good."
+        },
+        {
+          "t": "h",
+          "text": "Counters and clocks"
+        },
+        {
+          "t": "p",
+          "text": "A counter of n bits counts from 0 to 2ⁿ − 1. A **flip-flop** stores one bit and changes on a clock edge. A **register** is a group of flip-flops."
+        },
+        {
+          "t": "example",
+          "title": "Encoder counting",
+          "steps": [
+            "An encoder gives 200 pulses per turn.",
+            "A roller has a circumference of 60 mm.",
+            "One pulse = 60 ÷ 200 = 0.3 mm.",
+            "1000 pulses mean 300 mm of travel."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Sequential circuits remember. Combinational circuits depend only on present inputs."
         }
       ]
     },
@@ -498,13 +613,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Before you replace a main board or backup battery, print or record the settings and counters. Then check whether the new part must be loaded with the old data. Counters often matter for billing and contracts."
+        },
+        {
+          "t": "h",
+          "text": "Memory types"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Memory",
+            "Keeps data without power",
+            "Typical content"
+          ],
+          "rows": [
+            [
+              "RAM",
+              "No",
+              "Page images and working data"
+            ],
+            [
+              "ROM or flash",
+              "Yes",
+              "Firmware"
+            ],
+            [
+              "EEPROM",
+              "Yes",
+              "Settings and counters"
+            ],
+            [
+              "Battery-backed RAM",
+              "While the battery lasts",
+              "Clock and settings"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Before replacing a main board, follow the manual for moving settings, counters or the EEPROM."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "A clock that resets after power off suggests a flat backup battery."
         }
       ]
     },
     {
       "id": "m08-l5",
       "title": "Interfacing: converters, drivers and serial links",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -585,6 +743,44 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Never join a PC serial port to a logic UART pin directly. RS-232 voltage levels differ from logic levels and can damage the chip. Also check whether a board is 3.3 V or 5 V logic before connecting a tool."
+        },
+        {
+          "t": "h",
+          "text": "Serial links"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Link",
+            "Wires and use"
+          ],
+          "rows": [
+            [
+              "UART",
+              "Transmit and receive between two devices"
+            ],
+            [
+              "I²C",
+              "Clock and data shared by many chips"
+            ],
+            [
+              "SPI",
+              "Clock, two data lines and chip select, faster"
+            ],
+            [
+              "USB",
+              "External devices with power and data"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "An ADC with n bits has 2ⁿ levels. With 10 bits and a 5 V range, one step is 5 ÷ 1024 ≈ 4.9 mV."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A shared bus can stop completely if one device holds a line low."
         }
       ]
     },
@@ -670,6 +866,31 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Compare the suspect board with a known good one of the same type. A reading that differs from the good board points you straight to the problem area."
+        },
+        {
+          "t": "h",
+          "text": "Three checks first"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Power**: correct voltage at the chip, with low ripple.",
+            "**Clock**: an oscillating signal of the expected frequency.",
+            "**Reset**: released after start-up, not held."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Then"
+        },
+        {
+          "t": "p",
+          "text": "Check connectors and flat cables, read error codes, and reload firmware only by the maker's procedure."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Use ESD protection. A slipped probe can destroy a chip, so clip to test points."
         }
       ]
     }

@@ -1,7 +1,7 @@
 OMM.registerInstall({
   "id": "shredder",
   "intro": "Set up a paper shredder so it is safe, matched to what the customer shreds, and tested before you leave. Shredders are simple, but the cutters are dangerous.",
-  "lesson": "m14-l7",
+  "lesson": "m19-l5",
   "tools": [
     "Screwdrivers and the maker's manual",
     "Cutter oil or lubricating sheets the maker names",

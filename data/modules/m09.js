@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m09-l1",
       "title": "What an operating system does",
-      "minutes": 7,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -115,13 +115,36 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Before you touch a customer's computer, ask what the operating system is and which version it is. Instructions that are correct for one version can be wrong for another. Always check the manufacturer's documentation for the version you are working on."
+        },
+        {
+          "t": "h",
+          "text": "What happens at start-up"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Firmware tests the hardware.",
+            "It finds a boot device.",
+            "A boot loader starts the kernel.",
+            "Drivers and services load.",
+            "The user signs in."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The point where start-up stops tells you where to look."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Note the last message or screen before a failure."
         }
       ]
     },
     {
       "id": "m09-l2",
       "title": "Disk and file management",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -212,13 +235,51 @@ OMM.registerModule({
         {
           "t": "p",
           "text": "When you copy a large folder, compare the number of files and the total size of the source and the copy. If they differ, something failed."
+        },
+        {
+          "t": "h",
+          "text": "File systems compared"
+        },
+        {
+          "t": "table",
+          "head": [
+            "File system",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "FAT32",
+              "Widely readable, single file limit just under 4 GB"
+            ],
+            [
+              "exFAT",
+              "Large files, good for removable drives"
+            ],
+            [
+              "NTFS",
+              "Windows, permissions and journalling"
+            ],
+            [
+              "ext4",
+              "Common on Linux"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A good backup plan keeps three copies on two kinds of media with one away from the site."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Formatting and partitioning destroy access to data. Confirm the drive and the backup first."
         }
       ]
     },
     {
       "id": "m09-l3",
       "title": "Command-line basics",
-      "minutes": 9,
+      "minutes": 8,
       "body": [
         {
           "t": "p",
@@ -323,13 +384,66 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Use the Tab key to finish file names, and the up-arrow key to repeat the last command. Both save time and reduce typing mistakes. Most commands give help if you add `/?` on Windows or `--help` on Linux."
+        },
+        {
+          "t": "h",
+          "text": "Useful commands"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Purpose",
+            "Windows",
+            "Linux"
+          ],
+          "rows": [
+            [
+              "List files",
+              "dir",
+              "ls"
+            ],
+            [
+              "Change folder",
+              "cd",
+              "cd"
+            ],
+            [
+              "Network settings",
+              "ipconfig",
+              "ip a"
+            ],
+            [
+              "Test a host",
+              "ping",
+              "ping"
+            ],
+            [
+              "Running processes",
+              "tasklist",
+              "ps"
+            ],
+            [
+              "Copy",
+              "copy",
+              "cp"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Read a command fully before running it, especially one that deletes."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Save command output to your job notes as evidence."
         }
       ]
     },
     {
       "id": "m09-l4",
       "title": "Drivers and software installation",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -420,6 +534,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Use the correct driver for the exact model and system, get it from the official source, and keep a note of the version you installed."
+        },
+        {
+          "t": "h",
+          "text": "The printing path on a computer"
+        },
+        {
+          "t": "p",
+          "text": "The application sends pages to the driver, the driver translates them into a printer language, a **spooler** queues the job and a **port** sends it. A stuck job can block the queue."
+        },
+        {
+          "t": "h",
+          "text": "Clearing a stuck queue"
+        },
+        {
+          "t": "p",
+          "text": "Cancel the job. If it stays, restart the print spooling service with the needed permission, then send a test page."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Install drivers from the maker or the operating system supplier only."
         }
       ]
     },
@@ -497,13 +632,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Before you change settings on a customer's computer, write down the original values. If the change causes a problem, you can put it back in a minute. Ask permission first, because the customer may rely on the old setting."
+        },
+        {
+          "t": "h",
+          "text": "Least privilege"
+        },
+        {
+          "t": "p",
+          "text": "Give each person only the rights they need. Everyday work should not use an administrator account. Remove unused accounts and change default passwords on devices and machines."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never write a customer's password in a report or keep it after the job."
         }
       ]
     },
     {
       "id": "m09-l6",
       "title": "Troubleshooting software faults",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -570,6 +718,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Keep a short log of every job: date, fault, what you checked, what you changed, driver and software versions, and the result. It helps you if the fault returns."
+        },
+        {
+          "t": "h",
+          "text": "Order of attack"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Ask what changed.",
+            "Reproduce the fault.",
+            "Back up important data if possible.",
+            "Try the simplest reversible fix.",
+            "Use safe mode, logs and restore points.",
+            "Reinstall only when other steps fail."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Safe mode working suggests that a driver or start-up item is the cause."
         }
       ]
     }

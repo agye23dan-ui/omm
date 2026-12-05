@@ -23,7 +23,7 @@ OMM.registerModule({
     {
       "id": "m04-l1",
       "title": "Mechanical principles",
-      "minutes": 10,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -155,13 +155,40 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Slowing a shaft with gears raises its torque by the same ratio. You cannot gain both speed and torque."
+        },
+        {
+          "t": "h",
+          "text": "Speed, torque and gears"
+        },
+        {
+          "t": "formula",
+          "text": "output speed = input speed × driver teeth ÷ driven teeth"
+        },
+        {
+          "t": "example",
+          "title": "Gear train",
+          "steps": [
+            "A motor turns at 1800 rpm with a 15-tooth gear.",
+            "It drives a 45-tooth gear.",
+            "Output speed = 1800 × 15 ÷ 45 = 600 rpm.",
+            "Torque rises about three times, less losses in friction."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "An idler gear between two gears changes direction but not the overall ratio."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Less speed through gears means more torque, and more speed means less torque."
         }
       ]
     },
     {
       "id": "m04-l2",
       "title": "Drive systems",
-      "minutes": 11,
+      "minutes": 12,
       "body": [
         {
           "t": "p",
@@ -277,6 +304,52 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Gears and timing belts hold position. Plain belts and clutches can slip. Steppers can lose steps without warning."
+        },
+        {
+          "t": "h",
+          "text": "Choosing the motor type"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Motor",
+            "Control",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Brushed DC",
+              "Voltage or PWM",
+              "Simple drives"
+            ],
+            [
+              "Brushless DC",
+              "Electronic switching with feedback",
+              "Main motor, fans"
+            ],
+            [
+              "Stepper",
+              "Moves in fixed steps",
+              "Scanner carriage, paper feed"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A stepper that loses steps buzzes or moves unevenly. Check for binding, a weak driver or a poor connection."
+        },
+        {
+          "t": "h",
+          "text": "Belt tension"
+        },
+        {
+          "t": "p",
+          "text": "A loose timing belt skips teeth. A tight belt loads bearings. Set tension as the manual gives."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Turn the drive by hand with power off. Tight spots reveal binding that a motor test hides."
         }
       ]
     },
@@ -393,6 +466,50 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "If a cleaned roller still does not grip, or has a hard shiny surface, replace it. Cleaning cannot restore rubber that has aged."
+        },
+        {
+          "t": "h",
+          "text": "The sequence of one sheet"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "The tray raises the stack.",
+            "The pick roller moves the top sheet.",
+            "The separation pad or roller holds the next one.",
+            "Feed rollers carry it to registration.",
+            "Sensors confirm its timing."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Pick faults by symptom"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Symptom",
+            "Likely cause"
+          ],
+          "rows": [
+            [
+              "No pick",
+              "Worn roller, failed solenoid or clutch, low tray lift"
+            ],
+            [
+              "Two sheets together",
+              "Worn separation pad, damp or static paper"
+            ],
+            [
+              "Skew",
+              "Guides loose, one roller worn more than the other"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Unplug before reaching into the feed path."
         }
       ]
     },
@@ -479,13 +596,47 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Lubricate where the manual says, with the lubricant it names, in small amounts. Keep it off anything that must grip."
+        },
+        {
+          "t": "h",
+          "text": "Lubricant choice"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Place",
+            "Lubricant"
+          ],
+          "rows": [
+            [
+              "Sintered bearing",
+              "Light oil, as specified"
+            ],
+            [
+              "Gear teeth",
+              "Grease, as specified"
+            ],
+            [
+              "Rubber rollers, belts, clutches faces, optics",
+              "None"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Too much lubricant collects dust and spreads onto paper. Some greases attack certain plastics, so use the maker's type."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Clean old, hard grease off before applying new. A small amount in the right place is enough."
         }
       ]
     },
     {
       "id": "m04-l5",
       "title": "Dismantling and reassembly",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -555,6 +706,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "If a screw is left over, do not ignore it. Find where it belongs. It may be holding an earth wire or a safety cover."
+        },
+        {
+          "t": "h",
+          "text": "Keeping order"
+        },
+        {
+          "t": "p",
+          "text": "Photograph each step, lay parts out in removal order, and keep screws with their part. Note which screws are longer or self-tapping. When a screw goes into plastic, turn it backwards until it drops into the old thread, then tighten gently."
+        },
+        {
+          "t": "h",
+          "text": "Before closing up"
+        },
+        {
+          "t": "p",
+          "text": "Check harnesses are clipped and clear of gears, no tools or screws remain, springs are seated and every connector is fully home."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "A job is not finished until the machine runs with all covers fitted."
         }
       ]
     },
@@ -669,6 +841,44 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Change one thing at a time. If you change three things and the fault stops, you do not know which one fixed it."
+        },
+        {
+          "t": "h",
+          "text": "Noises as clues"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Noise",
+            "Likely source"
+          ],
+          "rows": [
+            [
+              "Regular click",
+              "Damaged gear tooth"
+            ],
+            [
+              "Squeal",
+              "Dry bearing or slipping belt"
+            ],
+            [
+              "Grinding",
+              "Foreign object or broken gear"
+            ],
+            [
+              "Rattle",
+              "Loose part or screw"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Count the clicks in one minute. Compare with each shaft's turning speed to find the part that matches."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Run with covers open only if the manual allows it. Never defeat an interlock to listen."
         }
       ]
     }

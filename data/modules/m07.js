@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m07-l1",
       "title": "The role of power supplies in office machines",
-      "minutes": 7,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -121,13 +121,60 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A power supply converts, steadies and usually isolates. Work out which rail is missing before you decide which part to test."
+        },
+        {
+          "t": "h",
+          "text": "Rail map and load"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Rail",
+            "Usual loads"
+          ],
+          "rows": [
+            [
+              "3.3 V",
+              "Processor and memory"
+            ],
+            [
+              "5 V",
+              "Logic and sensors"
+            ],
+            [
+              "12 V",
+              "Fans and some drives"
+            ],
+            [
+              "24 V",
+              "Motors, clutches, solenoids"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Voltages differ between designs. A door interlock often cuts the 24 V supply to motors and laser when a cover opens."
+        },
+        {
+          "t": "example",
+          "title": "Power from a rail",
+          "steps": [
+            "A 24 V rail supplies 3 A.",
+            "P = 24 × 3 = 72 W.",
+            "At 80% efficiency the input is 72 ÷ 0.8 = 90 W."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Find which rail feeds the dead part before you blame the part."
         }
       ]
     },
     {
       "id": "m07-l2",
       "title": "Linear power supplies",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -228,6 +275,33 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "An unloaded supply reads higher than a loaded one. Always measure rails with the normal load connected."
+        },
+        {
+          "t": "h",
+          "text": "Ripple"
+        },
+        {
+          "t": "formula",
+          "text": "ripple ≈ I ÷ (f × C)"
+        },
+        {
+          "t": "p",
+          "text": "For full-wave rectification, f is twice the mains frequency."
+        },
+        {
+          "t": "example",
+          "title": "Estimating ripple",
+          "steps": [
+            "Load 0.5 A, capacitor 4700 µF, 50 Hz mains.",
+            "f = 100 Hz.",
+            "Ripple ≈ 0.5 ÷ (100 × 0.0047) ≈ 1.06 V peak to peak.",
+            "A dried capacitor makes the ripple much larger."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Use an oscilloscope to see ripple. A DC meter reading can look normal while ripple is high."
         }
       ]
     },
@@ -323,6 +397,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Output too high or too low usually points to the feedback path. No output at all usually points to the primary side or its protection."
+        },
+        {
+          "t": "h",
+          "text": "Following the stages"
+        },
+        {
+          "t": "p",
+          "text": "Mains passes through a fuse and filter, is rectified to high-voltage DC, chopped at high frequency by a switching transistor, passed through a small transformer, rectified and filtered again. Feedback adjusts the switching **duty cycle** to hold the output."
+        },
+        {
+          "t": "h",
+          "text": "Protection"
+        },
+        {
+          "t": "p",
+          "text": "Many supplies stop or pulse when overloaded. Unplug the loads one at a time, as the manual allows, to find a short."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "The primary side holds several hundred volts DC. Do not work on it without training, isolation and discharge checks."
         }
       ]
     },
@@ -429,13 +524,36 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "When you replace an electrolytic capacitor, match the capacitance, polarity and temperature rating. The voltage rating must be at least the original. Where the original is a low-ESR type, use a low-ESR type."
+        },
+        {
+          "t": "h",
+          "text": "Fault tree for a dead machine"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Check the socket and cord.",
+            "Check the switch and interlocks.",
+            "Inspect the fuse and note how it blew.",
+            "Look for burnt or bulged parts.",
+            "Test the rectifier and switching transistor with power off."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A blackened glass fuse suggests a hard short. A cleanly broken element may mean a mild overload or ageing."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never fit a larger fuse. Use the same type, rating and breaking capacity."
         }
       ]
     },
     {
       "id": "m07-l5",
       "title": "High-voltage supplies for imaging",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -515,13 +633,56 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "If prints are faint or uneven, check contacts and consumables before suspecting the HVPS board."
+        },
+        {
+          "t": "h",
+          "text": "The high voltages and their jobs"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Output",
+            "Job",
+            "Fault sign"
+          ],
+          "rows": [
+            [
+              "Charge",
+              "Charges the drum",
+              "Black page or background"
+            ],
+            [
+              "Development bias",
+              "Moves toner to the drum",
+              "Light or dirty image"
+            ],
+            [
+              "Transfer",
+              "Pulls toner to paper",
+              "Faint or patchy print"
+            ],
+            [
+              "Separation",
+              "Releases paper",
+              "Jams at the drum"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Spring contacts connect these to cartridges. Toner or corrosion on a contact causes intermittent faults."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Switch off and unplug before cleaning contacts. Do not test high voltage with ordinary meters."
         }
       ]
     },
     {
       "id": "m07-l6",
       "title": "Safe testing and repair",
-      "minutes": 9,
+      "minutes": 8,
       "body": [
         {
           "t": "p",
@@ -595,6 +756,27 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "If you are not sure that a repair is safe, do not return the machine. Replace the supply module as a unit."
+        },
+        {
+          "t": "h",
+          "text": "Powering a repaired supply"
+        },
+        {
+          "t": "p",
+          "text": "Inspect for bridges and loose parts, check no short across input and outputs, then use a current-limited or lamp-limiter method where trained. Measure each output without and with load, and watch for heat."
+        },
+        {
+          "t": "h",
+          "text": "Replacing parts"
+        },
+        {
+          "t": "p",
+          "text": "Use safety-approved parts of the same class for fuses, mains capacitors and optocouplers."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "If you are not trained for primary-side work, replace the whole supply module."
         }
       ]
     }

@@ -4,7 +4,7 @@
  * The structure follows two published international programmes:
  *   - Québec "Business Equipment Technical Service" (program 5765, 21 modules)
  *   - Australia "UEE30107 Certificate III in Business Equipment"
- * Their topics are regrouped here into 17 study modules, plus one extension module (m18, ATMs). Lesson text, quiz
+ * Their topics are regrouped here into 17 study modules, plus two extension modules (m18 ATMs, m19 shredders). Lesson text, quiz
  * questions and flashcards are original writing for this app.
  *
  * Module content lives in data/modules/mNN.js and registers itself with
@@ -187,6 +187,13 @@
         syllabus: [
           'Extension module: automated teller machines are not listed in ' + Q + ' or ' + A + ', and were added for this app'
         ]
+      },
+      {
+        id: 'm19', number: 19, area: 'equipment',
+        title: 'Paper shredders', short: 'Shredders',
+        syllabus: [
+          'Extension module: paper shredders are studied in depth here and were added for this app'
+        ]
       }
     ],
 
@@ -201,7 +208,7 @@
       { id: 'fax', title: 'Fax machines', blurb: 'Stand-alone and built-in fax.', modules: ['m14', 'm10'] },
       { id: 'scanner', title: 'Scanners', blurb: 'Flatbed scanners and document feeders.', modules: ['m12', 'm13'] },
       { id: 'finisher', title: 'Finishers and staplers', blurb: 'Sorters, staplers, punches and booklet makers.', modules: ['m14'] },
-      { id: 'shredder', title: 'Paper shredders', blurb: 'Strip-cut, cross-cut and micro-cut shredders for confidential paper.', modules: ['m14'] },
+      { id: 'shredder', title: 'Paper shredders', blurb: 'Strip-cut, cross-cut and micro-cut shredders for confidential paper.', modules: ['m19'] },
       { id: 'monitor', title: 'Monitors and displays', blurb: 'LCD and LED-backlit monitors.', modules: ['m12'] },
       { id: 'pc', title: 'Desktop computers', blurb: 'Office PCs: hardware, operating system and drivers.', modules: ['m11', 'm09'] },
       { id: 'network', title: 'Network links', blurb: 'Cables, switches, addresses and connections.', modules: ['m10'] },

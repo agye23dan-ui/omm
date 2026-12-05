@@ -24,7 +24,7 @@ OMM.registerModule({
     {
       "id": "m16-l1",
       "title": "Principles of remote support",
-      "minutes": 8,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -152,13 +152,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Decide early whether the fault looks like a setting or a broken part. Settings can be fixed remotely. Broken parts and safety risks need a technician."
+        },
+        {
+          "t": "h",
+          "text": "Deciding if remote help will work"
+        },
+        {
+          "t": "p",
+          "text": "Software, settings and network faults are often solvable remotely. Broken parts, burning smells, repeated jams from worn rollers and safety problems need a visit."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Ask early whether there is smoke, smell or damage. If so, tell the user to switch off and unplug if safe."
         }
       ]
     },
     {
       "id": "m16-l2",
       "title": "Communicating by phone and chat",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -265,13 +278,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Listen first, then ask exact questions, then use short plain words. Check understanding often."
+        },
+        {
+          "t": "h",
+          "text": "Question types"
+        },
+        {
+          "t": "p",
+          "text": "Open questions gather the story. Closed questions confirm facts. Repeat the problem back in your own words before you act."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Say what you are doing during a silence so the caller knows you are still there."
         }
       ]
     },
     {
       "id": "m16-l3",
       "title": "Remote support tools and security",
-      "minutes": 10,
+      "minutes": 11,
       "body": [
         {
           "t": "p",
@@ -372,6 +398,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Identity first, then consent, then only the work that is needed, then end the session and log it."
+        },
+        {
+          "t": "h",
+          "text": "A session routine"
+        },
+        {
+          "t": "p",
+          "text": "Verify identity, explain what you will do, get consent, connect, work only on the agreed task, close the session and confirm it is ended."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never ask for a password, PIN or card number."
         }
       ]
     },
@@ -487,13 +526,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Facts first, then isolate the fault, then one change at a time, with a test and a note after each."
+        },
+        {
+          "t": "h",
+          "text": "Information to collect"
+        },
+        {
+          "t": "p",
+          "text": "Model, serial number, exact message, when it started, what changed, how many users are affected and what was tried."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "One user affected points to that computer. Everyone affected points to the machine or network."
         }
       ]
     },
     {
       "id": "m16-l5",
       "title": "Guiding a customer through a fix",
-      "minutes": 8,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -605,13 +657,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "One step, one check. Customers do safe, simple tasks only. Escalate early when safety or hardware is involved."
+        },
+        {
+          "t": "h",
+          "text": "Giving one step at a time"
+        },
+        {
+          "t": "p",
+          "text": "Name the part by position and colour, ask the user to describe what they see, then give the next step."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Never ask a customer to open covers marked for service staff or touch hot or electrical parts."
         }
       ]
     },
     {
       "id": "m16-l6",
       "title": "Records and follow-up",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -720,6 +785,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "A case is only closed when the customer confirms the fix, and the ticket tells the full story without private data."
+        },
+        {
+          "t": "h",
+          "text": "A good ticket note"
+        },
+        {
+          "t": "p",
+          "text": "State the symptom, steps taken, results, cause, fix and next action. Write so that another technician can continue without calling you."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Close a ticket only after the user confirms the result."
         }
       ]
     }

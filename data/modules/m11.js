@@ -136,13 +136,47 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "RAM is fast and forgets everything at power-off. Storage is slower and remembers. Many faults come from confusing the two."
+        },
+        {
+          "t": "h",
+          "text": "Parts and symptoms"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Failure sign"
+          ],
+          "rows": [
+            [
+              "Power supply",
+              "Dead or random restarts"
+            ],
+            [
+              "Memory",
+              "Beep codes, crashes"
+            ],
+            [
+              "Storage",
+              "Slow, errors, no boot"
+            ],
+            [
+              "Cooling",
+              "Shutdown under load"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Listen and read the lights before opening the case."
         }
       ],
       "id": "m11-l1"
     },
     {
       "title": "Assembling and installing components",
-      "minutes": 9,
+      "minutes": 10,
       "body": [
         {
           "t": "p",
@@ -223,13 +257,26 @@ OMM.registerModule({
             "Half the memory is missing. Power off, unplug, and reseat both modules until the clips click.",
             "If the total is still 8 GiB, move each module to another slot in turn to find the faulty module or slot."
           ]
+        },
+        {
+          "t": "h",
+          "text": "Assembly checks"
+        },
+        {
+          "t": "p",
+          "text": "Align notches and pin markers. Never force a processor or memory module. Fit heat paste in the amount the cooler instructions give. Connect front panel leads by their labels."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Unplug the computer and use ESD protection. Do not open the power supply."
         }
       ],
       "id": "m11-l2"
     },
     {
       "title": "Diagnosing hardware faults",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -331,6 +378,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Back up the customer's data before any repair that could touch the drive. A repair that destroys the data is not a repair."
+        },
+        {
+          "t": "h",
+          "text": "Minimum system test"
+        },
+        {
+          "t": "p",
+          "text": "Disconnect all but board, processor, cooler, one memory module and display. If it starts, add parts one at a time. The part that brings the fault back is the suspect."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Swap only with parts known to be good and compatible."
         }
       ],
       "id": "m11-l3"
@@ -476,13 +536,51 @@ OMM.registerModule({
             "Open only what you must to do the repair. Do not browse photos or documents.",
             "Never share, keep or talk about customer data. Return backups or delete them as agreed, and record that you did."
           ]
+        },
+        {
+          "t": "h",
+          "text": "RAID levels"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Level",
+            "Idea",
+            "Survives one drive failure"
+          ],
+          "rows": [
+            [
+              "0",
+              "Data split for speed",
+              "No"
+            ],
+            [
+              "1",
+              "Mirror copy",
+              "Yes"
+            ],
+            [
+              "5",
+              "Data and parity on three or more drives",
+              "Yes"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "RAID is not a backup. Deletion and malware affect all copies."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Get permission before handling or erasing customer data."
         }
       ],
       "id": "m11-l4"
     },
     {
       "title": "Upgrading and updating",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -563,6 +661,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "A slow computer with an old HDD often gains more from an SSD than from a faster processor. Find the real bottleneck before you quote."
+        },
+        {
+          "t": "h",
+          "text": "Before a firmware update"
+        },
+        {
+          "t": "p",
+          "text": "Check the exact model and current version, read the release notes, back up, use stable power and do not switch off during the update."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Change one thing at a time so you can undo it."
         }
       ],
       "id": "m11-l5"
@@ -643,6 +754,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Handover is part of the repair. A fixed PC that the customer does not trust or understand will come back as a complaint."
+        },
+        {
+          "t": "h",
+          "text": "Maintenance visit"
+        },
+        {
+          "t": "p",
+          "text": "Blow or vacuum dust with the machine off, hold fans still while cleaning, check temperatures, update software as agreed, check backups and record results."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Do not use a household vacuum on boards, which can create static."
         }
       ],
       "id": "m11-l6"

@@ -1,7 +1,7 @@
 /* Service worker. Generated into sw.js by scripts/build.js, which fills in VERSION and FILES. */
 'use strict';
 
-var VERSION = 'ba40afc29b43';
+var VERSION = 'c3b22bcc1379';
 var CACHE = 'omm-' + VERSION;
 var FILES = [
   "css/app.css",
@@ -24,6 +24,7 @@ var FILES = [
   "data/cases/m16.js",
   "data/cases/m17.js",
   "data/cases/m18.js",
+  "data/cases/m19.js",
   "data/course.js",
   "data/devices/atm.js",
   "data/devices/barcode.js",
@@ -77,6 +78,7 @@ var FILES = [
   "data/modules/m16.js",
   "data/modules/m17.js",
   "data/modules/m18.js",
+  "data/modules/m19.js",
   "fonts/archivo-variable.woff2",
   "fonts/atkinson-hyperlegible-latin-400-normal.woff2",
   "fonts/atkinson-hyperlegible-latin-700-normal.woff2",

@@ -25,7 +25,7 @@ OMM.registerModule({
     {
       "id": "m17-l1",
       "title": "Receiving and planning service requests",
-      "minutes": 8,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -136,13 +136,26 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Before you leave, you should know: who the customer is, where the machine is, what the fault is, which parts and tools you need, and what time you must arrive."
+        },
+        {
+          "t": "h",
+          "text": "Priority"
+        },
+        {
+          "t": "p",
+          "text": "Rank by safety risk, number of users stopped, contract response time and importance of the work."
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Collect model, serial number and counter before travelling."
         }
       ]
     },
     {
       "id": "m17-l2",
       "title": "Writing service reports",
-      "minutes": 9,
+      "minutes": 7,
       "body": [
         {
           "t": "p",
@@ -252,6 +265,19 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Honest records protect everyone. If a recommended repair was declined, the report is your proof that the customer was told."
+        },
+        {
+          "t": "h",
+          "text": "Fault, cause, action"
+        },
+        {
+          "t": "p",
+          "text": "Fault: faint print. Cause: worn transfer roller. Action: replaced roller and ran test pages. Result: print density correct."
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "Write facts, not guesses."
         }
       ]
     },
@@ -371,13 +397,35 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Reorder level protects you from running out. Order quantity brings you back up to the maximum."
+        },
+        {
+          "t": "h",
+          "text": "Reorder level"
+        },
+        {
+          "t": "formula",
+          "text": "reorder level = daily use × lead time in days + safety stock"
+        },
+        {
+          "t": "example",
+          "title": "Rollers",
+          "steps": [
+            "Use 2 per day, delivery takes 5 days, safety stock 6.",
+            "Reorder level = 2 × 5 + 6 = 16.",
+            "Order when stock reaches 16."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Use the oldest stock first."
         }
       ]
     },
     {
       "id": "m17-l4",
       "title": "Estimates, quotations and invoices",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -465,6 +513,25 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Work in this order: add all lines to a subtotal, take off the discount, then work out tax on the discounted amount (if your local rules say so)."
+        },
+        {
+          "t": "h",
+          "text": "Worked invoice"
+        },
+        {
+          "t": "example",
+          "title": "Totals",
+          "steps": [
+            "Parts 120, labour 2 hours at 30 = 60, call-out 20.",
+            "Subtotal = 200.",
+            "Tax at an example rate of 15% = 30.",
+            "Total = 230. Always use the legal rate where you work."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "key",
+          "text": "State clearly whether a price includes tax."
         }
       ]
     },
@@ -571,13 +638,30 @@ OMM.registerModule({
           "t": "note",
           "kind": "key",
           "text": "Back up your records regularly. A record that is lost cannot prove a repair, support an invoice or show a warranty claim."
+        },
+        {
+          "t": "h",
+          "text": "Utilisation"
+        },
+        {
+          "t": "formula",
+          "text": "utilisation = billable hours ÷ worked hours × 100"
+        },
+        {
+          "t": "p",
+          "text": "Six billable hours in an eight-hour day is 75%."
+        },
+        {
+          "t": "note",
+          "kind": "safety",
+          "text": "Protect customer records with access control and delete them as the rules require."
         }
       ]
     },
     {
       "id": "m17-l6",
       "title": "Maintenance programmes and running a service business",
-      "minutes": 10,
+      "minutes": 9,
       "body": [
         {
           "t": "p",
@@ -673,6 +757,25 @@ OMM.registerModule({
           "t": "note",
           "kind": "tip",
           "text": "Reputation is part of the business. A customer who is told the truth, treated fairly and billed correctly will call you again."
+        },
+        {
+          "t": "h",
+          "text": "Contract pricing"
+        },
+        {
+          "t": "example",
+          "title": "Cost per page contract",
+          "steps": [
+            "Charge 0.02 per page for 8000 pages a month.",
+            "Income = 160.",
+            "Expected parts and labour = 110, margin = 50.",
+            "Review usage and costs regularly."
+          ]
+        },
+        {
+          "t": "note",
+          "kind": "tip",
+          "text": "Read meters on the same day each period."
         }
       ]
     }
